@@ -18,9 +18,9 @@ Name, domain, sender and publisher live in `config/brand.ts`. Update that file (
 | --- | --- |
 | `SITE_URL` | e.g. `https://curiact.com` (no trailing slash) |
 | `GUIDE_SECRET` | long random string. Without it the guide is open (preview mode) |
-| `BREVO_API_KEY` | Brevo API key. Without it sign-ups run in mock mode (logged only) |
-| `BREVO_LIST_ID` | guide list: everyone who confirmed their email |
-| `BREVO_NEWSLETTER_LIST_ID` | weekly prompts list: only people who ticked the separate opt-in box |
+| `BREVO_API_KEY` | Brevo API key. Without it: mock mode locally and on previews; the live site returns an error so lost sign-ups are visible |
+| `BREVO_LIST_ID` | optional, legacy guide list (only if a form asks for the guide again) |
+| `BREVO_NEWSLETTER_LIST_ID` | weekly newsletter list: every sign-up (one sign-up since 25 Nov) |
 | `BREVO_DOI_TEMPLATE_ID` | double opt-in confirmation email template |
 
 ## Brevo setup

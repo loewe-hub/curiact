@@ -5,7 +5,10 @@ export const brand = {
   name: "Curiact",
   tagline: "The questions you didn't know to ask.",
   // Set SITE_URL in Vercel once the domain exists, e.g. https://curiact.com
-  siteUrl: process.env.SITE_URL || "http://localhost:3000",
+  // Fallback: Vercel's production domain, so links never point to localhost on the live site.
+  siteUrl:
+    process.env.SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   senderName: "Curiact",
   senderEmail: "hello@curiact.com",
   publisher: "Christian Loewe-di Biase",

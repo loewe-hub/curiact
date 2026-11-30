@@ -8,9 +8,9 @@ import { createGuideToken } from "@/lib/token";
 // clicking the confirmation link. GUIDE_URL is stored on the contact so the welcome
 // email can link to the guide with {{ contact.GUIDE_URL }}.
 //
-// Env: BREVO_API_KEY, BREVO_LIST_ID (guide), BREVO_NEWSLETTER_LIST_ID (weekly prompts, opt-in),
-// BREVO_DOI_TEMPLATE_ID, SITE_URL, GUIDE_SECRET.
-// Without BREVO_API_KEY the route runs in mock mode and only logs.
+// Env: BREVO_API_KEY, BREVO_NEWSLETTER_LIST_ID (weekly), BREVO_DOI_TEMPLATE_ID, SITE_URL.
+// Optional: BREVO_LIST_ID (guide list, legacy), GUIDE_SECRET.
+// Without BREVO_API_KEY: mock mode (logs only) locally and on previews; error in production.
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -38,15 +38,23 @@ export async function POST(req: Request) {
 
   const apiKey = process.env.BREVO_API_KEY;
   if (!apiKey) {
+    // Never pretend a sign-up worked on the live site: a missing key must be visible.
+    if (process.env.VERCEL_ENV === "production") {
+      console.error("[subscribe] BREVO_API_KEY missing in production");
+      return NextResponse.json({ error: "not_configured" }, { status: 500 });
+    }
     console.log("[subscribe:mock]", { country, reason, lang, weekly, guide });
     return NextResponse.json({ ok: true, mock: true });
   }
 
-  const listId = Number(process.env.BREVO_LIST_ID);
+  // One sign-up since 25 Nov: the weekly list. BREVO_LIST_ID (guide list) is only needed
+  // if a form still asks for the guide; the weekly list falls back to it if unset.
   const templateId = Number(process.env.BREVO_DOI_TEMPLATE_ID);
-  const newsletterListId = Number(process.env.BREVO_NEWSLETTER_LIST_ID) || 0;
-  if (!listId || !templateId) {
-    console.error("[subscribe] BREVO_LIST_ID or BREVO_DOI_TEMPLATE_ID missing");
+  const guideListId = Number(process.env.BREVO_LIST_ID) || 0;
+  const weeklyListId = Number(process.env.BREVO_NEWSLETTER_LIST_ID) || guideListId;
+  const listIds = [...new Set([...(guide ? [guideListId] : []), ...(weekly ? [weeklyListId] : [])])].filter(Boolean);
+  if (!templateId || listIds.length === 0 || (guide && !guideListId)) {
+    console.error("[subscribe] Brevo list or template ID missing", { templateId: !!templateId, guideListId: !!guideListId, weeklyListId: !!weeklyListId });
     return NextResponse.json({ error: "not_configured" }, { status: 500 });
   }
 
@@ -56,7 +64,7 @@ export async function POST(req: Request) {
     body: JSON.stringify({
       email,
       attributes: { COUNTRY: country, REASON: reason, LANGUAGE: lang, GUIDE_URL: guide ? guideUrl : "", WEEKLY_OPT_IN: weekly },
-      includeListIds: [...(guide ? [listId] : []), ...(weekly && newsletterListId ? [newsletterListId] : [])],
+      includeListIds: listIds,
       templateId,
       redirectionUrl: `${brand.siteUrl}/confirmed${lang === "en" ? "" : `?lang=${lang}`}`,
     }),

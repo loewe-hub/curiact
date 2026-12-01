@@ -34,7 +34,6 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
           <p className="cx-rise hero-sub">{s.heroSub}</p>
           <HeroSignup lang={lang} />
           <Link href={q ? `/learn/your-blood-test?${q}#prompt` : "/learn/your-blood-test#prompt"} className="cx-rise hero-results">{s.heroResults}</Link>
-          <p className="cx-rise hero-not">{s.heroNot}</p>
         </section>
 
         <section aria-label={s.stepsLabel} className="wrap" style={{ paddingBottom: 64 }}>

@@ -12,7 +12,6 @@ export type StoryCopy = {
   heroLabel: string;
   heroLine: string;
   heroSub: string;
-  heroNot: string;
   heroResults: string;
   stepsLabel: string;
   steps: { h: string; p: string }[];
@@ -59,8 +58,7 @@ export const story: Record<Lang, StoryCopy> = {
   en: {
     heroLabel: "Free weekly newsletter on preventive health",
     heroLine: "Use your AI to have a real say in your health decisions.",
-    heroSub: "Every Wednesday: 1 prevention topic, explained and connected, and 1 prompt to apply it to yourself. Before something goes wrong.",
-    heroNot: "Nothing to install, no account. Works in the AI you already use: ChatGPT, Claude or Gemini. We make your questions better.",
+    heroSub: "The warning signs often show up years before anything goes wrong. Every Wednesday: 1 prevention topic and 1 prompt to read them in your own results.",
     heroResults: "Got your results today? Use the free prompt now →",
     stepsLabel: "How it works",
     steps: [
@@ -140,8 +138,7 @@ export const story: Record<Lang, StoryCopy> = {
   it: {
     heroLabel: "Newsletter settimanale gratuita sulla prevenzione",
     heroLine: "Usa la tua AI per avere voce in capitolo nelle decisioni sulla tua salute.",
-    heroSub: "Ogni mercoledì: 1 tema di prevenzione, spiegato e collegato al resto, e 1 prompt per applicarlo a te. Prima che qualcosa vada storto.",
-    heroNot: "Niente da installare, nessun account. Funziona con l'AI che usi già: ChatGPT, Claude o Gemini. Noi miglioriamo le tue domande.",
+    heroSub: "I primi segnali spesso arrivano anni prima che qualcosa vada storto. Ogni mercoledì: 1 tema di prevenzione e 1 prompt per leggerli nei tuoi risultati.",
     heroResults: "Hai appena ricevuto le analisi? Usa subito il prompt gratuito →",
     stepsLabel: "Come funziona",
     steps: [
@@ -221,8 +218,7 @@ export const story: Record<Lang, StoryCopy> = {
   de: {
     heroLabel: "Kostenloser wöchentlicher Newsletter zur Vorsorge",
     heroLine: "Nutze deine KI, um bei deinen Gesundheitsentscheidungen wirklich mitzureden.",
-    heroSub: "Jeden Mittwoch: 1 Vorsorgethema, erklärt und eingeordnet, und 1 Prompt, um es auf dich anzuwenden. Bevor etwas schiefgeht.",
-    heroNot: "Nichts zu installieren, kein Konto. Funktioniert mit der KI, die du schon nutzt: ChatGPT, Claude oder Gemini. Wir machen deine Fragen besser.",
+    heroSub: "Die ersten Warnzeichen zeigen sich oft Jahre, bevor etwas passiert. Jeden Mittwoch: 1 Vorsorgethema und 1 Prompt, um sie in deinen eigenen Werten zu lesen.",
     heroResults: "Ergebnisse gerade bekommen? Nutze jetzt den kostenlosen Prompt →",
     stepsLabel: "So funktioniert's",
     steps: [

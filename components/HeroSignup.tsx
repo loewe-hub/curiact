@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { signup } from "@/content/signup";
@@ -43,7 +42,6 @@ export function HeroSignup({ lang }: { lang: Lang }) {
         <button type="submit" className="btn" disabled={sending}>{sending ? t.sending : t.weeklySubmit}</button>
       </div>
       {error && <p role="alert" className="small" style={{ color: "#9B2C2C" }}>{error}</p>}
-      <p className="tiny subtle">{t.weeklyPrivacyLead} <Link href={lang === "en" ? "/privacy" : `/privacy?lang=${lang}`}>{t.privacy}</Link>.</p>
     </form>
   );
 }

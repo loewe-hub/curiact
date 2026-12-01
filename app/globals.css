@@ -282,7 +282,6 @@ p { margin: 0; }
 .hero-form-row .input { flex: 1 1 auto; min-width: 0; height: 52px; }
 .hero-form-row .btn { height: 52px; white-space: nowrap; }
 @media (max-width: 520px) { .hero-form-row { flex-direction: column; } }
-.hero-not { font-size: var(--fs-small); color: var(--muted); max-width: 560px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
 
 /* Email preview in "What you get" */

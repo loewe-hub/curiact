@@ -144,7 +144,7 @@ export function Guide({ initialLang, preview }: { initialLang: Lang; preview: bo
           <p className="small subtle">{t.setupNote}</p>
         </section>
 
-        <section className="card stack" style={{ gap: 14 }}>
+        <section id="prompt" className="card stack" style={{ gap: 14 }}>
           <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.promptH}</h2>
           <p className="muted">{t.promptIntro}</p>
           <div className="stack" style={{ background: "var(--mint)", borderRadius: 14, padding: "20px 22px", gap: 14 }}>

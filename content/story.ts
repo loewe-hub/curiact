@@ -36,6 +36,9 @@ export type StoryCopy = {
   a: Side;
   b: Side;
   sbsNote: string;
+  sbsTry: string;
+  comingH: string;
+  coming: string[];
   howEyebrow: string;
   howH: string;
   decideEyebrow: string;
@@ -117,6 +120,9 @@ export const story: Record<Lang, StoryCopy> = {
       outcome: ["A one-page summary for your doctor", "6 questions, incl. Lp(a) and inherited causes", "What's covered where you live"],
     },
     sbsNote: "ChatGPT, November 2026. Example values; prompts and answers shortened. Your answers will differ.",
+    sbsTry: "Try this prompt with your own results →",
+    comingH: "Coming up on Wednesdays",
+    coming: ["Your blood test isn't a story", "Your heart has more than one number", "LDL, HDL and ApoB: particles, not good and bad", "Lp(a): the inherited one nobody tests"],
     howEyebrow: "How Curiact closes the gap",
     howH: "Curious, prepared, decided together.",
     decideEyebrow: "Then: decide with your doctor",
@@ -131,8 +137,8 @@ export const story: Record<Lang, StoryCopy> = {
     pillarsH: "One email a week. Open guides any time.",
     pillars: [
       { h: "1 topic, 1 prompt, every Wednesday", p: "A short email that explains one prevention topic, connects it to the bigger picture, and gives you a prompt to apply it to yourself.", tag: "Weekly", cta: "Get it weekly", link: "weekly" },
-      { h: "Ask better health questions", p: "How to ask your AI about any health question: what to share, what to ask, and what to bring to your doctor.", tag: "Free guide", cta: "Read the guide", link: "ask" },
-      { h: "Guides by health area", p: "Starting with your blood test: your values in plain words, a prompt for your AI and questions for your doctor.", tag: "Open guides", cta: "Explore the guides", link: "learn" },
+      { h: "Ask better health questions", p: "How to ask your AI about any health question: what to share, what to ask, and what to bring to your doctor.", tag: "Read now · no sign-up", cta: "Read the guide", link: "ask" },
+      { h: "Guides by health area", p: "Starting with your blood test: your values in plain words, a prompt for your AI and questions for your doctor.", tag: "Read now · no sign-up", cta: "Explore the guides", link: "learn" },
     ],
   },
   it: {
@@ -197,6 +203,9 @@ export const story: Record<Lang, StoryCopy> = {
       outcome: ["Un riassunto di una pagina per il medico", "6 domande, incl. Lp(a) e cause ereditarie", "Cosa è coperto dove vivi"],
     },
     sbsNote: "ChatGPT, novembre 2026. Valori di esempio; prompt e risposte abbreviati e tradotti. Le tue risposte saranno diverse.",
+    sbsTry: "Prova questo prompt con i tuoi risultati →",
+    comingH: "Nei prossimi mercoledì",
+    coming: ["Le tue analisi non raccontano una storia", "Il tuo cuore ha più di un numero", "LDL, HDL e ApoB: particelle, non buono e cattivo", "Lp(a): quella ereditaria che nessuno misura"],
     howEyebrow: "Come Curiact colma il divario",
     howH: "Curioso, preparato, si decide insieme.",
     decideEyebrow: "Poi: decidi con il tuo medico",
@@ -211,8 +220,8 @@ export const story: Record<Lang, StoryCopy> = {
     pillarsH: "Una email a settimana. Guide aperte, sempre.",
     pillars: [
       { h: "1 tema, 1 prompt, ogni mercoledì", p: "Una breve email che spiega un tema di prevenzione, lo collega al quadro generale e ti dà un prompt per applicarlo a te.", tag: "Settimanale", cta: "Ricevilo ogni settimana", link: "weekly" },
-      { h: "Domande migliori sulla salute", p: "Come chiedere alla tua AI qualsiasi cosa sulla salute: cosa condividere, cosa chiedere e cosa portare al medico.", tag: "Guida gratuita", cta: "Leggi la guida", link: "ask" },
-      { h: "Guide per area di salute", p: "Si parte dalle analisi del sangue: i tuoi valori in parole semplici, un prompt per la tua AI e domande per il medico.", tag: "Guide aperte", cta: "Esplora le guide", link: "learn" },
+      { h: "Domande migliori sulla salute", p: "Come chiedere alla tua AI qualsiasi cosa sulla salute: cosa condividere, cosa chiedere e cosa portare al medico.", tag: "Leggi ora · senza iscrizione", cta: "Leggi la guida", link: "ask" },
+      { h: "Guide per area di salute", p: "Si parte dalle analisi del sangue: i tuoi valori in parole semplici, un prompt per la tua AI e domande per il medico.", tag: "Leggi ora · senza iscrizione", cta: "Esplora le guide", link: "learn" },
     ],
   },
   de: {
@@ -277,6 +286,9 @@ export const story: Record<Lang, StoryCopy> = {
       outcome: ["Einer einseitigen Zusammenfassung für deinen Arzt", "6 Fragen, inkl. Lp(a) und erbliche Ursachen", "Was an deinem Wohnort übernommen wird"],
     },
     sbsNote: "ChatGPT, November 2026. Beispielwerte; Prompts und Antworten gekürzt und übersetzt. Deine Antworten werden anders sein.",
+    sbsTry: "Probier diesen Prompt mit deinen eigenen Werten →",
+    comingH: "Die nächsten Mittwoche",
+    coming: ["Deine Blutuntersuchung erzählt keine Geschichte", "Dein Herz hat mehr als eine Zahl", "LDL, HDL und ApoB: Partikel, nicht gut und böse", "Lp(a): das vererbte, das niemand misst"],
     howEyebrow: "Wie Curiact die Lücke schließt",
     howH: "Neugierig, vorbereitet, gemeinsam entschieden.",
     decideEyebrow: "Dann: entscheide mit deinem Arzt",
@@ -291,8 +303,8 @@ export const story: Record<Lang, StoryCopy> = {
     pillarsH: "Eine E-Mail pro Woche. Offene Leitfäden, jederzeit.",
     pillars: [
       { h: "1 Thema, 1 Prompt, jeden Mittwoch", p: "Eine kurze E-Mail, die ein Vorsorgethema erklärt, es ins größere Bild einordnet und dir einen Prompt gibt, um es auf dich anzuwenden.", tag: "Wöchentlich", cta: "Wöchentlich erhalten", link: "weekly" },
-      { h: "Bessere Gesundheitsfragen", p: "Wie du deine KI zu jeder Gesundheitsfrage fragst: was du teilst, was du fragst und was du zum Arzt mitnimmst.", tag: "Kostenloser Leitfaden", cta: "Leitfaden lesen", link: "ask" },
-      { h: "Leitfäden nach Gesundheitsbereich", p: "Los geht's mit deinem Bluttest: deine Werte verständlich erklärt, ein Prompt für deine KI und Fragen für deinen Arzt.", tag: "Offene Leitfäden", cta: "Leitfäden ansehen", link: "learn" },
+      { h: "Bessere Gesundheitsfragen", p: "Wie du deine KI zu jeder Gesundheitsfrage fragst: was du teilst, was du fragst und was du zum Arzt mitnimmst.", tag: "Jetzt lesen · ohne Anmeldung", cta: "Leitfaden lesen", link: "ask" },
+      { h: "Leitfäden nach Gesundheitsbereich", p: "Los geht's mit deinem Bluttest: deine Werte verständlich erklärt, ein Prompt für deine KI und Fragen für deinen Arzt.", tag: "Jetzt lesen · ohne Anmeldung", cta: "Leitfäden ansehen", link: "learn" },
     ],
   },
 };

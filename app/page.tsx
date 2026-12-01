@@ -146,9 +146,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
             <img src="/images/decide.webp" alt={t.triad[2].alt} width={960} height={720} loading="lazy" className="decide-band-img" />
             <div className="stack" style={{ gap: 10, minWidth: 0 }}>
               <p className="eyebrow">{s.decideEyebrow}</p>
-              <h2 className="display-3">{s.decideH}</h2>
+              <h2 className="tile-h">{s.decideH}</h2>
               <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.decideP}</p>
-              <a href={SOURCES.oxford} target="_blank" rel="noopener noreferrer" className="tiny subtle">{s.decideSrc}</a>
             </div>
           </div>
         </section>
@@ -165,7 +164,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
               ))}
             </div>
           </div>
-          <div className="stack" style={{ gap: 6, marginTop: 24, maxWidth: 760 }}>
+          <div className="stack" style={{ gap: 6, marginTop: 24 }}>
             <p className="principle-h">{t.howWeWriteH}</p>
             <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{t.howWeWrite}</p>
           </div>

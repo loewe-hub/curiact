@@ -160,13 +160,14 @@ export const AREAS: Record<AreaId, Area> = {
       de: "Sieh dir meinen Bluttest auf das Herzrisiko an, sag mir, was für ein vollständiges Bild fehlt, und was ich meinen Arzt fragen soll.",
     },
     prompt: {
-      en: `Here is my blood test with the lab's reference ranges: [screenshot, without your name]. Focus on my heart and blood vessels, in plain words.
-1. List the values that relate to heart risk and explain each in one sentence.
-2. Tell me which inputs to a cardiovascular risk score are missing (for example blood pressure (home readings if I have them), smoking, family history, including the age at which a parent or sibling had a heart attack) and ask me for them.
-3. Explain why my LDL target depends on my overall risk, and which guideline sets it where I live (in Europe, the ESC/EAS guidelines).
-4. Tell me whether Lp(a) or ApoB were measured.
-5. Ask me about other conditions that can raise heart risk, such as kidney disease, an inflammatory disease, fatty liver, sleep apnoea, migraine, depression, complications in a past pregnancy or, for men, erection problems, and say how they would change the picture.
-End with 3 questions for my doctor. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
+      en: `Here is my blood test with the lab's reference ranges: [screenshot or typed values, without your name, date of birth or clinic details]. Focus on my heart and blood vessels, in plain words, in under 500 words.
+1. Start with two sentences on the overall picture.
+2. List the values that relate to heart risk and explain each in one sentence, including common temporary reasons that can move them (such as not fasting, alcohol or a recent infection).
+3. Tell me which inputs to a cardiovascular risk score are missing (for example blood pressure (home readings if I have them), smoking, family history, including the age at which a parent or sibling had a heart attack) and ask me for them.
+4. Explain why my LDL target depends on my overall risk, and which guideline sets it where I live (in Europe, the ESC/EAS guidelines).
+5. Tell me whether Lp(a) or ApoB were measured.
+6. Ask me about other conditions that can raise heart risk, such as kidney disease, an inflammatory disease, fatty liver, sleep apnoea, migraine, depression, complications in a past pregnancy or, for men, erection problems, and say how they would change the picture.
+End with the 3 questions most worth asking my doctor, based on my actual values. Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
       it: `Ecco le mie analisi del sangue con gli intervalli di riferimento del laboratorio: [screenshot, senza il tuo nome]. Concentrati su cuore e vasi, in parole semplici.
 1. Elenca i valori legati al rischio cardiovascolare e spiegali in una frase ciascuno.
 2. Dimmi quali dati di un punteggio di rischio cardiovascolare mancano (per esempio pressione, fumo, storia familiare) e chiedimeli.

@@ -8,7 +8,7 @@ export const ask = {
   h1: "Ask your AI about any health question",
   forWho: "For anyone who asks ChatGPT, Claude, Gemini or another AI about a symptom, a diagnosis, a medication or a test, and wants an answer that helps them decide with their doctor.",
   point:
-    "Your AI answers the question you ask. A short question gets a generic answer, sometimes a scary one. A few habits get you an answer that fits your situation, shows where it comes from, provides you with educational background, ends with what to ask your doctor and how to make sense of it for a joint informed decision on your path forward.",
+    "Your AI answers the question you ask. A short question gets a generic answer, sometimes a scary one. A few habits get you an answer that fits your situation, explains the background, names its sources and ends with what to ask your doctor, so you can decide together.",
 
   missH: "What most people miss",
   miss: [
@@ -46,7 +46,7 @@ export const ask = {
   promptH: "The prompt",
   promptLead: "Tap your AI: it will ask you what's going on, one question at a time. Only share what you're comfortable sharing.",
   prompt:
-    "I have a health question. Before you answer anything, ask me what's happening, since when and what has changed, then what you need to know about me, such as my age range, sex, relevant conditions and medications. Ask one question at a time, at most 5; I'll only share what I'm comfortable sharing.\n\nThen explain in plain words the most common explanations, including harmless ones, and what would make this more urgent. Name the guideline or health organisation your answer is based on, and say where experts disagree or where you're not sure.\n\nFocus on what could explain what's happening, not on how to treat it: treatment is something I'll discuss with my doctor. Don't diagnose me, don't assume anything I haven't told you, and tell me what you can't judge without an examination or tests. End with the 3 questions most worth asking my doctor and a short summary I can bring.",
+    "I have a health question. Before you answer anything, ask me what's happening, since when and what has changed, then what you need to know about me, such as my age range, sex, relevant conditions and medications. Ask one question at a time, at most 5; I'll only share what I'm comfortable sharing.\n\nThen explain in plain words the most common explanations, including harmless ones, and what would make this more urgent. Name the guideline or health organisation your answer is based on, and say where experts disagree or where you're not sure.\n\nFocus on what could explain what's happening, not on how to treat it: treatment is something I'll discuss with my doctor. Don't diagnose me, don't assume anything I haven't told you, and tell me what you can't judge without an examination or tests. End with the 3 questions most worth asking my doctor and a short summary I can bring. Keep the tone calm.",
 
   checkH: "Did your AI…",
   check: [

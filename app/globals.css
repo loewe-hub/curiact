@@ -282,6 +282,20 @@ p { margin: 0; }
 .hero-form-row .input { flex: 1 1 auto; min-width: 0; height: 52px; }
 .hero-form-row .btn { height: 52px; white-space: nowrap; }
 @media (max-width: 520px) { .hero-form-row { flex-direction: column; } }
+.hero-details { display: grid; grid-template-rows: 0fr; width: 100%; opacity: 0; transition: grid-template-rows .25s ease, opacity .25s ease; }
+.hero-details.is-open { grid-template-rows: 1fr; opacity: 1; }
+.hero-details-inner { overflow: hidden; display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.hero-details.is-open .hero-details-inner { padding-top: 10px; }
+.hero-details-label { font-size: var(--fs-small); font-weight: 600; color: var(--ink); padding: 0; }
+.hero-details .input { height: 48px; }
+.hero-reasons { border: 0; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.hero-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-chip { position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; background: #fff; font-size: var(--fs-small); cursor: pointer; }
+.hero-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.hero-chip:hover { background: var(--mint); }
+.hero-chip.is-on { background: var(--primary); border-color: var(--primary); color: #fff; }
+.hero-chip:focus-within { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .hero-details { transition: none; } }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
 
 /* Email preview in "What you get" */

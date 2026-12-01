@@ -34,7 +34,6 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
           <p className="cx-rise hero-sub">{s.heroSub}</p>
           <HeroSignup lang={lang} />
           <Link href={q ? `/learn/your-blood-test?${q}#prompt` : "/learn/your-blood-test#prompt"} className="cx-rise hero-results">{s.heroResults}</Link>
-          <p className="cx-rise hero-not">{s.heroNot}</p>
         </section>
 
         <section aria-label={s.stepsLabel} className="wrap" style={{ paddingBottom: 64 }}>
@@ -103,7 +102,10 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
                 </div>
               ))}
             </div>
-            <p className="tiny" style={{ color: "#B9CFCC" }}>{s.sbsNote}</p>
+            <div className="row" style={{ gap: 16, alignItems: "center", justifyContent: "space-between" }}>
+              <p className="tiny" style={{ color: "#B9CFCC" }}>{s.sbsNote}</p>
+              <Link href={q ? `/guide?${q}#prompt` : "/guide#prompt"} className="btn btn-small" style={{ background: "var(--apricot)", color: "#3B2418" }}>{s.sbsTry}</Link>
+            </div>
             <div className="stack" style={{ gap: 6, maxWidth: 760 }}>
               <p style={{ color: "#fff", fontSize: "var(--fs-lead)" }}>{s.gapP}</p>
               <a href={SOURCES.oxford} target="_blank" rel="noopener noreferrer" className="tiny" style={{ color: "#B9CFCC" }}>{s.gapSrc}</a>
@@ -116,6 +118,12 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
             <div className="stack" style={{ gap: 12, maxWidth: 760 }}>
               <p className="eyebrow">{s.pillarsEyebrow}</p>
               <h2 className="display-2">{s.pillarsH}</h2>
+              <div className="stack" style={{ gap: 8, marginTop: 8 }}>
+                <p className="tiny" style={{ fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--terracotta)" }}>{s.comingH}</p>
+                <ol className="stack" style={{ gap: 6, paddingLeft: 20, margin: 0 }}>
+                  {s.coming.map((c) => <li key={c} style={{ fontSize: "var(--fs-body)" }}>{c}</li>)}
+                </ol>
+              </div>
             </div>
             <EmailPreview p={s.preview} />
           </div>
@@ -156,6 +164,10 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
                 </div>
               ))}
             </div>
+          </div>
+          <div className="stack" style={{ gap: 6, marginTop: 24, maxWidth: 760 }}>
+            <p className="principle-h">{t.howWeWriteH}</p>
+            <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{t.howWeWrite}</p>
           </div>
           <div className="tile stack" style={{ gap: 12, marginTop: 32, background: "transparent", border: "1.5px solid var(--border)" }}>
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.notH}</h2>

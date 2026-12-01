@@ -32,6 +32,8 @@ export type HomeCopy = {
   not: string[];
   principlesH: string;
   principles: { h: string; p: string }[];
+  howWeWriteH: string;
+  howWeWrite: string;
   freeH: string;
   freeP: string;
 };
@@ -84,6 +86,8 @@ export const home: Record<Lang, HomeCopy> = {
       { h: "Decisions with your doctor", p: "Medical decisions belong with your doctor or healthcare provider. Always." },
       { h: "Your data stays yours", p: "Leave out your name, tax code and patient ID when you share results with your AI. We never see your results." },
     ],
+    howWeWriteH: "How we write",
+    howWeWrite: "Every guide and issue starts from medical guidelines and public health bodies, such as the European Society of Cardiology, the WHO and national health institutes. Each fact has to hold up in two independent sources; anything less becomes a question for your AI, not a claim. Curiact is published by Christian Loewe-di Biase, Bologna.",
     freeH: "Why is it free?",
     freeP: "The guides and the weekly prompts are free. We will never sell your personal data.",
   },
@@ -134,6 +138,8 @@ export const home: Record<Lang, HomeCopy> = {
       { h: "Decidi con il tuo medico", p: "Le decisioni mediche spettano a te e al tuo medico o professionista sanitario. Sempre." },
       { h: "I tuoi dati restano tuoi", p: "Quando condividi le analisi con la tua AI, togli nome, codice fiscale e ID paziente. Noi non vediamo mai i tuoi risultati." },
     ],
+    howWeWriteH: "Come scriviamo",
+    howWeWrite: "Ogni guida e ogni numero parte dalle linee guida mediche e dagli enti di sanità pubblica, come la Società Europea di Cardiologia, l'OMS e gli istituti nazionali di sanità. Ogni dato deve reggere su due fonti indipendenti; se non regge, diventa una domanda per la tua AI, non un'affermazione. Curiact è pubblicata da Christian Loewe-di Biase, Bologna.",
     freeH: "Perché è gratis?",
     freeP: "Le guide e i prompt settimanali sono gratuiti. Non venderemo mai i tuoi dati personali.",
   },
@@ -184,6 +190,8 @@ export const home: Record<Lang, HomeCopy> = {
       { h: "Entscheidungen mit deinem Arzt", p: "Medizinische Entscheidungen triffst du mit deinem Arzt oder deiner Ärztin. Immer." },
       { h: "Deine Daten bleiben deine", p: "Lass Name, Steuer-ID und Patientennummer weg, wenn du Werte mit deiner KI teilst. Wir sehen deine Werte nie." },
     ],
+    howWeWriteH: "Wie wir schreiben",
+    howWeWrite: "Jeder Leitfaden und jede Ausgabe beginnt bei medizinischen Leitlinien und Gesundheitsbehörden, etwa der Europäischen Gesellschaft für Kardiologie, der WHO und nationalen Gesundheitsinstituten. Jede Aussage muss in zwei unabhängigen Quellen standhalten; sonst wird sie zur Frage an deine KI, nicht zur Behauptung. Curiact wird herausgegeben von Christian Loewe-di Biase, Bologna.",
     freeH: "Warum ist das kostenlos?",
     freeP: "Die Leitfäden und die wöchentlichen Prompts sind kostenlos. Wir werden deine persönlichen Daten niemals verkaufen.",
   },

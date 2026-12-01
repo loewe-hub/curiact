@@ -13,7 +13,7 @@ export function SignupForm({ lang, mode = "guide" }: { lang: Lang; mode?: Signup
   const isWeekly = mode === "weekly";
   const [email, setEmail] = useState("");
   const [country, setCountry] = useState<string>(lang === "de" ? "DE" : "IT");
-  const [reason, setReason] = useState<string>("results");
+  const [reason, setReason] = useState<string>("");
   const wantGuide = false; // 25 Nov: one sign-up (weekly). Guides are open on the site.
   const wantWeekly = true;
   const [error, setError] = useState("");

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { COUNTRIES, REASONS, signup } from "@/content/signup";
@@ -8,10 +9,10 @@ import type { Lang } from "@/lib/i18n";
 // Inline sign-up in the hero (26 Nov 2026). Since 1 Dec: country and "what brings you here"
 // unfold under the email field once someone starts typing, so the hero collects the same
 // data as /signup without a second page. Still one click to subscribe.
-const extra: Record<Lang, { choose: string; optional: string }> = {
-  en: { choose: "Choose your country", optional: "optional" },
-  it: { choose: "Scegli il tuo paese", optional: "facoltativo" },
-  de: { choose: "Wähle dein Land", optional: "optional" },
+const extra: Record<Lang, { choose: string; optional: string; privacy: string }> = {
+  en: { choose: "Choose your country", optional: "optional", privacy: "Privacy notice" },
+  it: { choose: "Scegli il tuo paese", optional: "facoltativo", privacy: "Informativa privacy" },
+  de: { choose: "Wähle dein Land", optional: "optional", privacy: "Datenschutz" },
 };
 
 export function HeroSignup({ lang }: { lang: Lang }) {
@@ -106,6 +107,9 @@ export function HeroSignup({ lang }: { lang: Lang }) {
       </div>
 
       {error && <p role="alert" className="small" style={{ color: "#9B2C2C" }}>{error}</p>}
+      <p className="tiny subtle" style={{ margin: 0 }}>
+        <Link href={lang === "en" ? "/privacy" : `/privacy?lang=${lang}`} className="subtle">{x.privacy}</Link>
+      </p>
     </form>
   );
 }

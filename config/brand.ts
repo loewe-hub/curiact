@@ -13,7 +13,7 @@ export const brand = {
   senderEmail: "hi@curiact.com",
   publisher: "Christian Loewe-di Biase",
   vatNumber: "P.IVA 13391640961",
-  address: "Via Castiglione 11, 40124 Bologna, Italy",
+  address: "Bologna, Italy", // no street address published (decided 1 Dec 2026)
   founderSignature: "Christian",
   colors: {
     primary: "#0E5E60",

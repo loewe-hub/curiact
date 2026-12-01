@@ -10,7 +10,7 @@ export const brand = {
     process.env.SITE_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   senderName: "Curiact",
-  senderEmail: "hello@curiact.com",
+  senderEmail: "hi@curiact.com",
   publisher: "Christian Loewe-di Biase",
   vatNumber: "P.IVA 13391640961",
   address: "Via Castiglione 11, 40124 Bologna, Italy",

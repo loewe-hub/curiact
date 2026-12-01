@@ -8,7 +8,7 @@ export const ask = {
   h1: "Ask your AI about any health question",
   forWho: "For anyone who asks ChatGPT, Claude, Gemini or another AI about a symptom, a diagnosis, a medication or a test, and wants an answer that helps them decide with their doctor.",
   point:
-    "Your AI answers the question you ask. A short question gets a generic answer, sometimes a scary one. A few habits get you an answer that fits your situation, shows where it comes from, and ends with what to ask your doctor.",
+    "Your AI answers the question you ask. A short question gets a generic answer, sometimes a scary one. A few habits get you an answer that fits your situation, shows where it comes from, provides you with educational background, ends with what to ask your doctor and how to make sense of it for a joint informed decision on your path forward.",
 
   missH: "What most people miss",
   miss: [
@@ -32,7 +32,16 @@ export const ask = {
   shareLink: "Share safely, the 2-minute checklist",
 
   urgentH: "When not to ask your AI",
-  urgentP: "If something is sudden or severe, such as chest pain, difficulty breathing, sudden weakness or confusion, call 112 (in Europe) or your local emergency number. Don't wait for an answer.",
+  urgentP: "112 is for acute, life-threatening emergencies, when every minute counts, such as:",
+  urgentList: [
+    "severe chest pain or pressure on the chest (possible heart attack)",
+    "sudden shortness of breath",
+    "unconsciousness or severe confusion",
+    "paralysis, trouble speaking or sudden dizziness (possible stroke)",
+    "serious injury or heavy bleeding",
+    "a severe allergic reaction, choking or a seizure",
+  ],
+  urgentAfter: "In these situations, don't ask your AI. Call 112 (in Europe) or your local emergency number straight away, and describe what is happening as precisely as you can.",
 
   promptH: "The prompt",
   promptLead: "Tap your AI: it will ask you what's going on, one question at a time. Only share what you're comfortable sharing.",

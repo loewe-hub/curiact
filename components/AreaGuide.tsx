@@ -142,7 +142,12 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
 
         <section className="card stack" style={{ gap: 12 }}>
           <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.connectsH}</h2>
-          {a.connectsNote ? <p lang="en">{a.connectsNote}</p> : <ul lang="en" style={{ margin: 0, paddingLeft: 20 }}>
+          {a.connectsBlocks ? (
+            <div lang="en" className="stack" style={{ gap: 10 }}>
+              {a.connectsNote && <p>{a.connectsNote}</p>}
+              {a.connectsBlocks.map(([head, body]) => <p key={head}><strong>{head}</strong> {body}</p>)}
+            </div>
+          ) : a.connectsNote ? <p lang="en">{a.connectsNote}</p> : <ul lang="en" style={{ margin: 0, paddingLeft: 20 }}>
             {a.connects.map((c) => (
               <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/learn/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: {c.t}</li>
             ))}

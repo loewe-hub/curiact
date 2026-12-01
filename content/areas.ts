@@ -15,6 +15,7 @@ export type Area = {
   markers: string[]; // marker ids from content/map.ts
   connects: { to: AreaId; t: string }[];
   connectsNote?: string; // used instead of the connects list when that list already fills section 2
+  connectsBlocks?: [string, string][]; // "How it connects" as bold-led paragraphs (after connectsNote as intro)
   promptShort: T3;
   prompt: T3;
   questions: { id: string; label: string; q: T3 }[];
@@ -70,14 +71,15 @@ export function followUp(ex: T3): T3 {
 }
 
 export const FULL_PROMPT: T3 = {
-  en: `Here is my blood test with the lab's reference ranges: [screenshot, without your name]. Explain it in plain words, in under 500 words.
+  en: `Here is my blood test with the lab's reference ranges: [screenshot or typed values, without your name, date of birth or clinic details]. Explain it in plain words, in under 500 words.
 1. Start with two sentences on the overall picture.
 2. Sort my values into these areas: heart and blood vessels (including blood fats), metabolism (sugar and liver), kidneys, blood and immune system, other. For each area, say in one sentence what it tells me.
 3. In each area, list only the values outside the range or close to a limit, and say "the rest are in range". If a lab range doesn't fit everyone (for example LDL, whose target depends on personal risk), say so, even if the value is in range.
-4. For each value outside the range, explain what it measures, the common reasons it can be high or low (including harmless ones), and what doctors usually check next.
-5. For each area, name at most 2 things doctors often check that aren't on my report.
-6. End with the 3 questions most worth asking my doctor.
-Then ask me up to 3 questions that would change your answer. ${ND.en}`,
+4. For each value outside the range, explain what it measures, common temporary reasons (such as not fasting, alcohol, hard training or a recent infection) separately from patterns worth checking with a doctor, what doctors usually check next, and what would make it more urgent.
+5. Say which values make more sense read together, also across areas (for example triglycerides with HDL and glucose, or the liver values with each other).
+6. For each area, name at most 2 things doctors often check that aren't on my report.
+7. End with the 3 questions most worth asking my doctor, based on my actual values.
+Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
   it: `Ecco le mie analisi del sangue con gli intervalli di riferimento del laboratorio: [screenshot, senza il tuo nome]. Spiegale in parole semplici, in meno di 500 parole.
 1. Inizia con due frasi sul quadro generale.
 2. Ordina i miei valori in queste aree: cuore e vasi (compresi i grassi nel sangue), metabolismo (zuccheri e fegato), reni, sangue e difese, altro. Per ogni area, dimmi in una frase cosa mi dice.
@@ -102,7 +104,7 @@ export const AREAS: Record<AreaId, Area> = {
     h1: "Your blood test isn't a story",
     sub: "It's a handful of separate checklists. Here's how to read it as a whole.",
     miss: [
-      ["The range is not a target.", "It's where most healthy people in the lab's reference group fall, not where you personally should be."],
+      ["The range is not a target.", "It's where most healthy people in the lab's reference group fall, not where you personally should be. It usually covers 95% of healthy people, so 1 in 20 healthy people falls outside on any single value. With 30 values, a flag or two is common even when you're healthy. A few ranges, such as for cholesterol, are general cut-offs set by guidelines, not where most people fall."],
       ["Only what's outside gets flagged.", "A value sitting right at the edge, or creeping towards it for years, stays black."],
       ["Nobody joins the dots.", "The report doesn't tell you which values belong together, or that one on its own can mislead."],
     ],
@@ -113,7 +115,7 @@ export const AREAS: Record<AreaId, Area> = {
       { to: "kidneys", t: "Creatinine, eGFR and the urine test." },
       { to: "blood", t: "Blood count, iron and vitamins." },
     ],
-    connectsNote: "Heart, metabolism and kidneys are one conversation: blood pressure, blood sugar and blood fats affect all three. That's why the prompt below sorts your report by area first, then looks across the areas.",
+    connectsNote: "Heart, metabolism and kidneys are one conversation: for example, blood pressure, blood sugar and blood fats affect all three. That's why the prompt below sorts your report by area first, then looks across the areas.",
     promptShort: {
       en: "Explain my whole blood test by health area, what's outside the range and why, and what to ask my doctor.",
       it: "Spiegami tutte le analisi per area, cosa è fuori range e perché, e cosa chiedere al medico.",
@@ -122,7 +124,7 @@ export const AREAS: Record<AreaId, Area> = {
     prompt: FULL_PROMPT,
     questions: [
       { id: "repeat", label: "Repeat tests", q: { en: "Which of my values would you like to see again, and when?", it: "Quali dei miei valori vorrebbe ricontrollare, e quando?", de: "Welche meiner Werte möchten Sie noch einmal sehen, und wann?" } },
-      { id: "family", label: "Family history", q: { en: "Is anything on my report worth looking at together with my family history?", it: "C'è qualcosa nel mio referto da guardare insieme alla mia storia familiare?", de: "Gibt es etwas in meinem Befund, das man zusammen mit meiner Familiengeschichte ansehen sollte?" } },
+      { id: "family", label: "Family history", q: { en: "Which results on my report are worth looking at together with my family history?", it: "C'è qualcosa nel mio referto da guardare insieme alla mia storia familiare?", de: "Gibt es etwas in meinem Befund, das man zusammen mit meiner Familiengeschichte ansehen sollte?" } },
       { id: "missing", label: "What's missing", q: { en: "Which tests that aren't on my report would make sense for me?", it: "Quali esami che non sono nel mio referto avrebbero senso per me?", de: "Welche Tests, die nicht in meinem Befund stehen, wären für mich sinnvoll?" } },
     ],
     followUp: followUp({ en: "a short walk after meals", it: "una breve passeggiata dopo i pasti", de: "ein kurzer Spaziergang nach dem Essen" }),
@@ -133,15 +135,24 @@ export const AREAS: Record<AreaId, Area> = {
     h1: "Heart risk is never one number",
     sub: "Your LDL target depends on your overall risk, and some key markers aren't on a standard report.",
     miss: [
-      ["Your target is personal.", "Doctors combine age, sex, blood pressure, cholesterol, smoking, diabetes and family history, often in a risk score. Your LDL target follows from that, not from the range on the report."],
+      ["Your target is personal.", "Doctors look at age, sex, blood pressure, cholesterol and smoking together, often in a risk score, and add factors such as diabetes and family history. Your LDL target follows from that, not from the range on the report."],
       ["\"Good\" cholesterol doesn't cancel out \"bad\".", "A high HDL is not a free pass for a high LDL."],
-      ["Two useful markers are rarely tested.", "Lp(a), largely inherited, and ApoB are often only measured if someone asks. Blood pressure isn't on a blood test at all."],
+      ["Two useful markers are rarely tested.", "Lp(a), largely inherited, and ApoB are often only measured if someone asks. Europe's heart societies, and a 2026 EU proposal, recommend measuring Lp(a) once in adulthood."],
+      ["More than the score.", "Stress and mental health, your life circumstances, frailty and body shape can move risk up or down. Doctors weigh them most when someone sits close to a decision."],
+      ["Same LDL, different priorities.", "Blood pressure, how long blood sugar has been high, triglycerides and kidney function all change the picture. Two people with the same LDL can leave the doctor with different priorities."],
     ],
     markers: ["ldl", "lpa", "bp", "crp"],
     connects: [
       { to: "metabolism", t: "Triglycerides, blood sugar and belly fat raise heart risk too." },
       { to: "kidneys", t: "Blood pressure and kidney function affect each other." },
       { to: "brain", t: "Much of what protects the heart also protects the brain." },
+    ],
+    connectsNote: "Your heart sits in the middle of one system. Blood pressure, blood sugar, blood fats and inflammation act on every blood vessel in your body, so a change in one place often shows up somewhere else on your report.",
+    connectsBlocks: [
+      ["It often starts with metabolism.", "When the body handles sugar less well, triglycerides tend to creep up, HDL creeps down and fat gathers around the belly, often years before fasting blood sugar itself looks high. Each of these adds to heart risk."],
+      ["The kidneys are part of the same loop.", "High blood pressure strains their small vessels, and kidneys that filter less well push blood pressure up further. That's why kidney values, and protein in the urine, count towards heart risk too."],
+      ["Inflammation runs alongside.", "Plaque-building particles and inflammation are two separate signals: each matters on its own, and they add up."],
+      ["The brain depends on the same vessels.", "High blood pressure, high LDL cholesterol and diabetes are among the risk factors research links to dementia. What protects your heart also protects your brain."],
     ],
     promptShort: {
       en: "Look at my blood test for heart risk, tell me what's missing for a full picture, and what to ask my doctor.",
@@ -151,10 +162,11 @@ export const AREAS: Record<AreaId, Area> = {
     prompt: {
       en: `Here is my blood test with the lab's reference ranges: [screenshot, without your name]. Focus on my heart and blood vessels, in plain words.
 1. List the values that relate to heart risk and explain each in one sentence.
-2. Tell me which inputs to a cardiovascular risk score are missing (for example blood pressure, smoking, family history) and ask me for them.
-3. Explain why my LDL target depends on my overall risk, and which guideline sets it where I live.
+2. Tell me which inputs to a cardiovascular risk score are missing (for example blood pressure (home readings if I have them), smoking, family history, including the age at which a parent or sibling had a heart attack) and ask me for them.
+3. Explain why my LDL target depends on my overall risk, and which guideline sets it where I live (in Europe, the ESC/EAS guidelines).
 4. Tell me whether Lp(a) or ApoB were measured.
-End with 3 questions for my doctor. ${ND.en}`,
+5. Ask me about other conditions that can raise heart risk, such as kidney disease, an inflammatory disease, fatty liver, sleep apnoea, migraine, depression, complications in a past pregnancy or, for men, erection problems, and say how they would change the picture.
+End with 3 questions for my doctor. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
       it: `Ecco le mie analisi del sangue con gli intervalli di riferimento del laboratorio: [screenshot, senza il tuo nome]. Concentrati su cuore e vasi, in parole semplici.
 1. Elenca i valori legati al rischio cardiovascolare e spiegali in una frase ciascuno.
 2. Dimmi quali dati di un punteggio di rischio cardiovascolare mancano (per esempio pressione, fumo, storia familiare) e chiedimeli.
@@ -172,10 +184,13 @@ Schließe mit 3 Fragen für meinen Arzt. ${ND.de}`,
       { id: "risk", label: "My risk and my target", q: { en: "What is my overall cardiovascular risk, and what LDL target follows from it?", it: "Qual è il mio rischio cardiovascolare complessivo, e quale obiettivo di LDL ne deriva?", de: "Wie hoch ist mein kardiovaskuläres Gesamtrisiko, und welcher LDL-Zielwert ergibt sich daraus?" } },
       { id: "lpa", label: "Lp(a)", q: { en: "Has my Lp(a) ever been measured, and should it be?", it: "La mia Lp(a) è mai stata misurata, e andrebbe misurata?", de: "Wurde mein Lp(a) je gemessen, und sollte es gemessen werden?" } },
       { id: "bp", label: "Blood pressure", q: { en: "Should my blood pressure be checked more regularly?", it: "Dovrei controllare la pressione più regolarmente?", de: "Sollte mein Blutdruck regelmäßiger kontrolliert werden?" } },
+      { id: "other", label: "Other conditions", q: { en: "Do any of my other conditions, or a past pregnancy, change my heart risk?", it: "Altre mie condizioni, o una gravidanza passata, cambiano il mio rischio cardiovascolare?", de: "Verändern andere Erkrankungen oder eine frühere Schwangerschaft mein Herzrisiko?" } },
+      { id: "later", label: "Later, not just now", q: { en: "What does my risk look like over the long term, not just the next 10 years?", it: "Come appare il mio rischio nel lungo periodo, non solo nei prossimi 10 anni?", de: "Wie sieht mein Risiko langfristig aus, nicht nur für die nächsten 10 Jahre?" } },
+      { id: "family", label: "Family", q: { en: "A parent or sibling had a heart attack at [age]. Should we look for an inherited cause, and should my relatives be checked too?", it: "Un genitore o un fratello ha avuto un infarto a [età]. Dovremmo cercare una causa ereditaria, e i miei familiari dovrebbero fare un controllo?", de: "Ein Elternteil oder Geschwister hatte mit [Alter] einen Herzinfarkt. Sollten wir nach einer erblichen Ursache suchen, und sollten sich meine Angehörigen auch untersuchen lassen?" } },
     ],
     followUp: followUp({ en: "regular brisk walking", it: "camminare a passo svelto con regolarità", de: "regelmäßiges zügiges Gehen" }),
     topics: [2, 3, 4],
-    deeper: { label: "Open the cholesterol guide", href: "/guide", p: "The in-depth guide for a cholesterol result: your situation, the prompt, a full checklist and what to bring to your visit." },
+    deeper: { label: "Open the cholesterol guide", href: "/guide", p: "Open the cholesterol guide when you have a cholesterol result in hand. It walks you through your situation, gives a fuller prompt and checklist, and shows what to bring to your visit." },
   },
   metabolism: {
     id: "metabolism",

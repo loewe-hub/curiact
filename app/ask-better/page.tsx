@@ -50,6 +50,10 @@ export default async function AskBetter({ searchParams }: { searchParams: Promis
         <section className="card stack" style={{ gap: 10, background: "#FBEBEB", border: 0 }}>
           <h2 className="h3">{g.urgentH}</h2>
           <p>{g.urgentP}</p>
+          <ul className="stack" style={{ gap: 4, paddingLeft: 20, margin: 0 }}>
+            {g.urgentList.map((x) => <li key={x}>{x}</li>)}
+          </ul>
+          <p>{g.urgentAfter}</p>
         </section>
 
         <section id="prompt" className="card stack" style={{ gap: 16 }}>

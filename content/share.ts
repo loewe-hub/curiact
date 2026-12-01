@@ -28,7 +28,7 @@ export const share = {
   step1H: "Step 1: Before you share",
   step1Lead: "Remove who you are, keep what matters.",
   step1: [
-    { b: "Black out:", t: "your name, date of birth, tax code (Italy: codice fiscale; Germany: Steuer-ID), patient or sample ID, health insurance number, address, phone number, and any barcode or QR code on the report." },
+    { b: "Black out:", t: "your name, date of birth, tax code, patient or sample ID, health insurance number, address, phone number, and any barcode or QR code on the report." },
     { b: "Keep:", t: "the values, the units, the lab's reference ranges, the test date (month and year is enough) and the lab's notes." },
     { b: "Easiest way:", t: "take a screenshot of the report, crop out the header, and use your phone's markup tool to cover the rest. A screenshot also drops most of the hidden photo data." },
     { b: "Photos of paper reports:", t: "switch off location for the camera, or remove the location before sharing (iPhone: open the photo, tap the info button, Adjust, No Location; Android: in the gallery's photo details, remove location if your phone offers it)." },
@@ -57,7 +57,7 @@ export const share = {
   step3H: "Step 3: During the chat",
   step3: [
     { b: "Give context, not identity.", t: "Age range, sex, medications, family history (\"father had a heart attack at 52\") and lifestyle help the AI. Names, places of work and exact dates don't." },
-    { b: "Leave out other people's details.", t: "Talk about \"my father\", not his name or his records, unless he agreed." },
+    { b: "Leave out other people's details.", t: "Talk about \"my father\", not his name or his records." },
     { b: "Don't upload whole folders or full medical histories", t: "\"just in case\". Share the report that matters for today's question." },
     { b: "Skip the thumbs up and down", t: "in health chats. Feedback can be stored much longer than the chat itself." },
     { b: "Watch what you connect mid-chat.", t: "If the AI offers to search your email or drive for more information, say no unless you really want that." },
@@ -65,7 +65,7 @@ export const share = {
 
   step4H: "Step 4: After the chat",
   step4: [
-    { b: "Copy out what you need:", t: "the summary for your doctor and your questions, into your own notes or a printout." },
+    { b: "Copy out what you need:", t: "the summary for your doctor and your questions, into your own notes." },
     { b: "Delete the chat", t: "if you don't need it in your history. In a temporary or incognito chat, this happens on its own." },
     { b: "Check what your AI remembered.", t: "Ask it: \"What do you remember about my health?\" Delete anything you don't want kept. Deleting a chat does not always delete a memory created from it." },
     { b: "Don't share health chats with a link.", t: "Anyone with the link can read them. If you shared one, delete the link in your settings." },

@@ -31,7 +31,8 @@ const WAIT: Record<Lang, { pre: string; slot: string }> = {
   de: { pre: "Ich schicke dir meinen Befund in der nächsten Nachricht. Antworte bis dahin nur: \"Bereit, schick ihn mir.\" Folge dann diesen Anweisungen:\n\n", slot: "(in meiner nächsten Nachricht)" },
 };
 const needsReport = (t: string) => /\[[^\]]+\]/.test(t);
-const linkVersion = (t: string, l: Lang) => (needsReport(t) ? WAIT[l].pre + t.replace(/\s*\[[^\]]+\]/g, " " + WAIT[l].slot) : t);
+// Only the first bracket is the report slot; later ones (e.g. "[region, country]") stay for the AI to ask about.
+const linkVersion = (t: string, l: Lang) => (needsReport(t) ? WAIT[l].pre + t.replace(/\s*\[[^\]]+\]/, " " + WAIT[l].slot) : t);
 
 const STEPS: Record<Lang, string[]> = {
   en: ["Tap your AI: the prompt goes in (some send it straight away).", "Your AI replies that it's ready.", "Send your report: a screenshot or photo, without your name."],

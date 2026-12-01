@@ -8,7 +8,7 @@ export const ask = {
   h1: "Ask your AI about any health question",
   forWho: "For anyone who asks ChatGPT, Claude, Gemini or another AI about a symptom, a diagnosis, a medication or a test, and wants an answer that helps them decide with their doctor.",
   point:
-    "Your AI answers the question you ask. A short question gets a generic answer, sometimes a scary one. A few habits get you an answer that fits your situation, explains the background, names its sources and ends with what to ask your doctor, so you can decide together.",
+    "Your AI answers the question you ask. Ask well, and you get an answer that fits your situation, names its sources and prepares you to decide together with your doctor.",
 
   missH: "What most people miss",
   miss: [

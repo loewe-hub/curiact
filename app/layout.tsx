@@ -3,10 +3,17 @@ import { Analytics } from "@vercel/analytics/next";
 import { brand } from "@/config/brand";
 import "./globals.css";
 
+// Link previews (Google, LinkedIn, WhatsApp): line and recipe from positioning.md (2 Dec 2026).
+const TITLE = `${brand.name}: use your AI to have a real say in your health decisions`;
+const DESCRIPTION =
+  "Free weekly newsletter on preventive health: 1 topic and 1 prompt for the AI you already use, every Wednesday. Plus open guides to your blood test.";
+
 export const metadata: Metadata = {
-  title: `${brand.name} — ${brand.tagline}`,
-  description:
-    "A free guide to make sense of your cholesterol results with the AI you already use, and walk into your doctor's office prepared.",
+  metadataBase: new URL("https://curiact.com"),
+  title: { default: TITLE, template: `%s · ${brand.name}` },
+  description: DESCRIPTION,
+  openGraph: { type: "website", siteName: brand.name, url: "/", title: TITLE, description: DESCRIPTION, locale: "en_GB" },
+  twitter: { card: "summary", title: TITLE, description: DESCRIPTION },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

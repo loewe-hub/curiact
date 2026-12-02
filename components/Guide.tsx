@@ -6,6 +6,7 @@ import { SendToAI } from "@/components/SendToAI";
 import { useEffect, useState } from "react";
 import { GUIDELINE_URL, checklist, glossary, miss, prompt, promptShort, situation, ui, visit } from "@/content/guide";
 import { LANGS, LANG_LABEL, type Lang } from "@/lib/i18n";
+import { SHOW_MAP } from "@/config/features";
 
 const TICKS_KEY = "curiact-guide01:ticks";
 const PLANG_KEY = "curiact-guide01:promptLang";
@@ -179,7 +180,7 @@ export function Guide({ initialLang, preview }: { initialLang: Lang; preview: bo
             </span>
           </div>
           <p className="muted">{t.checkIntro}</p>
-          <a href={lang === "en" ? "/map" : `/map?lang=${lang}`} style={{ fontWeight: 700, alignSelf: "flex-start" }}>{t.mapLink}</a>
+          {SHOW_MAP && <a href={lang === "en" ? "/map" : `/map?lang=${lang}`} style={{ fontWeight: 700, alignSelf: "flex-start" }}>{t.mapLink}</a>}
           {buckets.map((b) => (
             <div key={b.id} className="stack" style={{ gap: 10 }}>
               <p className="eyebrow" style={{ marginTop: 10 }}>{b.title}</p>

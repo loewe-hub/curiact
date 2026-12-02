@@ -106,7 +106,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
               <p className="tiny" style={{ color: "#B9CFCC" }}>{s.sbsNote}</p>
               <Link href={q ? `/guide?${q}#prompt` : "/guide#prompt"} className="btn btn-small" style={{ background: "var(--apricot)", color: "#3B2418" }}>{s.sbsTry}</Link>
             </div>
-            <div className="stack" style={{ gap: 6, maxWidth: 760 }}>
+            <div className="stack" style={{ gap: 6 }}>
               <p style={{ color: "#fff", fontSize: "var(--fs-lead)" }}>{s.gapP}</p>
               <a href={SOURCES.oxford} target="_blank" rel="noopener noreferrer" className="tiny" style={{ color: "#B9CFCC" }}>{s.gapSrc}</a>
             </div>

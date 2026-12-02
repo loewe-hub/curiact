@@ -299,7 +299,7 @@ p { margin: 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
 
 /* Email preview in "What you get" */
-.get-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 32px; align-items: end; }
+.get-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 48px; align-items: start; }
 @media (max-width: 860px) { .get-head { grid-template-columns: 1fr; } }
 .email-preview { margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .email-card { background: #fff; border: 1.5px solid var(--border); border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }

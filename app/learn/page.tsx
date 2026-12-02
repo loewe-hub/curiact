@@ -6,6 +6,7 @@ import { landing } from "@/content/landing";
 import { learn, TOPIC_AREA, TOPIC_DATES } from "@/content/learn";
 import { nodes } from "@/content/map";
 import { toLang } from "@/lib/i18n";
+import { SHOW_MAP } from "@/config/features";
 
 export const metadata = {
   title: "Learn: your blood test, area by area",
@@ -54,7 +55,7 @@ export default async function LearnPage({ searchParams }: { searchParams: Promis
               </Link>
             ))}
           </div>
-          <Link href={`/map${q}`} className="small">{t.mapLink} →</Link>
+          {SHOW_MAP && <Link href={`/map${q}`} className="small">{t.mapLink} →</Link>}
         </section>
 
         <section className="learn-pair" aria-label={t.shareH}>

@@ -10,6 +10,7 @@ import { AREA_NAMES, AREA_ORDER, AREA_UI, AREAS, type AreaId } from "@/content/a
 import { learn, TOPIC_DATES } from "@/content/learn";
 import { nodes } from "@/content/map";
 import { LANGS, LANG_LABEL, type Lang } from "@/lib/i18n";
+import { SHOW_MAP } from "@/config/features";
 
 function load<T>(key: string, fallback: T): T {
   try {
@@ -136,7 +137,7 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
                 ))}
               </ul>
             )}
-            <Link href={`/map${q}`} className="small" style={{ fontWeight: 700 }}>{t.mapLink}</Link>
+            {SHOW_MAP && <Link href={`/map${q}`} className="small" style={{ fontWeight: 700 }}>{t.mapLink}</Link>}
           </section>
         )}
 

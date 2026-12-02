@@ -71,7 +71,7 @@ export const story: Record<Lang, StoryCopy> = {
     ],
     preview: {
       label: "What lands in your inbox",
-      meta: "Curiact · Wednesday, 12:00",
+      meta: "Curiact · Wednesday",
       subject: "Thirty values, and nobody joins the dots",
       body: "Imagine Marco, 47. His blood test results arrive as a PDF. Thirty lines of abbreviations: AST, ALT, HDL, GGT. A number next to each, a range next to that. Nothing in bold.",
       actionH: "One thing to do this week",
@@ -154,7 +154,7 @@ export const story: Record<Lang, StoryCopy> = {
     ],
     preview: {
       label: "Cosa arriva nella tua casella",
-      meta: "Curiact · mercoledì, 12:00",
+      meta: "Curiact · mercoledì",
       subject: "Trenta valori, e nessuno unisce i puntini",
       body: "Immagina Marco, 47 anni. Le sue analisi arrivano in PDF. Trenta righe di sigle: AST, ALT, HDL, GGT. Un numero accanto a ciascuna, un intervallo accanto al numero. Niente in grassetto.",
       actionH: "Una cosa da fare questa settimana",
@@ -237,7 +237,7 @@ export const story: Record<Lang, StoryCopy> = {
     ],
     preview: {
       label: "Was in deinem Postfach landet",
-      meta: "Curiact · Mittwoch, 12:00",
+      meta: "Curiact · Mittwoch",
       subject: "Dreißig Werte, und niemand verbindet die Punkte",
       body: "Stell dir Marco vor, 47. Sein Bluttest kommt als PDF. Dreißig Zeilen Abkürzungen: AST, ALT, HDL, GGT. Neben jeder eine Zahl, daneben ein Bereich. Nichts fett gedruckt.",
       actionH: "Eine Sache für diese Woche",

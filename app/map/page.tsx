@@ -5,10 +5,13 @@ import { LangSwitch } from "@/components/LangSwitch";
 import { MarkerMap } from "@/components/MarkerMap";
 import { landing } from "@/content/landing";
 import { toLang } from "@/lib/i18n";
+import { SHOW_MAP } from "@/config/features";
 
 export const metadata = {
   title: "Your blood test map: beyond \"all good?\"",
   description: "How the markers in your blood test connect: heart, metabolism and the rest of your report. Each marker is a signal, with the evidence and a prompt to ask your AI.",
+  // Hidden while SHOW_MAP is false (config/features.ts): not linked, not indexed.
+  ...(SHOW_MAP ? {} : { robots: { index: false, follow: false } }),
 };
 
 export default async function MapPage({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {

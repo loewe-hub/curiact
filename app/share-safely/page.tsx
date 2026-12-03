@@ -124,7 +124,7 @@ export default async function ShareSafely({ searchParams }: { searchParams: Prom
         <section className="card-lg stack" style={{ gap: 14, background: "var(--primary-dark)", color: "#fff" }}>
           <h2 style={{ color: "#fff" }}>{g.nextH}</h2>
           <p style={{ fontSize: "var(--fs-lead)", opacity: 0.9 }}>{g.nextP}</p>
-          <Link href={signup} className="btn btn-lg" style={{ alignSelf: "flex-start", background: "var(--apricot)", color: "var(--primary-dark)" }}>{g.nextCta}</Link>
+          <Link href={signup.replace(/^\/signup/, "/guides/your-blood-test")} className="btn btn-lg" style={{ alignSelf: "flex-start", background: "var(--apricot)", color: "var(--primary-dark)" }}>{g.nextCta}</Link>
         </section>
 
         <section className="stack" style={{ gap: 10 }}>

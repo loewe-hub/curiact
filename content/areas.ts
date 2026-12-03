@@ -194,7 +194,7 @@ Schließe mit 3 Fragen für meinen Arzt. ${ND.de}`,
     ],
     followUp: followUp({ en: "regular brisk walking", it: "camminare a passo svelto con regolarità", de: "regelmäßiges zügiges Gehen" }),
     topics: [2, 3, 4],
-    deeper: { label: "Open the cholesterol guide", href: "/guide", p: "Open the cholesterol guide when you have a cholesterol result in hand. It walks you through your situation, gives a fuller prompt and checklist, and shows what to bring to your visit." },
+    deeper: { label: "Next: Metabolism", href: "/guides/metabolism", p: "Heart risk often starts with metabolism. How your body handles sugar and fat shows on your report years before diabetes, and it pushes up triglycerides and blood pressure along the way. The Metabolism guide shows how the two connect." },
   },
   metabolism: {
     id: "metabolism",

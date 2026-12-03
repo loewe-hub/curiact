@@ -109,8 +109,8 @@ export const share = {
   prompt:
     "Before we talk about my health: tell me, for the app I'm using right now, where I turn off training on my chats, where my memory settings are, and how to start a temporary chat. Then remind me which personal details I should leave out of what I share with you.",
   nextH: "Ready for the questions?",
-  nextP: "Start with your blood test and cholesterol: one prompt, a checklist, and what to bring to your doctor.",
-  nextCta: "Get the cholesterol guide",
+  nextP: "Start with your blood test: one prompt for the whole report, and the questions to bring to your doctor.",
+  nextCta: "Open the blood test guide",
   sourcesH: "Sources",
   sources: [
     { label: "OpenAI: Memory in ChatGPT", href: "https://help.openai.com/en/articles/8590148-memory-in-chatgpt" },

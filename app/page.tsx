@@ -57,6 +57,9 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
               <p className="eyebrow">{s.youEyebrow}</p>
               <h2 className="display-3">{s.youH}</h2>
               <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.youP}</p>
+              <p className="muted" style={{ fontSize: "var(--fs-body)" }}>
+                {s.youRisk[0]}<Link href={q ? `/share-safely?${q}` : "/share-safely"}>{s.youRisk[1]}</Link>{s.youRisk[2]}<Link href={q ? `/ask-better?${q}` : "/ask-better"}>{s.youRisk[3]}</Link>{s.youRisk[4]}
+              </p>
             </div>
             <div className="tile tile-photo you-tile">
               <img src="/images/curious.webp" alt={t.triad[0].alt} width={960} height={720} loading="eager" className="you-img" />

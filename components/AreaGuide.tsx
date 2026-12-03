@@ -122,8 +122,8 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.markersH}</h2>
             {id === "your-blood-test" ? (
               <ul style={{ margin: 0, paddingLeft: 20 }}>
-                {a.connects.filter((c) => VISIBLE_AREAS.includes(c.to)).map((c) => (
-                  <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: <span lang="en">{c.t}</span></li>
+                {a.connects.map((c) => (
+                  <li key={c.to} style={{ marginBottom: 6 }}>{VISIBLE_AREAS.includes(c.to) ? <Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link> : <strong>{names[c.to].title}</strong>}: <span lang="en">{c.t}</span></li>
                 ))}
               </ul>
             ) : (
@@ -149,8 +149,8 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
               {a.connectsBlocks.map(([head, body]) => <p key={head}><strong>{head}</strong> {body}</p>)}
             </div>
           ) : a.connectsNote ? <p lang="en">{a.connectsNote}</p> : <ul lang="en" style={{ margin: 0, paddingLeft: 20 }}>
-            {a.connects.filter((c) => VISIBLE_AREAS.includes(c.to)).map((c) => (
-              <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: {c.t}</li>
+            {a.connects.map((c) => (
+              <li key={c.to} style={{ marginBottom: 6 }}>{VISIBLE_AREAS.includes(c.to) ? <Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link> : <strong>{names[c.to].title}</strong>}: {c.t}</li>
             ))}
           </ul>}
         </section>

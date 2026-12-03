@@ -35,7 +35,7 @@ export const learn: Record<Lang, {
     shareP: "What to leave out and which settings to switch off before you share health data with your AI.",
     shareCta: "Read the guide",
     seriesTag: "Every Wednesday",
-    seriesH: "One small topic a week",
+    seriesH: "One topic a week",
     seriesP: "Each topic stands on its own and links to its guide. The first eight, from 9 December:",
     issues: [
       "Your blood test isn't a story",
@@ -69,7 +69,7 @@ export const learn: Record<Lang, {
     shareP: "Cosa togliere e quali impostazioni disattivare prima di condividere dati sanitari con la tua AI.",
     shareCta: "Leggi la guida",
     seriesTag: "Ogni mercoledì",
-    seriesH: "Un piccolo tema a settimana",
+    seriesH: "Un tema a settimana",
     seriesP: "Ogni tema è autonomo e rimanda alla sua guida. I primi otto, dal 9 dicembre:",
     issues: [
       "Le tue analisi non raccontano una storia",
@@ -103,7 +103,7 @@ export const learn: Record<Lang, {
     shareP: "Was du weglässt und welche Einstellungen du ausschaltest, bevor du Gesundheitsdaten mit deiner KI teilst.",
     shareCta: "Leitfaden lesen",
     seriesTag: "Jeden Mittwoch",
-    seriesH: "Ein kleines Thema pro Woche",
+    seriesH: "Ein Thema pro Woche",
     seriesP: "Jedes Thema steht für sich und verweist auf seinen Leitfaden. Die ersten acht, ab 9. Dezember:",
     issues: [
       "Dein Bluttest erzählt keine Geschichte",

@@ -22,7 +22,7 @@ export const guidesPage: Record<Lang, {
       { key: "ask", href: "/ask-better", title: "Ask better health questions", desc: "Seven habits and one prompt for any symptom, diagnosis, medication or test.", when: "For any health question beyond your blood test." },
     ],
     ctaH: "Prevention is a marathon, not a sprint.",
-    ctaP: "It's a lot to take in, we know. Every Wednesday we take one small topic, connect the dots and give you one prompt to try with your AI.",
+    ctaP: "It's a lot to take in, we know. Every Wednesday we take one topic, connect the dots and give you one prompt to try with your AI.",
     cta: "Get it weekly",
   },
   it: {
@@ -38,7 +38,7 @@ export const guidesPage: Record<Lang, {
       { key: "ask", href: "/ask-better", title: "Fai domande migliori sulla salute", desc: "Sette abitudini e un prompt per qualsiasi sintomo, diagnosi, farmaco o esame.", when: "Per qualsiasi domanda sulla salute, oltre alle analisi." },
     ],
     ctaH: "La prevenzione è una maratona, non uno sprint.",
-    ctaP: "Sono tante informazioni, lo sappiamo. Ogni mercoledì prendiamo un piccolo tema, uniamo i puntini e ti diamo un prompt da provare con la tua AI.",
+    ctaP: "Sono tante informazioni, lo sappiamo. Ogni mercoledì prendiamo un tema, uniamo i puntini e ti diamo un prompt da provare con la tua AI.",
     cta: "Ricevilo ogni settimana",
   },
   de: {
@@ -54,7 +54,7 @@ export const guidesPage: Record<Lang, {
       { key: "ask", href: "/ask-better", title: "Bessere Gesundheitsfragen stellen", desc: "Sieben Gewohnheiten und ein Prompt für jedes Symptom, jede Diagnose, jedes Medikament oder jeden Test.", when: "Für jede Gesundheitsfrage über deinen Bluttest hinaus." },
     ],
     ctaH: "Vorsorge ist ein Marathon, kein Sprint.",
-    ctaP: "Das ist viel auf einmal, wissen wir. Jeden Mittwoch nehmen wir ein kleines Thema, verbinden die Punkte und geben dir einen Prompt für deine KI.",
+    ctaP: "Das ist viel auf einmal, wissen wir. Jeden Mittwoch nehmen wir ein Thema, verbinden die Punkte und geben dir einen Prompt für deine KI.",
     cta: "Wöchentlich erhalten",
   },
 };

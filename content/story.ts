@@ -21,6 +21,8 @@ export type StoryCopy = {
   youStat: string;
   youStatText: string;
   youP: string;
+  // Second paragraph with two links (3 Dec 2026): [before, share-guide link text, middle, ask-guide link text, after]
+  youRisk: [string, string, string, string, string];
   youSrc: string;
   gapEyebrow: string;
   gapH: string;
@@ -83,6 +85,7 @@ export const story: Record<Lang, StoryCopy> = {
     youStat: "300M+",
     youStatText: "people ask ChatGPT about their health every week.",
     youP: "It's the new way to learn about your health: fast, private, and always there.",
+    youRisk: ["But AI makes mistakes, and its answer is only as good as your question. We help you ", "share your health information more safely", " and ", "ask questions that lead to useful answers", ", so you walk into your doctor's appointment informed."],
     youSrc: "OpenAI, 2026",
     gapEyebrow: "But the answer depends on the question",
     gapH: "The AI often knows. The conversation is the gap.",
@@ -129,7 +132,7 @@ export const story: Record<Lang, StoryCopy> = {
     decideH: "AI is good at explaining. Deciding is different.",
     decideP: "Sharing safely, asking well and learning all lead to one place: a better conversation with your doctor. So use your AI to be informed, and make the decisions together.",
     actH: "Curious? Act.",
-    actP: "Prevention is a marathon, not a sprint. Every Wednesday: one small topic, the dots connected, and one prompt to try with your AI. Free, unsubscribe anytime.",
+    actP: "Prevention is a marathon, not a sprint. Every Wednesday: one topic, the dots connected, and one prompt to try with your AI. Free, unsubscribe anytime.",
     actCta: "Get it weekly",
     decideSrc: "University of Oxford, Nature Medicine 2026",
     notEmergency: "Not for new symptoms or emergencies: see a doctor or call 112",
@@ -166,6 +169,7 @@ export const story: Record<Lang, StoryCopy> = {
     youStat: "300M+",
     youStatText: "persone ogni settimana fanno domande sulla salute a ChatGPT.",
     youP: "È il nuovo modo di informarsi sulla salute: veloce, privato, sempre disponibile.",
+    youRisk: ["Ma l'AI sbaglia, e la risposta vale quanto la domanda. Ti aiutiamo a ", "condividere i tuoi dati sanitari in modo più sicuro", " e a ", "fare domande che portano a risposte utili", ", così arrivi dal medico informato."],
     youSrc: "OpenAI, 2026",
     gapEyebrow: "Ma la risposta dipende dalla domanda",
     gapH: "L'AI spesso sa. Il problema è la conversazione.",
@@ -212,7 +216,7 @@ export const story: Record<Lang, StoryCopy> = {
     decideH: "L'AI è brava a spiegare. Decidere è un'altra cosa.",
     decideP: "Condividere in sicurezza, fare le domande giuste e continuare a imparare portano allo stesso punto: una conversazione migliore con il tuo medico. Usa la tua AI per informarti, e prendete le decisioni insieme.",
     actH: "Curious? Act.",
-    actP: "La prevenzione è una maratona, non uno sprint. Ogni mercoledì: un piccolo tema, i puntini uniti e un prompt da provare con la tua AI. Gratis, disiscrizione quando vuoi.",
+    actP: "La prevenzione è una maratona, non uno sprint. Ogni mercoledì: un tema, i puntini uniti e un prompt da provare con la tua AI. Gratis, disiscrizione quando vuoi.",
     actCta: "Ricevilo ogni settimana",
     decideSrc: "Università di Oxford, Nature Medicine 2026",
     notEmergency: "Non per sintomi nuovi o emergenze: rivolgiti a un medico o chiama il 112",
@@ -249,6 +253,7 @@ export const story: Record<Lang, StoryCopy> = {
     youStat: "300 Mio.+",
     youStatText: "Menschen stellen ChatGPT jede Woche Gesundheitsfragen.",
     youP: "Das ist der neue Weg, sich über Gesundheit zu informieren: schnell, privat, immer da.",
+    youRisk: ["Aber KI macht Fehler, und ihre Antwort ist nur so gut wie deine Frage. Wir helfen dir, ", "deine Gesundheitsdaten sicherer zu teilen", " und ", "Fragen zu stellen, die zu brauchbaren Antworten führen", ", damit du informiert zu deinem Arzttermin gehst."],
     youSrc: "OpenAI, 2026",
     gapEyebrow: "Aber die Antwort hängt von der Frage ab",
     gapH: "Die KI weiß es oft. Das Gespräch ist die Lücke.",
@@ -295,7 +300,7 @@ export const story: Record<Lang, StoryCopy> = {
     decideH: "KI kann gut erklären. Entscheiden ist etwas anderes.",
     decideP: "Sicher teilen, gut fragen und weiter lernen führen zum selben Ziel: einem besseren Gespräch mit deinem Arzt. Nutze deine KI, um informiert zu sein, und trefft die Entscheidungen gemeinsam.",
     actH: "Curious? Act.",
-    actP: "Vorsorge ist ein Marathon, kein Sprint. Jeden Mittwoch: ein kleines Thema, die Punkte verbunden, und ein Prompt für deine KI. Kostenlos, jederzeit abbestellbar.",
+    actP: "Vorsorge ist ein Marathon, kein Sprint. Jeden Mittwoch: ein Thema, die Punkte verbunden, und ein Prompt für deine KI. Kostenlos, jederzeit abbestellbar.",
     actCta: "Wöchentlich erhalten",
     decideSrc: "Universität Oxford, Nature Medicine 2026",
     notEmergency: "Nicht für neue Beschwerden oder Notfälle: geh zum Arzt oder ruf 112 an",

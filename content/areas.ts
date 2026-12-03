@@ -26,6 +26,9 @@ export type Area = {
 
 export const AREA_ORDER: AreaId[] = ["your-blood-test", "heart", "metabolism", "kidneys", "blood", "brain"];
 
+// Guides listed on the site (3 Dec 2026): kidneys, blood and brain hidden for now (pages still exist, unlisted).
+export const VISIBLE_AREAS: AreaId[] = ["your-blood-test", "heart", "metabolism"];
+
 export const AREA_NAMES: Record<Lang, Record<AreaId, { title: string; tagline: string }>> = {
   en: {
     "your-blood-test": { title: "Your blood test", tagline: "What a standard report checks, and how to read it as a whole." },

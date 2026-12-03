@@ -42,7 +42,7 @@ export default async function PromptPageView({ params }: { params: Promise<{ slu
       ) : null}
 
       <div className="stack" style={{ gap: 10, borderTop: "1px solid var(--border)", paddingTop: 18 }}>
-        <Link href={`/learn/${p.guide}`} className="btn btn-outline" style={{ alignSelf: "flex-start" }}>{p.guideLabel} →</Link>
+        <Link href={`/guides/${p.guide}`} className="btn btn-outline" style={{ alignSelf: "flex-start" }}>{p.guideLabel} →</Link>
         <p className="tiny subtle">Educational content, not medical advice, and an AI can be wrong. Decide with your doctor. If you have chest pain or sudden symptoms, call 112.</p>
       </div>
     </SimplePage>

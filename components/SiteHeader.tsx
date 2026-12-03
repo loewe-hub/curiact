@@ -14,7 +14,7 @@ export function SiteHeader({ lang, path, animated = false }: { lang: Lang; path:
         <Brand href={`/${q}`} animated={animated} />
         <nav aria-label="Main" className="nav">
           <Link href={`/${q}#compare`} className="hide-sm">{t.nav.how}</Link>
-          <Link href={`/learn${q}`}>{t.nav.learn}</Link>
+          <Link href={`/guides${q}`}>{t.nav.learn}</Link>
           <Link href={`/signup${q}`} className="btn btn-small">{t.nav.cta}</Link>
           <LangSwitch current={lang} path={path} />
         </nav>

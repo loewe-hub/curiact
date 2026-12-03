@@ -6,7 +6,7 @@ import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { SendToAI } from "@/components/SendToAI";
 import { useEffect, useState } from "react";
-import { AREA_NAMES, AREA_ORDER, AREA_UI, AREAS, type AreaId } from "@/content/areas";
+import { AREA_NAMES, AREA_UI, AREAS, VISIBLE_AREAS, type AreaId } from "@/content/areas";
 import { learn, TOPIC_DATES } from "@/content/learn";
 import { nodes } from "@/content/map";
 import { LANGS, LANG_LABEL, type Lang } from "@/lib/i18n";
@@ -90,7 +90,7 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
         <div className="narrow stack" style={{ paddingTop: 24, paddingBottom: 40, gap: 18 }}>
           <div className="row" style={{ alignItems: "center", gap: 10, justifyContent: "space-between" }}>
             <Link href={`/${q}`} style={{ textDecoration: "none", fontFamily: "var(--font-head)", fontWeight: 800, fontSize: "var(--fs-h3)", letterSpacing: "-0.03em", color: "#fff" }}>Curi<span style={{ color: "var(--apricot)" }}>act</span></Link>
-            <Link href={`/learn${q}`} className="small no-print" style={{ color: "var(--mint)" }}>← {t.back}</Link>
+            <Link href={`/guides${q}`} className="small no-print" style={{ color: "var(--mint)" }}>← {t.back}</Link>
           </div>
           <div className="row no-print" style={{ gap: "12px 28px", alignItems: "center" }}>
             <Switch label={t.read} value={lang} onChange={setLang} />
@@ -122,8 +122,8 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.markersH}</h2>
             {id === "your-blood-test" ? (
               <ul style={{ margin: 0, paddingLeft: 20 }}>
-                {a.connects.map((c) => (
-                  <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/learn/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: <span lang="en">{c.t}</span></li>
+                {a.connects.filter((c) => VISIBLE_AREAS.includes(c.to)).map((c) => (
+                  <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: <span lang="en">{c.t}</span></li>
                 ))}
               </ul>
             ) : (
@@ -149,8 +149,8 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
               {a.connectsBlocks.map(([head, body]) => <p key={head}><strong>{head}</strong> {body}</p>)}
             </div>
           ) : a.connectsNote ? <p lang="en">{a.connectsNote}</p> : <ul lang="en" style={{ margin: 0, paddingLeft: 20 }}>
-            {a.connects.map((c) => (
-              <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/learn/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: {c.t}</li>
+            {a.connects.filter((c) => VISIBLE_AREAS.includes(c.to)).map((c) => (
+              <li key={c.to} style={{ marginBottom: 6 }}><Link href={`/guides/${c.to}${q}`}><strong>{names[c.to].title}</strong></Link>: {c.t}</li>
             ))}
           </ul>}
         </section>
@@ -231,8 +231,8 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
         </div>
 
         <nav className="area-next no-print" aria-label={t.back}>
-          {AREA_ORDER.filter((x) => x !== id).map((x) => (
-            <Link key={x} href={`/learn/${x}${q}`} className="pill-link">{names[x].title}</Link>
+          {VISIBLE_AREAS.filter((x) => x !== id).map((x) => (
+            <Link key={x} href={`/guides/${x}${q}`} className="pill-link">{names[x].title}</Link>
           ))}
         </nav>
 

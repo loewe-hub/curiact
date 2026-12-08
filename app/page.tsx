@@ -36,39 +36,25 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
           <Link href={q ? `/guides/your-blood-test?${q}#prompt` : "/guides/your-blood-test#prompt"} className="cx-rise hero-results">{s.heroResults}</Link>
         </section>
 
-        <section aria-label={s.stepsLabel} className="wrap" style={{ paddingBottom: 64 }}>
-          <p className="eyebrow" style={{ marginBottom: 14 }}>{s.stepsLabel}</p>
-          <ol className="how-steps">
-            {s.steps.map((x, i) => (
-              <li key={x.h} className="how-step">
-                <span className="how-n" aria-hidden="true">{i + 1}</span>
-                <div className="stack" style={{ gap: 4 }}>
-                  <p className="tile-h" style={{ fontSize: "var(--fs-h3)" }}>{x.h}</p>
-                  <p className="muted small">{x.p}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+        <section id="stat" aria-label={s.youStatText} className="wrap" style={{ paddingBottom: 48 }}>
+          <div className="tile tile-photo stat-band">
+            <img src="/images/curious.webp" alt={t.triad[0].alt} width={960} height={720} loading="eager" className="you-img" />
+            <div className="stack" style={{ gap: 6, padding: "24px 32px", justifyContent: "center" }}>
+              <p className="stat-n">{s.youStat}</p>
+              <p style={{ fontSize: "var(--fs-lead)" }}>{s.youStatText}</p>
+              <a href={SOURCES.openai} target="_blank" rel="noopener noreferrer" className="tiny subtle">{s.youSrc}</a>
+            </div>
+          </div>
         </section>
 
         <section id="you" aria-label={s.youEyebrow} className="wrap" style={{ paddingBottom: 64 }}>
-          <div className="you-grid">
-            <div className="stack" style={{ gap: 12 }}>
-              <p className="eyebrow">{s.youEyebrow}</p>
-              <h2 className="display-3">{s.youH}</h2>
-              <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.youP}</p>
-              <p className="muted" style={{ fontSize: "var(--fs-body)" }}>
-                {s.youRisk[0]}<Link href={q ? `/share-safely?${q}` : "/share-safely"}>{s.youRisk[1]}</Link>{s.youRisk[2]}<Link href={q ? `/ask-better?${q}` : "/ask-better"}>{s.youRisk[3]}</Link>{s.youRisk[4]}
-              </p>
-            </div>
-            <div className="tile tile-photo you-tile">
-              <img src="/images/curious.webp" alt={t.triad[0].alt} width={960} height={720} loading="eager" className="you-img" />
-              <div className="stack" style={{ gap: 4, padding: "16px 20px" }}>
-                <p className="stat-n" style={{ fontSize: "var(--fs-num)" }}>{s.youStat}</p>
-                <p style={{ fontSize: "var(--fs-body)" }}>{s.youStatText}</p>
-                <a href={SOURCES.openai} target="_blank" rel="noopener noreferrer" className="tiny subtle">{s.youSrc}</a>
-              </div>
-            </div>
+          <div className="stack" style={{ gap: 12, maxWidth: 820 }}>
+            <p className="eyebrow">{s.youEyebrow}</p>
+            <h2 className="display-3">{s.youH}</h2>
+            <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.youP}</p>
+            <p className="muted" style={{ fontSize: "var(--fs-body)" }}>
+              {s.youRisk[0]}<Link href={q ? `/share-safely?${q}` : "/share-safely"}>{s.youRisk[1]}</Link>{s.youRisk[2]}<Link href={q ? `/ask-better?${q}` : "/ask-better"}>{s.youRisk[3]}</Link>{s.youRisk[4]}
+            </p>
           </div>
         </section>
 
@@ -116,46 +102,68 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
           </div>
         </section>
 
-        <section id="get" className="wrap stack" style={{ gap: 24, paddingTop: 64, paddingBottom: 20 }} aria-label={s.pillarsEyebrow}>
+        <section aria-label={s.stepsLabel} className="wrap" style={{ paddingTop: 64, paddingBottom: 64 }}>
+          <p className="eyebrow" style={{ marginBottom: 14 }}>{s.stepsLabel}</p>
+          <ol className="how-steps">
+            {s.steps.map((x, i) => (
+              <li key={x.h} className="how-step">
+                <span className="how-n" aria-hidden="true">{i + 1}</span>
+                <div className="stack" style={{ gap: 4 }}>
+                  <p className="tile-h" style={{ fontSize: "var(--fs-h3)" }}>{x.h}</p>
+                  <p className="muted small">{x.p}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="get" className="wrap stack" style={{ gap: 24, paddingBottom: 20 }} aria-label={s.pillarsEyebrow}>
           <div className="get-head">
             <div className="stack" style={{ gap: 12, maxWidth: 760 }}>
               <p className="eyebrow">{s.pillarsEyebrow}</p>
               <h2 className="display-2">{s.pillarsH}</h2>
               <div className="stack" style={{ gap: 8, marginTop: 8 }}>
-                <p className="tiny" style={{ fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--terracotta)" }}>{s.comingH}</p>
-                <ol className="stack" style={{ gap: 6, paddingLeft: 20, margin: 0 }}>
-                  {s.coming.map((c) => <li key={c} style={{ fontSize: "var(--fs-body)" }}>{c}</li>)}
-                </ol>
+                <p className="tile-h">{s.comingH}</p>
+                <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.comingP}</p>
               </div>
+              <div className="stack" style={{ gap: 8, marginTop: 4 }}>
+                <p className="tiny" style={{ fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--terracotta)" }}>{s.exampleH}</p>
+                <ul className="stack" style={{ gap: 6, paddingLeft: 20, margin: 0 }}>
+                  {s.coming.map((c) => <li key={c} style={{ fontSize: "var(--fs-body)" }}>{c}</li>)}
+                  <li style={{ fontSize: "var(--fs-body)", listStyle: "none", marginLeft: -20 }} className="muted">{s.exampleMore}</li>
+                </ul>
+              </div>
+              <Link href={signup} className="btn" style={{ alignSelf: "flex-start", marginTop: 8 }}>{s.actCta}</Link>
             </div>
             <EmailPreview p={s.preview} />
           </div>
-          <div className="grid-auto">
+          <div className="stack">
             {s.pillars.map((x) => (
               <div key={x.h} className="tile stack pillar" style={{ gap: 14 }}>
                 <p className="tile-h">{x.h}</p>
                 <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{x.p}</p>
                 <div className="row" style={{ gap: 12, alignItems: "center", marginTop: "auto", justifyContent: "space-between" }}>
                   <span className="tiny" style={{ fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--terracotta)" }}>{x.tag}</span>
-                  {x.cta && x.link && <Link href={x.link === "share" ? (q ? `/share-safely?${q}` : "/share-safely") : x.link === "learn" ? (q ? `/guides?${q}` : "/guides") : x.link === "ask" ? (q ? `/ask-better?${q}` : "/ask-better") : signup} className="btn btn-small">{x.cta}</Link>}
+                  {x.cta && <Link href={q ? `/guides?${q}` : "/guides"} className="btn btn-small">{x.cta}</Link>}
                 </div>
               </div>
             ))}
           </div>
         </section>
 
-        <section id="decide" aria-label={s.decideEyebrow} className="wrap" style={{ paddingBottom: 64 }}>
-          <div className="card-lg decide-band">
+        <div className="decide-lead" aria-hidden="true"><span /></div>
+        <section id="decide" aria-label={s.decideEyebrow} className="decide-full">
+          <div className="decide-inner">
             <img src="/images/decide.webp" alt={t.triad[2].alt} width={960} height={720} loading="lazy" className="decide-band-img" />
-            <div className="stack" style={{ gap: 10, minWidth: 0 }}>
-              <p className="eyebrow">{s.decideEyebrow}</p>
-              <h2 className="tile-h">{s.decideH}</h2>
-              <p className="muted" style={{ fontSize: "var(--fs-body)" }}>{s.decideP}</p>
+            <div className="stack" style={{ gap: 12, minWidth: 0 }}>
+              <p className="eyebrow" style={{ color: "var(--apricot)" }}>{s.decideEyebrow}</p>
+              <h2 className="display-2" style={{ color: "#fff" }}>{s.decideH}</h2>
+              <p style={{ fontSize: "var(--fs-lead)", color: "#E6F2EF" }}>{s.decideP}</p>
             </div>
           </div>
         </section>
 
-        <section aria-label={t.principlesH} className="wrap" style={{ paddingBottom: 64 }}>
+        <section aria-label={t.principlesH} className="wrap" style={{ paddingTop: 64, paddingBottom: 64 }}>
           <div className="stack" style={{ gap: 18 }}>
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{t.principlesH}</h2>
             <div className="grid-tiles">

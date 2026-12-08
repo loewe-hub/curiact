@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/i18n";
 
 // Landing story (22 Nov 2026): behaviour → gap → same AI, different conversation → how → decide.
-// Side-by-side excerpts are real ChatGPT answers (November 2026), shortened. IT/DE show them translated and say so.
+// Side-by-side excerpts are real ChatGPT answers (left: November 2026; right: rerun of the Heart guide prompt, 8 Dec 2026), shortened. IT/DE show them translated and say so.
 
 type Bubble = { who: "you" | "ai"; text: string };
 type Side = { tag: string; title: string; bubbles: Bubble[]; note: string; outcomeLabel: string; outcome: string[] };
@@ -118,15 +118,15 @@ export const story: Record<Lang, StoryCopy> = {
       tag: "With Curiact",
       title: "Starts with you",
       bubbles: [
-        { who: "you", text: "I just got my cholesterol results: LDL 170 mg/dL, total 244, HDL 52, triglycerides 110, fasting. I'm male, in my mid 30s. Do not diagnose me. First ask me the questions you need, one at a time. […] At the end, write a one-page summary for my doctor: my values, what we discussed and my questions." },
-        { who: "ai", text: "Having normal triglycerides and reasonably favourable HDL does not cancel out an elevated LDL." },
-        { who: "ai", text: "I would not draw a conclusion about your overall cardiovascular risk from this report alone." },
+        { who: "you", text: "Here is my blood test: LDL 170 mg/dL, total cholesterol 244, HDL 52, triglycerides 110, fasting. I'm male, in my mid 30s. […] Tell me which inputs to a cardiovascular risk score are missing and ask me for them. […] End with the 3 questions most worth asking my doctor. Don't diagnose me." },
+        { who: "ai", text: "At your age, these results do not tell us your actual cardiovascular risk on their own, but your LDL deserves attention." },
+        { who: "ai", text: "LDL of 170 at 35 should not be dismissed simply because you are young and otherwise healthy. The important question is whether this represents an inherited tendency or another identifiable cause." },
       ],
-      note: "It asked about age, blood pressure, lifestyle and family first, then checked official sources for where you live.",
+      note: "It asked about blood pressure, smoking, family and other conditions, and checked the current European guideline.",
       outcomeLabel: "You leave with",
-      outcome: ["A one-page summary for your doctor", "6 questions, incl. Lp(a) and inherited causes", "What's covered where you live"],
+      outcome: ["3 questions for your doctor, incl. inherited causes", "Tests to ask about, incl. Lp(a) and ApoB", "What could explain the LDL"],
     },
-    sbsNote: "ChatGPT, November 2026. Example values; prompts and answers shortened. Your answers will differ.",
+    sbsNote: "ChatGPT, December 2026. Example values; prompts and answers shortened. Your answers will differ.",
     sbsTry: "Try this prompt with your own results →",
     comingH: "Coming up on Wednesdays",
     comingP: "A bite-sized email that explains one prevention topic, connects it to the bigger picture, and gives you a prompt to apply it to yourself.",
@@ -204,15 +204,15 @@ export const story: Record<Lang, StoryCopy> = {
       tag: "Con Curiact",
       title: "Parte da te",
       bubbles: [
-        { who: "you", text: "Ho appena ricevuto le analisi del colesterolo: LDL 170 mg/dL, totale 244, HDL 52, trigliceridi 110, a digiuno. Sono un uomo di circa 35 anni. Non farmi diagnosi. Prima fammi, una alla volta, le domande che ti servono. […] Alla fine scrivimi un riassunto di una pagina per il medico: i miei valori, cosa abbiamo discusso e le mie domande." },
-        { who: "ai", text: "Trigliceridi nella norma e un HDL abbastanza favorevole non annullano un LDL elevato." },
-        { who: "ai", text: "Da questo referto da solo non trarrei conclusioni sul tuo rischio cardiovascolare complessivo." },
+        { who: "you", text: "Ecco le mie analisi: LDL 170 mg/dL, colesterolo totale 244, HDL 52, trigliceridi 110, a digiuno. Sono un uomo di circa 35 anni. […] Dimmi quali dati di un punteggio di rischio cardiovascolare mancano e chiedimeli. […] Chiudi con le 3 domande più utili da fare al mio medico. Non farmi diagnosi." },
+        { who: "ai", text: "Alla tua età questi risultati da soli non dicono quale sia il tuo rischio cardiovascolare reale, ma il tuo LDL merita attenzione." },
+        { who: "ai", text: "Un LDL di 170 a 35 anni non va liquidato solo perché sei giovane e per il resto in salute. La domanda importante è se si tratti di una tendenza ereditaria o di un'altra causa identificabile." },
       ],
-      note: "Ha chiesto prima età, pressione, stile di vita e familiarità, poi ha cercato fonti ufficiali per dove vivi.",
+      note: "Ha chiesto di pressione, fumo, familiarità e altre condizioni, e ha controllato la linea guida europea attuale.",
       outcomeLabel: "Ne esci con",
-      outcome: ["Un riassunto di una pagina per il medico", "6 domande, incl. Lp(a) e cause ereditarie", "Cosa è coperto dove vivi"],
+      outcome: ["3 domande per il medico, incl. cause ereditarie", "Esami da chiedere, incl. Lp(a) e ApoB", "Cosa potrebbe spiegare l'LDL"],
     },
-    sbsNote: "ChatGPT, novembre 2026. Valori di esempio; prompt e risposte abbreviati e tradotti. Le tue risposte saranno diverse.",
+    sbsNote: "ChatGPT, dicembre 2026. Valori di esempio; prompt e risposte abbreviati e tradotti. Le tue risposte saranno diverse.",
     sbsTry: "Prova questo prompt con i tuoi risultati →",
     comingH: "Nei prossimi mercoledì",
     comingP: "Una breve email che spiega un tema di prevenzione, lo collega al quadro generale e ti dà un prompt per applicarlo a te.",
@@ -290,15 +290,15 @@ export const story: Record<Lang, StoryCopy> = {
       tag: "Mit Curiact",
       title: "Beginnt mit dir",
       bubbles: [
-        { who: "you", text: "Ich habe gerade meine Cholesterinwerte bekommen: LDL 170 mg/dL, gesamt 244, HDL 52, Triglyceride 110, nüchtern. Ich bin ein Mann, Mitte 30. Stelle keine Diagnose. Stell mir zuerst nacheinander die Fragen, die du brauchst. […] Schreib mir am Ende eine einseitige Zusammenfassung für meinen Arzt: meine Werte, was wir besprochen haben und meine Fragen." },
-        { who: "ai", text: "Normale Triglyceride und ein recht günstiges HDL heben ein erhöhtes LDL nicht auf." },
-        { who: "ai", text: "Aus diesem Befund allein würde ich keine Schlüsse über dein gesamtes Herz-Kreislauf-Risiko ziehen." },
+        { who: "you", text: "Hier ist mein Bluttest: LDL 170 mg/dl, Gesamtcholesterin 244, HDL 52, Triglyceride 110, nüchtern. Ich bin ein Mann, Mitte 30. […] Sag mir, welche Angaben für einen Herz-Kreislauf-Risikoscore fehlen, und frag mich danach. […] Schließ mit den 3 wichtigsten Fragen für meine Ärztin oder meinen Arzt. Stell keine Diagnose." },
+        { who: "ai", text: "In deinem Alter sagen diese Werte allein nichts über dein tatsächliches Herz-Kreislauf-Risiko, aber dein LDL verdient Aufmerksamkeit." },
+        { who: "ai", text: "Ein LDL von 170 mit 35 sollte man nicht abtun, nur weil du jung und sonst gesund bist. Die wichtige Frage ist, ob eine erbliche Veranlagung dahintersteckt oder eine andere erkennbare Ursache." },
       ],
-      note: "Sie fragte zuerst nach Alter, Blutdruck, Lebensstil und Familie und suchte dann offizielle Quellen für deinen Wohnort.",
+      note: "Sie fragte nach Blutdruck, Rauchen, Familie und weiteren Erkrankungen und prüfte die aktuelle europäische Leitlinie.",
       outcomeLabel: "Du gehst mit",
-      outcome: ["Einer einseitigen Zusammenfassung für deinen Arzt", "6 Fragen, inkl. Lp(a) und erbliche Ursachen", "Was an deinem Wohnort übernommen wird"],
+      outcome: ["3 Fragen für deine Ärztin oder deinen Arzt, inkl. erblicher Ursachen", "Tests, nach denen du fragen kannst, inkl. Lp(a) und ApoB", "Was das LDL erklären könnte"],
     },
-    sbsNote: "ChatGPT, November 2026. Beispielwerte; Prompts und Antworten gekürzt und übersetzt. Deine Antworten werden anders sein.",
+    sbsNote: "ChatGPT, Dezember 2026. Beispielwerte; Prompts und Antworten gekürzt und übersetzt. Deine Antworten werden anders sein.",
     sbsTry: "Probier diesen Prompt mit deinen eigenen Werten →",
     comingH: "Die nächsten Mittwoche",
     comingP: "Eine kurze E-Mail, die ein Vorsorgethema erklärt, es mit dem großen Ganzen verbindet und dir einen Prompt gibt, um es auf dich anzuwenden.",

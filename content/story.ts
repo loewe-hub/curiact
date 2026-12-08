@@ -67,7 +67,7 @@ export const story: Record<Lang, StoryCopy> = {
     heroLabel: "Free weekly newsletter on preventive health",
     heroLine: "Use your AI to have a real say in your health decisions.",
     heroSub: "The warning signs often show up years before anything goes wrong. Every Wednesday: 1 prevention topic and 1 prompt to apply to your own situation, with or without test results.",
-    heroResults: "Got results already? Use the free prompt now →",
+    heroResults: "Got results already? Open the free guide →",
     stepsLabel: "How it works",
     steps: [
       { h: "Pick your topic", p: "A topic from the newsletter, a guide, or your own results." },
@@ -153,7 +153,7 @@ export const story: Record<Lang, StoryCopy> = {
     heroLabel: "Newsletter settimanale gratuita sulla prevenzione",
     heroLine: "Usa la tua AI per avere voce in capitolo nelle decisioni sulla tua salute.",
     heroSub: "I primi segnali spesso arrivano anni prima che qualcosa vada storto. Ogni mercoledì: 1 tema di prevenzione e 1 prompt da applicare alla tua situazione, con o senza analisi.",
-    heroResults: "Hai già le analisi? Usa subito il prompt gratuito →",
+    heroResults: "Hai già le analisi? Apri la guida gratuita →",
     stepsLabel: "Come funziona",
     steps: [
       { h: "Scegli il tuo tema", p: "Un tema della newsletter, una guida o i tuoi risultati." },
@@ -239,7 +239,7 @@ export const story: Record<Lang, StoryCopy> = {
     heroLabel: "Kostenloser wöchentlicher Newsletter zur Vorsorge",
     heroLine: "Nutze deine KI, um bei deinen Gesundheitsentscheidungen wirklich mitzureden.",
     heroSub: "Die ersten Warnzeichen zeigen sich oft Jahre, bevor etwas passiert. Jeden Mittwoch: 1 Vorsorgethema und 1 Prompt für deine eigene Situation, mit oder ohne Befund.",
-    heroResults: "Schon Ergebnisse? Nutze jetzt den kostenlosen Prompt →",
+    heroResults: "Schon Ergebnisse? Öffne den kostenlosen Leitfaden →",
     stepsLabel: "So funktioniert's",
     steps: [
       { h: "Wähl dein Thema", p: "Ein Thema aus dem Newsletter, ein Leitfaden oder deine eigenen Ergebnisse." },

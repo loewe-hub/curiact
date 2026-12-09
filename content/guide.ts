@@ -71,34 +71,34 @@ export const ui: Record<Lang, Record<string, string>> = {
   },
   de: {
     access: "Zugang für Abonnenten", preview: "Vorschaumodus: Zugangsprüfung aus", read: "Lesen auf", prompt: "Prompt auf",
-    tag: "Leitfaden 01 · Cholesterin", h1: "Kenne deinen Cholesterin-Zielwert",
+    tag: "Leitfaden 01 · Cholesterin", h1: "Kenne Deinen Cholesterin-Zielwert",
     sub: "Dein Cholesterin ist nicht „normal“ oder „hoch“. Es liegt im Zielbereich oder nicht, und das Ziel ist persönlich.",
     forWho: "Für Erwachsene mit einem Lipidprofil, mit oder ohne Medikamente.",
-    missH: "1. Was die meisten übersehen", situationH: "2. Deine Situation in 5 Fragen", situationP: "Kläre das, bevor du anfängst.",
-    reportH: "3. Die Sprache deines Befunds",
-    reportP: "Dein Laborbefund nutzt ein paar Begriffe, die das ganze Gespräch prägen. Hier werden sie erklärt, nicht was deine Werte für dich bedeuten: Das klärst du mit deiner KI und deinem Arzt.",
-    rangeHead: "Der Referenzbereich ist nicht dein Zielwert.",
+    missH: "1. Was die meisten übersehen", situationH: "2. Deine Situation in 5 Fragen", situationP: "Kläre das, bevor Du anfängst.",
+    reportH: "3. Die Sprache Deines Befunds",
+    reportP: "Dein Laborbefund nutzt ein paar Begriffe, die das ganze Gespräch prägen. Hier werden sie erklärt, nicht was Deine Werte für Dich bedeuten: Das klärst Du mit Deiner KI und Deinem Arzt.",
+    rangeHead: "Der Referenzbereich ist nicht Dein Zielwert.",
     rangeBody: "Der „normale“ Bereich im Befund beschreibt die Bevölkerung. Dein Ziel ist persönlich: Die europäischen Leitlinien (ESC/EAS 2019) legen LDL-Ziele nach kardiovaskulärer Risikokategorie fest, nicht eine Zahl für alle.",
     guideline: "Zur Leitlinie",
-    setupH: "Bevor du startest: Richte deine KI sicher ein", setupIntro: "Zwei Minuten, einmalig. Die meisten ändern diese Einstellungen nie.",
-    setup1: "Schwärze Name, Steuer-ID, Patientennummer und Adresse auf dem Befund, bevor du ihn hochlädst. Deine KI braucht die Werte, nicht deine Identität.",
+    setupH: "Bevor Du startest: Richte Deine KI sicher ein", setupIntro: "Zwei Minuten, einmalig. Die meisten ändern diese Einstellungen nie.",
+    setup1: "Schwärze Name, Versichertennummer, Patientennummer und Adresse auf dem Befund, bevor Du ihn hochlädst. Deine KI braucht die Werte, nicht Deine Identität.",
     setup2: "Schalte das Modelltraining aus. ChatGPT: Einstellungen → Datenkontrollen → „Das Modell für alle verbessern“. Claude: Einstellungen → Datenschutz → „Claude verbessern helfen“. Gemini: „Aktivitäten speichern“ ausschalten.",
     setup3: "Für eine einmalige Gesundheitsfrage nutze einen temporären Chat (ChatGPT, Gemini) oder einen Inkognito-Chat (Claude).",
-    setup4: "Kopiere, was du behalten willst, etwa die Zusammenfassung für den Arzt, in deine eigenen Notizen.",
-    setupNote: "Menünamen ändern sich ab und zu. Wenn du eine Einstellung nicht findest, frag deine KI: „Wo schalte ich das Training mit meinen Chats aus?“",
+    setup4: "Kopiere, was Du behalten willst, etwa die Zusammenfassung für den Arzt, in Deine eigenen Notizen.",
+    setupNote: "Menünamen ändern sich ab und zu. Wenn Du eine Einstellung nicht findest, frag Deine KI: „Wo schalte ich das Training mit meinen Chats aus?“",
     b4: "Antworten prüfen",
-    promptH: "4. Ein Prompt für deine KI", promptIntro: "Tippe unten auf deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Dann deinen Befund anhängen (Foto oder Werte). Deine KI fragt nach, was sie braucht.",
-    copyPrompt: "Ganzen Prompt kopieren", copy: "Kopieren", copied: "Kopiert", showFull: "Ganzen Prompt zeigen", fullNote: "Der ganze Prompt bittet deine KI außerdem, keine Diagnose zu stellen, offizielle Quellen für deinen Wohnort zu nutzen und mit einer Zusammenfassung für deinen Arzt zu enden.",
-    nudgeHead: "Ein Tipp:", nudge: "Beantworte die Fragen deiner KI ehrlich. Sie ist nur so gut wie das, was du ihr erzählst.",
-    checkH: "Hat deine KI das angesprochen?", checkIntro: "Hake ab, was vorkam. Für alles andere: Frage kopieren und stellen.", mapLink: "Sieh auf der Karte, wie diese Werte zusammenhängen",
+    promptH: "4. Ein Prompt für Deine KI", promptIntro: "Tippe unten auf Deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Dann Deinen Befund anhängen (Foto oder Werte). Deine KI fragt nach, was sie braucht.",
+    copyPrompt: "Ganzen Prompt kopieren", copy: "Kopieren", copied: "Kopiert", showFull: "Ganzen Prompt zeigen", fullNote: "Der ganze Prompt bittet Deine KI außerdem, keine Diagnose zu stellen, offizielle Quellen für Deinen Wohnort zu nutzen und mit einer Zusammenfassung für Deinen Arzt zu enden.",
+    nudgeHead: "Ein Tipp:", nudge: "Beantworte die Fragen Deiner KI ehrlich. Sie ist nur so gut wie das, was Du ihr erzählst.",
+    checkH: "Hat Deine KI das angesprochen?", checkIntro: "Hake ab, was vorkam. Für alles andere: Frage kopieren und stellen.", mapLink: "Sieh auf der Karte, wie diese Werte zusammenhängen",
     progress: "{n} von {t}", b1: "Das ganze Bild verstehen", b2: "Was ich selbst tun kann", b3: "Tests und Angebote vor Ort",
-    confirm: "Bevor du etwas buchst, frag bei der offiziellen Terminstelle oder Apotheke nach. Preise und Angebote ändern sich.",
+    confirm: "Bevor Du etwas buchst, frag bei der offiziellen Terminstelle oder Apotheke nach. Preise und Angebote ändern sich.",
     saved: "Deine Häkchen bleiben nur in diesem Browser. Wir sehen sie nie.",
     visitH: "5. Dein Termin, Schritt für Schritt", print: "Drucken / als PDF speichern",
     enOnly: "Dieser Abschnitt ist noch auf Englisch: Die Übersetzung wird geprüft.",
-    footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit deinem Arzt.",
+    footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit Deinem Arzt.",
     emergency: "Bei Brustschmerz oder Druck auf der Brust, plötzlicher Atemnot, einseitiger Schwäche oder verwaschener Sprache sofort 112 anrufen. Frag keine KI.",
-    deniedH: "Dieser Leitfaden ist für Abonnenten", deniedP: "Öffne ihn mit dem persönlichen Link aus deiner Willkommens-E-Mail. Noch nicht dabei? Es ist kostenlos.", deniedCta: "Kostenlosen Leitfaden holen",
+    deniedH: "Dieser Leitfaden ist für Abonnenten", deniedP: "Öffne ihn mit dem persönlichen Link aus Deiner Willkommens-E-Mail. Noch nicht dabei? Es ist kostenlos.", deniedCta: "Kostenlosen Leitfaden holen",
   },
 };
 
@@ -118,10 +118,10 @@ export const miss: Record<Lang, [string, string][]> = {
     ["Il danno si accumula in silenzio per decenni.", "Non ci sono sintomi prima di un infarto o di un ictus: per questo i valori contano a 40 anni, non dopo un evento."],
   ],
   de: [
-    ["„Normal“ im Laborbefund ist nicht dein Zielwert.", "Der Referenzbereich beschreibt die Bevölkerung, nicht dein Risiko. Du kannst „normal“ sein und deutlich über deinem Ziel liegen."],
+    ["„Normal“ im Laborbefund ist nicht Dein Zielwert.", "Der Referenzbereich beschreibt die Bevölkerung, nicht Dein Risiko. Du kannst „normal“ sein und deutlich über Deinem Ziel liegen."],
     ["Die wenigsten haben je ihr Lp(a) messen lassen.", "Es kann ein erbliches Risiko zeigen, das LDL nicht zeigt."],
     ["LDL kann gut aussehen, während das Problem woanders liegt.", "Bei Insulinresistenz können sich schädliche Partikel vermehren, ohne dass LDL stark steigt (siehe Checkliste)."],
-    ["Eine Tablette ist nicht die Ziellinie.", "Erst eine Kontrollmessung nach Beginn oder Änderung der Therapie zeigt, ob du dein Ziel erreichst. Viele werden nie nachgemessen."],
+    ["Eine Tablette ist nicht die Ziellinie.", "Erst eine Kontrollmessung nach Beginn oder Änderung der Therapie zeigt, ob Du Dein Ziel erreichst. Viele werden nie nachgemessen."],
     ["Der Schaden entsteht still über Jahrzehnte.", "Vor einem Herzinfarkt oder Schlaganfall gibt es keine Symptome. Deshalb zählen die Werte mit 40, nicht erst nach einem Ereignis."],
   ],
 };
@@ -156,19 +156,19 @@ export const glossary: [string, string][] = [
 export const promptShort: T3 = {
   en: "Help me understand my cholesterol results and prepare for my doctor. Ask me what you need first.",
   it: "Aiutami a capire le analisi del colesterolo e a prepararmi per il medico. Prima chiedimi ciò che ti serve.",
-  de: "Hilf mir, meine Cholesterinwerte zu verstehen und mich auf den Arzt vorzubereiten. Frag mich zuerst, was du brauchst.",
+  de: "Hilf mir, meine Cholesterinwerte zu verstehen und mich auf den Arzt vorzubereiten. Frag mich zuerst, was Du brauchst.",
 };
 
 export const prompt: T3 = {
   en: "I just got my cholesterol results and want to prepare for a visit with my doctor. I live in [city, region, country]. Focus on what could explain my values, not on how to treat them: treatment options are something I'll discuss with my doctor. Do not diagnose me or assume anything my results don't show. First ask me the questions you need to understand my situation, one at a time. If I have blood pressure readings, I'll share them too. Then explain my report in plain language and tell me what you are unsure about. If something isn't in my report, say so instead of guessing. For anything about tests, costs or services where I live, search the web for official sources (health ministry, regional health authority, public booking service) and give me the links; if you can't find a source, say so instead of guessing. At the end, write a one-page summary for my doctor: my values, what we discussed and my questions.",
   it: "Ho appena ricevuto le analisi del colesterolo e voglio prepararmi alla visita dal medico. Vivo a [città, regione, paese]. Concentrati su cosa potrebbe spiegare i miei valori, non su come trattarli: le opzioni di trattamento le discuterò con il mio medico. Non farmi diagnosi e non dare per scontato nulla che i risultati non mostrino. Prima fammi, una alla volta, le domande che ti servono per capire la mia situazione. Se ho misurazioni della pressione, te le darò. Poi spiegami il referto in modo semplice e dimmi su cosa hai dei dubbi. Se qualcosa non è nel referto, dimmelo invece di supporre. Per esami, costi o servizi dove vivo, cerca sul web fonti ufficiali (ministero della salute, regione, ASL, CUP) e dammi i link; se non trovi una fonte, dimmelo invece di stimare. Alla fine scrivimi un riassunto di una pagina per il medico: i miei valori, cosa abbiamo discusso e le mie domande.",
-  de: "Ich habe gerade meine Cholesterinwerte bekommen und möchte mich auf den Arzttermin vorbereiten. Ich wohne in [Stadt, Region, Land]. Konzentriere dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Behandlungsmöglichkeiten bespreche ich mit meinem Arzt. Stelle keine Diagnose und nimm nichts an, was meine Ergebnisse nicht zeigen. Stell mir zuerst nacheinander die Fragen, die du brauchst, um meine Situation zu verstehen. Wenn ich Blutdruckwerte habe, gebe ich sie dir auch. Erkläre mir dann meinen Befund in einfacher Sprache und sag mir, wo du unsicher bist. Wenn etwas nicht im Befund steht, sag es, statt zu raten. Suche für Tests, Kosten oder Angebote an meinem Wohnort im Web nach offiziellen Quellen (Gesundheitsministerium, regionale Gesundheitsbehörde, öffentliche Terminstelle) und gib mir die Links; wenn du keine Quelle findest, sag es, statt zu schätzen. Schreib mir am Ende eine einseitige Zusammenfassung für meinen Arzt: meine Werte, was wir besprochen haben und meine Fragen.",
+  de: "Ich habe gerade meine Cholesterinwerte bekommen und möchte mich auf den Arzttermin vorbereiten. Ich wohne in [Stadt, Region, Land]. Konzentriere Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Behandlungsmöglichkeiten bespreche ich mit meinem Arzt. Stelle keine Diagnose und nimm nichts an, was meine Ergebnisse nicht zeigen. Stell mir zuerst nacheinander die Fragen, die Du brauchst, um meine Situation zu verstehen. Wenn ich Blutdruckwerte habe, gebe ich sie Dir auch. Erkläre mir dann meinen Befund in einfacher Sprache und sag mir, wo Du unsicher bist. Wenn etwas nicht im Befund steht, sag es, statt zu raten. Suche für Tests, Kosten oder Angebote an meinem Wohnort im Web nach offiziellen Quellen (Gesundheitsministerium, regionale Gesundheitsbehörde, öffentliche Terminstelle) und gib mir die Links; wenn Du keine Quelle findest, sag es, statt zu schätzen. Schreib mir am Ende eine einseitige Zusammenfassung für meinen Arzt: meine Werte, was wir besprochen haben und meine Fragen.",
 };
 
 export type ChecklistItem = { id: string; bucket: "b1" | "b2" | "b3" | "b4"; label: T3; q: T3; note?: T3 };
 
 export const checklist: ChecklistItem[] = [
-  { id: "risk", bucket: "b1", label: { en: "My risk category and target", it: "La mia categoria di rischio e l'obiettivo", de: "Meine Risikokategorie und mein Zielwert" }, q: { en: "Which SCORE2 risk category might I fall into, and what LDL target do the ESC guidelines set for it? What can you not assess without my doctor?", it: "In quale categoria di rischio SCORE2 potrei rientrare, e quale obiettivo di LDL fissano le linee guida ESC? Cosa non puoi valutare senza il mio medico?", de: "In welche SCORE2-Risikokategorie falle ich vermutlich, und welchen LDL-Zielwert sehen die ESC-Leitlinien dafür vor? Was kannst du ohne meinen Arzt nicht beurteilen?" } },
+  { id: "risk", bucket: "b1", label: { en: "My risk category and target", it: "La mia categoria di rischio e l'obiettivo", de: "Meine Risikokategorie und mein Zielwert" }, q: { en: "Which SCORE2 risk category might I fall into, and what LDL target do the ESC guidelines set for it? What can you not assess without my doctor?", it: "In quale categoria di rischio SCORE2 potrei rientrare, e quale obiettivo di LDL fissano le linee guida ESC? Cosa non puoi valutare senza il mio medico?", de: "In welche SCORE2-Risikokategorie falle ich vermutlich, und welchen LDL-Zielwert sehen die ESC-Leitlinien dafür vor? Was kannst Du ohne meinen Arzt nicht beurteilen?" } },
   { id: "apob", bucket: "b1", label: { en: "ApoB and non-HDL", it: "ApoB e non-HDL", de: "ApoB und Non-HDL" }, q: { en: "What would ApoB or non-HDL cholesterol add for someone like me?", it: "Cosa aggiungerebbero ApoB o colesterolo non-HDL nel mio caso?", de: "Was würden ApoB oder Non-HDL-Cholesterin in meinem Fall zusätzlich zeigen?" } },
   { id: "lpa", bucket: "b1", label: { en: "Lp(a)", it: "Lp(a)", de: "Lp(a)" }, q: { en: "Has my Lp(a) ever been measured? Why do guidelines suggest testing it, and what would a high value change?", it: "La mia Lp(a) è mai stata misurata? Perché le linee guida suggeriscono di misurarla, e cosa cambierebbe un valore alto?", de: "Wurde mein Lp(a) je gemessen? Warum empfehlen die Leitlinien den Test, und was würde ein hoher Wert ändern?" } },
   { id: "insulin", bucket: "b1", label: { en: "Insulin resistance", it: "Insulino-resistenza", de: "Insulinresistenz" }, q: { en: "Do my triglycerides, HDL, glucose, HbA1c and waist suggest insulin resistance? Which tests would tell us more?", it: "Trigliceridi, HDL, glicemia, HbA1c e circonferenza vita fanno pensare a un'insulino-resistenza? Quali esami ci direbbero di più?", de: "Deuten meine Triglyceride, HDL, Glukose, HbA1c und mein Bauchumfang auf eine Insulinresistenz hin? Welche Tests würden mehr zeigen?" } },
@@ -187,7 +187,7 @@ export const checklist: ChecklistItem[] = [
   { id: "meds-rules", bucket: "b3", label: { en: "Medication rules", it: "Regole sui farmaci", de: "Regeln für Medikamente" }, q: { en: "Which rules decide whether cholesterol medication is reimbursed in my country, and what does that mean for my conversation with my doctor?", it: "Quali regole decidono se i farmaci per il colesterolo sono rimborsati, e cosa significa per il dialogo con il mio medico?", de: "Welche Regeln entscheiden, ob Cholesterinmedikamente in meinem Land erstattet werden, und was bedeutet das für das Gespräch mit meinem Arzt?" }, note: { en: "Italy: AIFA Note 13", it: "Italia: Nota AIFA 13", de: "Italien: AIFA-Note 13" } },
   { id: "specialist", bucket: "b3", label: { en: "Specialist", it: "Specialista", de: "Facharzt" }, q: { en: "When does it make sense to ask for a referral to a cardiologist or a lipid clinic?", it: "Quando ha senso chiedere un invio a un cardiologo o a un ambulatorio dei lipidi?", de: "Wann ist es sinnvoll, um eine Überweisung zum Kardiologen oder in eine Lipidambulanz zu bitten?" } },
   { id: "reassure", bucket: "b4", label: { en: "Reassurance without a reason", it: "Rassicurazioni senza motivo", de: "Beruhigung ohne Begründung" }, q: { en: "You sounded reassuring. What exactly is that based on: my values, a guideline, or a general assumption?", it: "Mi sei sembrato rassicurante. Su cosa si basa esattamente: sui miei valori, su una linea guida o su un'ipotesi generale?", de: "Du klangst beruhigend. Worauf genau stützt sich das: auf meine Werte, eine Leitlinie oder eine allgemeine Annahme?" } },
-  { id: "selfcheck", bucket: "b4", label: { en: "Self-check before you go", it: "Autoverifica prima della visita", de: "Selbstcheck vor dem Termin" }, q: { en: "Check your answers in this chat: list anything you said that is not in my report or not backed by a guideline, and any abbreviation or value you weren't sure about.", it: "Controlla le tue risposte in questa chat: elenca tutto ciò che hai detto che non è nel mio referto o non è supportato da una linea guida, e ogni sigla o valore su cui non eri sicuro.", de: "Prüfe deine Antworten in diesem Chat: Liste alles auf, was du gesagt hast und was nicht in meinem Befund steht oder nicht durch eine Leitlinie gedeckt ist, sowie jede Abkürzung oder jeden Wert, bei dem du unsicher warst." } },
+  { id: "selfcheck", bucket: "b4", label: { en: "Self-check before you go", it: "Autoverifica prima della visita", de: "Selbstcheck vor dem Termin" }, q: { en: "Check your answers in this chat: list anything you said that is not in my report or not backed by a guideline, and any abbreviation or value you weren't sure about.", it: "Controlla le tue risposte in questa chat: elenca tutto ciò che hai detto che non è nel mio referto o non è supportato da una linea guida, e ogni sigla o valore su cui non eri sicuro.", de: "Prüfe Deine Antworten in diesem Chat: Liste alles auf, was Du gesagt hast und was nicht in meinem Befund steht oder nicht durch eine Leitlinie gedeckt ist, sowie jede Abkürzung oder jeden Wert, bei dem Du unsicher warst." } },
 ];
 
 // EN only until the native review.

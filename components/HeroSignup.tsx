@@ -12,7 +12,7 @@ import type { Lang } from "@/lib/i18n";
 const extra: Record<Lang, { choose: string; optional: string; privacy: string; langNote: string }> = {
   en: { choose: "Choose your country", optional: "optional", privacy: "Privacy notice", langNote: "Newsletter in English for now · Guides in English, Italian and German" },
   it: { choose: "Scegli il tuo paese", optional: "facoltativo", privacy: "Informativa privacy", langNote: "Newsletter in inglese per ora · Guide in italiano, inglese e tedesco" },
-  de: { choose: "Wähle dein Land", optional: "optional", privacy: "Datenschutz", langNote: "Newsletter vorerst auf Englisch · Leitfäden auf Deutsch, Englisch und Italienisch" },
+  de: { choose: "Wähle Dein Land", optional: "optional", privacy: "Datenschutz", langNote: "Newsletter vorerst auf Englisch · Leitfäden auf Deutsch, Englisch und Italienisch" },
 };
 
 export function HeroSignup({ lang }: { lang: Lang }) {

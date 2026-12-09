@@ -47,12 +47,12 @@ export const AREA_NAMES: Record<Lang, Record<AreaId, { title: string; tagline: s
     brain: { title: "Cervello", tagline: "Ciò che protegge il cuore protegge anche il cervello." },
   },
   de: {
-    "your-blood-test": { title: "Dein Bluttest", tagline: "Was ein Standardbefund prüft und wie du ihn als Ganzes liest." },
-    heart: { title: "Herz & Gefäße", tagline: "Die Partikel und Drücke, die deine Arterien über Jahrzehnte prägen." },
-    metabolism: { title: "Stoffwechsel", tagline: "Wie dein Körper Zucker und Fett verarbeitet, oft Jahre früher sichtbar." },
-    kidneys: { title: "Nieren", tagline: "Wie gut dein Blut gefiltert wird, und eine stille Verbindung zum Herzen." },
-    blood: { title: "Blut & Abwehr", tagline: "Blutzellen, Eisen und Vitamine: deine allgemeine Basis." },
-    brain: { title: "Gehirn", tagline: "Was dein Herz schützt, schützt auch dein Gehirn." },
+    "your-blood-test": { title: "Dein Bluttest", tagline: "Was ein Standardbefund prüft und wie Du ihn als Ganzes liest." },
+    heart: { title: "Herz & Gefäße", tagline: "Die Partikel und Drücke, die Deine Arterien über Jahrzehnte prägen." },
+    metabolism: { title: "Stoffwechsel", tagline: "Wie Dein Körper Zucker und Fett verarbeitet, oft Jahre früher sichtbar." },
+    kidneys: { title: "Nieren", tagline: "Wie gut Dein Blut gefiltert wird, und eine stille Verbindung zum Herzen." },
+    blood: { title: "Blut & Abwehr", tagline: "Blutzellen, Eisen und Vitamine: Deine allgemeine Basis." },
+    brain: { title: "Gehirn", tagline: "Was Dein Herz schützt, schützt auch Dein Gehirn." },
   },
 };
 
@@ -60,7 +60,7 @@ export const AREA_NAMES: Record<Lang, Record<AreaId, { title: string; tagline: s
 export const ND: T3 = {
   en: "Focus on what could explain my values, not on how to treat them: treatment options are something I'll discuss with my doctor. Don't diagnose me, don't assume or calculate anything the report doesn't show, and tell me what else you would need to know.",
   it: "Concentrati su cosa potrebbe spiegare i miei valori, non su come trattarli: le opzioni di trattamento le discuterò con il mio medico. Non farmi diagnosi, non dare per scontato né calcolare nulla che non sia nel referto, e dimmi cos'altro ti servirebbe sapere.",
-  de: "Konzentriere dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Behandlungsmöglichkeiten bespreche ich mit meinem Arzt. Stelle keine Diagnose, nimm nichts an und berechne nichts, was nicht im Befund steht, und sag mir, was du sonst noch wissen müsstest.",
+  de: "Konzentriere Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Behandlungsmöglichkeiten bespreche ich mit meinem Arzt. Stelle keine Diagnose, nimm nichts an und berechne nichts, was nicht im Befund steht, und sag mir, was Du sonst noch wissen müsstest.",
 };
 
 // Optional follow-up prompt "what you can do yourself" (agreed 25 Nov 2026): low-risk habits only,
@@ -69,7 +69,7 @@ export function followUp(ex: T3): T3 {
   return {
     en: `Based on what we discussed: what does research say about everyday habits that could help these values, such as food, movement, sleep, stress, alcohol and smoking? Only low-risk habits that guidelines recommend for most adults, like ${ex.en}. No medication, no supplements, no extreme diets or fasting. For each tip, name the guideline or organisation it comes from (such as ESC or WHO), say if experts disagree, and say if you're not sure of the source. Tell me which tips I should check with my doctor first, for example because of medication or a condition. Don't promise results.`,
     it: `In base a quello che abbiamo visto: cosa dice la ricerca sulle abitudini quotidiane che potrebbero aiutare questi valori, come alimentazione, movimento, sonno, stress, alcol e fumo? Solo abitudini a basso rischio che le linee guida raccomandano alla maggior parte degli adulti, come ${ex.it}. Niente farmaci, niente integratori, niente diete estreme o digiuni. Per ogni consiglio, indica la linea guida o l'organizzazione da cui viene (per esempio ESC o OMS), dimmi se gli esperti non sono d'accordo e se non sei sicuro della fonte. Dimmi quali consigli dovrei verificare prima con il mio medico, per esempio per via di farmaci o di una condizione. Non promettere risultati.`,
-    de: `Ausgehend von dem, was wir besprochen haben: Was sagt die Forschung über Alltagsgewohnheiten, die diesen Werten helfen könnten, etwa Ernährung, Bewegung, Schlaf, Stress, Alkohol und Rauchen? Nur risikoarme Gewohnheiten, die Leitlinien den meisten Erwachsenen empfehlen, wie ${ex.de}. Keine Medikamente, keine Nahrungsergänzungsmittel, keine extremen Diäten oder Fasten. Nenne für jeden Tipp die Leitlinie oder Organisation, von der er stammt (etwa ESC oder WHO), sag, ob Fachleute sich uneinig sind, und ob du dir bei der Quelle nicht sicher bist. Sag mir, welche Tipps ich zuerst mit meinem Arzt klären sollte, etwa wegen Medikamenten oder einer Erkrankung. Versprich keine Ergebnisse.`,
+    de: `Ausgehend von dem, was wir besprochen haben: Was sagt die Forschung über Alltagsgewohnheiten, die diesen Werten helfen könnten, etwa Ernährung, Bewegung, Schlaf, Stress, Alkohol und Rauchen? Nur risikoarme Gewohnheiten, die Leitlinien den meisten Erwachsenen empfehlen, wie ${ex.de}. Keine Medikamente, keine Nahrungsergänzungsmittel, keine extremen Diäten oder Fasten. Nenne für jeden Tipp die Leitlinie oder Organisation, von der er stammt (etwa ESC oder WHO), sag, ob Fachleute sich uneinig sind, und ob Du Dir bei der Quelle nicht sicher bist. Sag mir, welche Tipps ich zuerst mit meinem Arzt klären sollte, etwa wegen Medikamenten oder einer Erkrankung. Versprich keine Ergebnisse.`,
   };
 }
 
@@ -91,14 +91,14 @@ Then ask me up to 3 questions that would change your answer. If I'm a woman, con
 5. Per ogni area, indica al massimo 2 esami che i medici controllano spesso e che non sono nel mio referto.
 6. Chiudi con le 3 domande più utili da fare al mio medico.
 Poi fammi fino a 3 domande che cambierebbero la tua risposta. ${ND.it}`,
-  de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne deinen Namen]. Erkläre ihn in einfachen Worten, in weniger als 500 Wörtern.
+  de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Erkläre ihn in einfachen Worten, in weniger als 500 Wörtern.
 1. Beginne mit zwei Sätzen zum Gesamtbild.
 2. Ordne meine Werte diesen Bereichen zu: Herz und Gefäße (einschließlich Blutfette), Stoffwechsel (Zucker und Leber), Nieren, Blut und Abwehr, Sonstiges. Sag mir für jeden Bereich in einem Satz, was er mir sagt.
 3. Liste in jedem Bereich nur die Werte außerhalb des Bereichs oder nahe an einer Grenze auf und schreib "die übrigen liegen im Bereich". Wenn ein Laborbereich nicht für alle passt (zum Beispiel LDL, dessen Zielwert vom persönlichen Risiko abhängt), sag das, auch wenn der Wert im Bereich liegt.
 4. Erkläre für jeden Wert außerhalb des Bereichs, was er misst, häufige Gründe, warum er hoch oder niedrig sein kann (auch harmlose), und was Ärzte meist als Nächstes prüfen.
 5. Nenne für jeden Bereich höchstens 2 Dinge, die Ärzte oft prüfen und die nicht in meinem Befund stehen.
 6. Schließe mit den 3 Fragen, die sich bei meinem Arzt am meisten lohnen.
-Stell mir dann bis zu 3 Fragen, die deine Antwort ändern würden. ${ND.de}`,
+Stell mir dann bis zu 3 Fragen, die Deine Antwort ändern würden. ${ND.de}`,
 };
 
 export const AREAS: Record<AreaId, Area> = {
@@ -160,7 +160,7 @@ export const AREAS: Record<AreaId, Area> = {
     promptShort: {
       en: "Look at my blood test for heart risk, tell me what's missing for a full picture, and what to ask my doctor.",
       it: "Guarda le mie analisi per il rischio cardiovascolare, dimmi cosa manca per un quadro completo e cosa chiedere al medico.",
-      de: "Sieh dir meinen Bluttest auf das Herzrisiko an, sag mir, was für ein vollständiges Bild fehlt, und was ich meinen Arzt fragen soll.",
+      de: "Sieh Dir meinen Bluttest auf das Herzrisiko an, sag mir, was für ein vollständiges Bild fehlt, und was ich meinen Arzt fragen soll.",
     },
     prompt: {
       en: `Here is my blood test with the lab's reference ranges: [screenshot or typed values, without your name, date of birth or clinic details]. Focus on my heart and blood vessels, in plain words, in under 500 words.
@@ -177,7 +177,7 @@ End with the 3 questions most worth asking my doctor, based on my actual values.
 3. Spiegami perché il mio obiettivo di LDL dipende dal mio rischio complessivo, e quale linea guida lo fissa dove vivo.
 4. Dimmi se Lp(a) o ApoB sono stati misurati.
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne deinen Namen]. Konzentriere dich auf Herz und Gefäße, in einfachen Worten.
+      de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Konzentriere Dich auf Herz und Gefäße, in einfachen Worten.
 1. Liste die Werte auf, die mit dem Herzrisiko zu tun haben, und erkläre jeden in einem Satz.
 2. Sag mir, welche Angaben für einen kardiovaskulären Risikoscore fehlen (zum Beispiel Blutdruck, Rauchen, Familiengeschichte), und frag mich danach.
 3. Erkläre, warum mein LDL-Zielwert von meinem Gesamtrisiko abhängt und welche Leitlinie ihn dort festlegt, wo ich lebe.
@@ -227,7 +227,7 @@ End with 3 questions for my doctor. ${ND.en}`,
 2. Dimmi quali stanno cambiando, anche se nella norma, e cosa può e non può significare questo andamento.
 3. Indica cosa manca che i medici controllano spesso, come l'HbA1c o la circonferenza vita.
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier sind meine letzten 2–3 Bluttests mit den Referenzbereichen des Labors: [Screenshots, ohne deinen Namen]. Konzentriere dich auf meinen Stoffwechsel, in einfachen Worten.
+      de: `Hier sind meine letzten 2–3 Bluttests mit den Referenzbereichen des Labors: [Screenshots, ohne Deinen Namen]. Konzentriere Dich auf meinen Stoffwechsel, in einfachen Worten.
 1. Stelle Triglyceride, HDL, Glukose, HbA1c und die Leberwerte (ALT, AST, GGT) im Zeitverlauf nebeneinander.
 2. Sag mir, welche sich verändern, auch innerhalb des Bereichs, und was dieses Muster bedeuten kann und was nicht.
 3. Nenne, was fehlt und was Ärzte oft prüfen, etwa HbA1c oder den Bauchumfang.
@@ -271,7 +271,7 @@ End with 3 questions for my doctor. ${ND.en}`,
 2. Come si collegano a pressione, zuccheri nel sangue e rischio cardiovascolare?
 3. Sono stati misurati l'eGFR e l'albumina nelle urine (ACR)?
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier sind die Nierenwerte und der Urintest aus meinem Befund: [Screenshot, ohne deinen Namen]. In einfachen Worten:
+      de: `Hier sind die Nierenwerte und der Urintest aus meinem Befund: [Screenshot, ohne Deinen Namen]. In einfachen Worten:
 1. Was zeigt jeder Wert?
 2. Wie hängen sie mit Blutdruck, Blutzucker und Herzrisiko zusammen?
 3. Wurden eGFR und Albumin im Urin (ACR) gemessen?
@@ -315,7 +315,7 @@ End with 3 questions for my doctor. ${ND.en}`,
 2. Quali valori vanno letti insieme, per esempio dimensione dei globuli rossi e ferro?
 3. Quali sono fuori range o vicini a un limite, e quali sono le spiegazioni innocue più comuni, come un'infezione recente?
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier ist der Abschnitt Blutbild und Eisen aus meinem Befund: [Screenshot, ohne deinen Namen]. In einfachen Worten:
+      de: `Hier ist der Abschnitt Blutbild und Eisen aus meinem Befund: [Screenshot, ohne Deinen Namen]. In einfachen Worten:
 1. Was prüft jede Gruppe?
 2. Welche Werte sollte man zusammen lesen, zum Beispiel Größe der roten Blutkörperchen und Eisen?
 3. Welche liegen außerhalb oder nahe an einer Grenze, und was sind häufige harmlose Erklärungen, etwa ein kürzlicher Infekt?
@@ -353,7 +353,7 @@ Schließe mit 3 Fragen für meinen Arzt. ${ND.de}`,
 End with 3 questions for my doctor. ${ND.en}`,
       it: `Quali fattori di rischio cardiovascolari e metabolici sono collegati alla demenza? Guarda i miei referti [screenshot, senza il tuo nome] e dimmi quali posso già vedere, in parole semplici. A parte: a cosa servono gli esami del sangue per l'Alzheimer, e perché non sono consigliati a chi non ha sintomi?
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Welche Herz-Kreislauf- und Stoffwechsel-Risikofaktoren hängen mit Demenz zusammen? Sieh dir meine Befunde an [Screenshots, ohne deinen Namen] und sag mir in einfachen Worten, welche ich schon sehen kann. Separat: Wofür sind Bluttests auf Alzheimer gedacht, und warum werden sie Menschen ohne Symptome nicht empfohlen?
+      de: `Welche Herz-Kreislauf- und Stoffwechsel-Risikofaktoren hängen mit Demenz zusammen? Sieh Dir meine Befunde an [Screenshots, ohne Deinen Namen] und sag mir in einfachen Worten, welche ich schon sehen kann. Separat: Wofür sind Bluttests auf Alzheimer gedacht, und warum werden sie Menschen ohne Symptome nicht empfohlen?
 Schließe mit 3 Fragen für meinen Arzt. ${ND.de}`,
     },
     questions: [
@@ -387,21 +387,21 @@ export const AREA_UI: Record<Lang, {
   it: {
     read: "Leggi in", promptIn: "Prompt in", tag: "Guida", back: "Tutte le guide",
     missH: "1. Cosa sfugge ai più", markersH: "2. I tuoi valori in parole semplici", markersAsk: "Chiedi", mapLink: "Guarda come si collegano tutti i valori →", connectsH: "3. Come si collega",
-    promptH: "4. Un prompt per la tua AI", promptIntro: "Tocca la tua AI qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Poi aggiungi uno screenshot del referto.", followH: "Poi: cosa puoi fare tu", followIntro: "Facoltativo, nella stessa chat: abitudini quotidiane a basso rischio, con la linea guida dietro ciascuna. Niente farmaci né integratori.", copyFollow: "Copia il prompt successivo", showFull: "Mostra il prompt completo", copyPrompt: "Copia il prompt completo", copy: "Copia", copied: "Copiato",
-    shareLine: "Condividi solo ciò che ti senti a tuo agio a condividere con la tua AI.", shareLink: "Come condividere in sicurezza",
+    promptH: "4. Un prompt per la tua IA", promptIntro: "Tocca la tua IA qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Poi aggiungi uno screenshot del referto.", followH: "Poi: cosa puoi fare tu", followIntro: "Facoltativo, nella stessa chat: abitudini quotidiane a basso rischio, con la linea guida dietro ciascuna. Niente farmaci né integratori.", copyFollow: "Copia il prompt successivo", showFull: "Mostra il prompt completo", copyPrompt: "Copia il prompt completo", copy: "Copia", copied: "Copiato",
+    shareLine: "Condividi solo ciò che ti senti a tuo agio a condividere con la tua IA.", shareLink: "Come condividere in sicurezza",
     checkH: "5. Domande per il tuo medico", checkIntro: "Spunta quelle che vuoi fare. Stampa la pagina o copia una domanda.", progress: "{n} di {t} spuntate", saved: "Le spunte restano solo in questo browser.",
     deeperH: "6. Approfondisci", topicsH: "Temi settimanali di quest'area", deeperP: "Un tema ogni mercoledì, con un prompt da provare. Gratis, disiscrizione quando vuoi.", deeperCta: "Ricevilo ogni settimana",
-    print: "Stampa o salva come PDF", footer: "Contenuto educativo, non un consiglio medico, e un'AI può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
+    print: "Stampa o salva come PDF", footer: "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
     enOnly: "Il testo di questa guida è ancora in inglese; prompt e domande sono già in italiano.",
   },
   de: {
     read: "Lesen auf", promptIn: "Prompt auf", tag: "Leitfaden", back: "Alle Leitfäden",
     missH: "1. Was die meisten übersehen", markersH: "2. Deine Werte, verständlich erklärt", markersAsk: "Frag", mapLink: "Sieh, wie alle Werte zusammenhängen →", connectsH: "3. Wie es zusammenhängt",
-    promptH: "4. Ein Prompt für deine KI", promptIntro: "Tippe unten auf deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Dann einen Screenshot deines Befunds anhängen.", followH: "Dann: was du selbst tun kannst", followIntro: "Optional, im selben Chat: risikoarme Alltagsgewohnheiten, mit der Leitlinie hinter jeder. Keine Medikamente oder Nahrungsergänzungsmittel.", copyFollow: "Folge-Prompt kopieren", showFull: "Ganzen Prompt zeigen", copyPrompt: "Ganzen Prompt kopieren", copy: "Kopieren", copied: "Kopiert",
-    shareLine: "Teile nur, was du mit deiner KI teilen möchtest.", shareLink: "Wie du sicherer teilst",
-    checkH: "5. Fragen für deinen Arzt", checkIntro: "Hake an, was du fragen willst. Druck die Seite oder kopiere eine Frage.", progress: "{n} von {t} abgehakt", saved: "Deine Haken bleiben nur in diesem Browser.",
+    promptH: "4. Ein Prompt für Deine KI", promptIntro: "Tippe unten auf Deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Dann einen Screenshot Deines Befunds anhängen.", followH: "Dann: was Du selbst tun kannst", followIntro: "Optional, im selben Chat: risikoarme Alltagsgewohnheiten, mit der Leitlinie hinter jeder. Keine Medikamente oder Nahrungsergänzungsmittel.", copyFollow: "Folge-Prompt kopieren", showFull: "Ganzen Prompt zeigen", copyPrompt: "Ganzen Prompt kopieren", copy: "Kopieren", copied: "Kopiert",
+    shareLine: "Teile nur, was Du mit Deiner KI teilen möchtest.", shareLink: "Wie Du sicherer teilst",
+    checkH: "5. Fragen für Deinen Arzt", checkIntro: "Hake an, was Du fragen willst. Druck die Seite oder kopiere eine Frage.", progress: "{n} von {t} abgehakt", saved: "Deine Haken bleiben nur in diesem Browser.",
     deeperH: "6. Tiefer gehen", topicsH: "Wöchentliche Themen aus diesem Bereich", deeperP: "Jeden Mittwoch ein Thema, mit einem Prompt zum Ausprobieren. Kostenlos, jederzeit abbestellbar.", deeperCta: "Wöchentlich erhalten",
-    print: "Drucken oder als PDF speichern", footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit deinem Arzt.", emergency: "Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 an.",
+    print: "Drucken oder als PDF speichern", footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit Deinem Arzt.", emergency: "Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 an.",
     enOnly: "Der Text dieses Leitfadens ist noch auf Englisch; Prompt und Fragen gibt es schon auf Deutsch.",
   },
 };

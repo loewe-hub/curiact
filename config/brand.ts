@@ -3,7 +3,7 @@
 
 export const brand = {
   name: "Curiact",
-  tagline: "The questions you didn't know to ask.",
+  tagline: "Use your AI to have a real say in your health decisions.",
   // Set SITE_URL in Vercel once the domain exists, e.g. https://curiact.com
   // Fallback: Vercel's production domain, so links never point to localhost on the live site.
   siteUrl:

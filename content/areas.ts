@@ -387,11 +387,11 @@ export const AREA_UI: Record<Lang, {
   it: {
     read: "Leggi in", promptIn: "Prompt in", tag: "Guida", back: "Tutte le guide",
     missH: "1. Cosa sfugge ai più", markersH: "2. I tuoi valori in parole semplici", markersAsk: "Chiedi", mapLink: "Guarda come si collegano tutti i valori →", connectsH: "3. Come si collega",
-    promptH: "4. Un prompt per la tua AI", promptIntro: "Tocca la tua AI qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Poi aggiungi uno screenshot del referto.", followH: "Poi: cosa puoi fare tu", followIntro: "Facoltativo, nella stessa chat: abitudini quotidiane a basso rischio, con la linea guida dietro ciascuna. Niente farmaci né integratori.", copyFollow: "Copia il prompt successivo", showFull: "Mostra il prompt completo", copyPrompt: "Copia il prompt completo", copy: "Copia", copied: "Copiato",
-    shareLine: "Condividi solo ciò che ti senti a tuo agio a condividere con la tua AI.", shareLink: "Come condividere in sicurezza",
+    promptH: "4. Un prompt per la tua IA", promptIntro: "Tocca la tua IA qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Poi aggiungi uno screenshot del referto.", followH: "Poi: cosa puoi fare tu", followIntro: "Facoltativo, nella stessa chat: abitudini quotidiane a basso rischio, con la linea guida dietro ciascuna. Niente farmaci né integratori.", copyFollow: "Copia il prompt successivo", showFull: "Mostra il prompt completo", copyPrompt: "Copia il prompt completo", copy: "Copia", copied: "Copiato",
+    shareLine: "Condividi solo ciò che ti senti a tuo agio a condividere con la tua IA.", shareLink: "Come condividere in sicurezza",
     checkH: "5. Domande per il tuo medico", checkIntro: "Spunta quelle che vuoi fare. Stampa la pagina o copia una domanda.", progress: "{n} di {t} spuntate", saved: "Le spunte restano solo in questo browser.",
     deeperH: "6. Approfondisci", topicsH: "Temi settimanali di quest'area", deeperP: "Un tema ogni mercoledì, con un prompt da provare. Gratis, disiscrizione quando vuoi.", deeperCta: "Ricevilo ogni settimana",
-    print: "Stampa o salva come PDF", footer: "Contenuto educativo, non un consiglio medico, e un'AI può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
+    print: "Stampa o salva come PDF", footer: "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
     enOnly: "Il testo di questa guida è ancora in inglese; prompt e domande sono già in italiano.",
   },
   de: {

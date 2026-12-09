@@ -110,13 +110,13 @@ export const UI: Record<Lang, MapUi> = {
   },
   it: {
     eyebrow: "Oltre il “tutto a posto?”", h1: "Un solo valore racconta poco.",
-    sub: "Le tue analisi sono un quadro, non un elenco di promossi e bocciati. Tocca un valore per vedere cos'è, a cosa si collega e cosa chiedere alla tua AI.",
+    sub: "Le tue analisi sono un quadro, non un elenco di promossi e bocciati. Tocca un valore per vedere cos'è, a cosa si collega e cosa chiedere alla tua IA.",
     wholeEyebrow: "Parti dal referto completo", wholeShort: "Passa le mie analisi sezione per sezione. Non dirmi solo che è tutto a posto.",
-    wholeNote: "Il prompt completo chiede anche alla tua AI di non fare diagnosi e di chiudere con domande per il medico. Prima di caricarlo, copri nome, codice fiscale e ID paziente, e disattiva l'addestramento del modello nelle impostazioni della tua AI.",
+    wholeNote: "Il prompt completo chiede anche alla tua IA di non fare diagnosi e di chiudere con domande per il medico. Prima di caricarlo, copri nome, codice fiscale e ID paziente, e disattiva l'addestramento del modello nelle impostazioni della tua IA.",
     copyFull: "Copia il prompt completo", copy: "Copia il prompt", copied: "Copiato",
     zones: { heart: "Cuore e vasi", both: "Entrambi", meta: "Metabolismo", report: "Il resto del referto" },
     bothMobile: "Cuore e metabolismo", restP: "Tutto si ricollega al centro.",
-    connects: "Si collega a:", ask: "Chiedi alla tua AI", guideQ: "Vuoi la checklist completa e un piano per la visita?", guideLink: "Ricevi la guida gratuita",
+    connects: "Si collega a:", ask: "Chiedi alla tua IA", guideQ: "Vuoi la checklist completa e un piano per la visita?", guideLink: "Ricevi la guida gratuita",
     sources: "Fonti:", disclaimer: "Contenuto educativo, non un parere medico. La mappa mostra collegamenti, non il tuo rischio personale. Dolore al petto o sintomi improvvisi: chiama il 112.",
   },
   de: {

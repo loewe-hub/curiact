@@ -17,7 +17,7 @@ const AIS = [
 
 const UI: Record<Lang, { open: string; copy: string; copied: string; hint: (ai: string) => string }> = {
   en: { open: "Open in your AI:", copy: "Copy", copied: "Copied", hint: (ai) => `Prompt copied. If ${ai} opens empty, paste it into the chat (Ctrl+V, or long-press → Paste). Then send your report when it asks.` },
-  it: { open: "Apri nella tua AI:", copy: "Copia", copied: "Copiato", hint: (ai) => `Prompt copiato. Se ${ai} si apre vuoto, incollalo nella chat (Ctrl+V, o tieni premuto → Incolla). Poi invia il referto quando te lo chiede.` },
+  it: { open: "Apri nella tua IA:", copy: "Copia", copied: "Copiato", hint: (ai) => `Prompt copiato. Se ${ai} si apre vuoto, incollalo nella chat (Ctrl+V, o tieni premuto → Incolla). Poi invia il referto quando te lo chiede.` },
   de: { open: "In deiner KI öffnen:", copy: "Kopieren", copied: "Kopiert", hint: (ai) => `Prompt kopiert. Falls ${ai} leer öffnet, füge ihn im Chat ein (Strg+V oder lange drücken → Einfügen). Dann schick deinen Befund, wenn sie danach fragt.` },
 };
 
@@ -36,7 +36,7 @@ const linkVersion = (t: string, l: Lang) => (needsReport(t) ? WAIT[l].pre + t.re
 
 const STEPS: Record<Lang, string[]> = {
   en: ["Tap your AI: the prompt goes in (some send it straight away).", "Your AI replies that it's ready.", "Send your report: a screenshot or photo, without your name."],
-  it: ["Tocca la tua AI: il prompt entra nella chat (alcune lo inviano subito).", "La tua AI risponde che è pronta.", "Invia il referto: screenshot o foto, senza il tuo nome."],
+  it: ["Tocca la tua IA: il prompt entra nella chat (alcune lo inviano subito).", "La tua IA risponde che è pronta.", "Invia il referto: screenshot o foto, senza il tuo nome."],
   de: ["Tippe auf deine KI: Der Prompt landet im Chat (manche schicken ihn sofort ab).", "Deine KI antwortet, dass sie bereit ist.", "Schick deinen Befund: Screenshot oder Foto, ohne deinen Namen."],
 };
 

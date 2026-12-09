@@ -6,8 +6,38 @@ import { EmailPreview } from "@/components/EmailPreview";
 import { home } from "@/content/home";
 import { SOURCES, story } from "@/content/story";
 import { landing } from "@/content/landing";
-import { toLang } from "@/lib/i18n";
+import { toLang, type Lang } from "@/lib/i18n";
 
+
+const META: Record<Lang, { title: string; description: string; locale: string }> = {
+  en: {
+    title: "Curiact: use your AI to have a real say in your health decisions",
+    description: "Free weekly newsletter on preventive health: 1 topic and 1 prompt for the AI you already use, every Wednesday. Plus open guides to your blood test.",
+    locale: "en_GB",
+  },
+  it: {
+    title: "Curiact: usa la tua IA per avere voce in capitolo nelle decisioni sulla tua salute",
+    description: "Newsletter settimanale gratuita sulla prevenzione: 1 tema e 1 prompt per l'IA che usi già, ogni mercoledì. E guide aperte alle tue analisi del sangue.",
+    locale: "it_IT",
+  },
+  de: {
+    title: "Curiact: Nutze Deine KI, um bei Deinen Gesundheitsentscheidungen wirklich mitzureden",
+    description: "Kostenloser wöchentlicher Newsletter zur Vorsorge: 1 Thema und 1 Prompt für die KI, die Du schon nutzt, jeden Mittwoch. Dazu offene Leitfäden zu Deinem Bluttest.",
+    locale: "de_DE",
+  },
+};
+
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
+  const lang = toLang((await searchParams).lang);
+  const m = META[lang];
+  const url = lang === "en" ? "/" : `/?lang=${lang}`;
+  return {
+    title: { absolute: m.title },
+    description: m.description,
+    openGraph: { type: "website", siteName: "Curiact", url, title: m.title, description: m.description, locale: m.locale },
+    twitter: { card: "summary", title: m.title, description: m.description },
+  };
+}
 
 export default async function Home({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
   const lang = toLang((await searchParams).lang);
@@ -26,7 +56,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ l
           <h1 aria-label="Curious. Act. Curiact." className="hero-word">
             <span aria-hidden="true">
               Curi<span className="cx-ous">ous. </span>
-              <span className="cx-act"><span className="cx-A">A</span><span className="cx-a">a</span>ct</span>
+              <span className="cx-act"><span className="cx-A">A</span><span className="cx-a" data-l="a" />ct</span>
             </span>
           </h1>
           <p className="cx-rise hero-label">{s.heroLabel}</p>

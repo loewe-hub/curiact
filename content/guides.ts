@@ -28,18 +28,18 @@ export const guidesPage: Record<Lang, {
   it: {
     title: "Guide",
     h1: "Guide",
-    intro: "Guide aperte per la AI che usi già. Scegli quella che fa per la tua domanda.",
+    intro: "Guide aperte per l'IA che usi già. Scegli quella che fa per la tua domanda.",
     whenLabel: "Quando usarla",
     rows: [
-      { key: "share", href: "/share-safely", tag: "Inizia da qui", title: "I tuoi dati sanitari e la tua AI", desc: "Cosa togliere e quali impostazioni disattivare prima di condividere informazioni sulla salute con la tua AI.", when: "Prima di incollare o caricare qualsiasi cosa sulla tua salute." },
+      { key: "share", href: "/share-safely", tag: "Inizia da qui", title: "I tuoi dati sanitari e la tua IA", desc: "Cosa togliere e quali impostazioni disattivare prima di condividere informazioni sulla salute con la tua IA.", when: "Prima di incollare o caricare qualsiasi cosa sulla tua salute." },
       { key: "your-blood-test", href: "/guides/your-blood-test", title: "Le tue analisi", desc: "Cosa controlla un referto standard, e un prompt per leggerlo nel suo insieme.", when: "Quando arrivano i risultati, o prima di un check-up." },
       { key: "heart", href: "/guides/heart", title: "Cuore e vasi", desc: "Perché il tuo obiettivo di LDL è personale, e quali marcatori un referto standard non include.", when: "Quando colesterolo o pressione sono segnalati, o in famiglia ci sono malattie di cuore." },
       { key: "metabolism", href: "/guides/metabolism", title: "Metabolismo", desc: "Come il corpo gestisce zuccheri e grassi, spesso visibile sul referto anni prima.", when: "Quando glicemia, trigliceridi o valori del fegato sono vicini o fuori dal range." },
       { key: "ask", href: "/ask-better", title: "Fai domande migliori sulla salute", desc: "Sette abitudini e un prompt per qualsiasi sintomo, diagnosi, farmaco o esame.", when: "Per qualsiasi domanda sulla salute, oltre alle analisi." },
     ],
     ctaH: "La prevenzione è una maratona, non uno sprint.",
-    ctaP: "Sono tante informazioni, lo sappiamo. Ogni mercoledì prendiamo un tema, uniamo i puntini e ti diamo un prompt da provare con la tua AI.",
-    cta: "Ricevilo ogni settimana",
+    ctaP: "Sono tante informazioni, lo sappiamo. Ogni mercoledì prendiamo un tema, uniamo i puntini e ti diamo un prompt da provare con la tua IA.",
+    cta: "Ricevila ogni settimana",
   },
   de: {
     title: "Leitfäden",

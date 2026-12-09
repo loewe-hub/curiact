@@ -168,6 +168,7 @@ p { margin: 0; }
 .cx-ous { display: inline-block; overflow: hidden; vertical-align: bottom; white-space: pre; animation: cx-collapse 3.4s ease-in-out forwards; }
 .cx-A { display: inline-block; overflow: hidden; vertical-align: bottom; animation: cx-a-out 3.4s ease-in-out forwards; }
 .cx-a { display: inline-block; overflow: hidden; vertical-align: bottom; max-width: 0; opacity: 0; animation: cx-a-in 3.4s ease-in-out forwards; }
+.cx-a::before { content: attr(data-l); }
 .cx-act { animation: cx-act 3.4s ease-in-out forwards; }
 .cx-rise { opacity: 0; animation: cx-rise 4.2s ease-out forwards; }
 .cx-logo { opacity: 0; animation: cx-logo 3.8s ease-out forwards; }

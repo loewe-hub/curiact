@@ -72,7 +72,7 @@ export function SignupForm({ lang, mode = "guide" }: { lang: Lang; mode?: Signup
       )}
 
       <p className="tiny subtle">
-        {t.weeklyPrivacyLead} <Link href="/privacy">{t.privacy}</Link>.
+        {t.weeklyPrivacyLead} <Link href={lang === "en" ? "/privacy" : `/privacy?lang=${lang}`}>{t.privacy}</Link>.
       </p>
 
       {error && (

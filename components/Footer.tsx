@@ -15,8 +15,8 @@ export function Footer({ disclaimer, lang = "en" }: { disclaimer: string; lang?:
       <div className="wrap">
         <p style={{ maxWidth: 560 }}>{disclaimer}</p>
         <nav aria-label="Legal" className="row" style={{ gap: 20 }}>
-          <Link href="/privacy">{t.privacy}</Link>
-          <Link href="/terms">{t.terms}</Link>
+          <Link href={lang === "en" ? "/privacy" : `/privacy?lang=${lang}`}>{t.privacy}</Link>
+          <Link href={lang === "en" ? "/terms" : `/terms?lang=${lang}`}>{t.terms}</Link>
           <span>
             {brand.publisher} · {brand.vatNumber}
           </span>

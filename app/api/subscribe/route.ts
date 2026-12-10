@@ -9,7 +9,8 @@ import { createGuideToken } from "@/lib/token";
 // email can link to the guide with {{ contact.GUIDE_URL }}.
 //
 // Env: BREVO_API_KEY, BREVO_NEWSLETTER_LIST_ID (weekly), BREVO_DOI_TEMPLATE_ID, SITE_URL.
-// Optional: BREVO_LIST_ID (guide list, legacy), GUIDE_SECRET.
+// Optional: BREVO_DOI_TEMPLATE_ID_IT / _DE (confirmation email in the sign-up page's language;
+// unset = the EN template), BREVO_LIST_ID (guide list, legacy), GUIDE_SECRET.
 // Without BREVO_API_KEY: mock mode (logs only) locally and on previews; error in production.
 
 export async function POST(req: Request) {
@@ -49,7 +50,9 @@ export async function POST(req: Request) {
 
   // One sign-up since 25 Nov: the weekly list. BREVO_LIST_ID (guide list) is only needed
   // if a form still asks for the guide; the weekly list falls back to it if unset.
-  const templateId = Number(process.env.BREVO_DOI_TEMPLATE_ID);
+  const baseTemplateId = Number(process.env.BREVO_DOI_TEMPLATE_ID);
+  const langTemplateId = lang === "it" ? Number(process.env.BREVO_DOI_TEMPLATE_ID_IT) : lang === "de" ? Number(process.env.BREVO_DOI_TEMPLATE_ID_DE) : 0;
+  const templateId = langTemplateId || baseTemplateId;
   const guideListId = Number(process.env.BREVO_LIST_ID) || 0;
   const weeklyListId = Number(process.env.BREVO_NEWSLETTER_LIST_ID) || guideListId;
   const listIds = [...new Set([...(guide ? [guideListId] : []), ...(weekly ? [weeklyListId] : [])])].filter(Boolean);

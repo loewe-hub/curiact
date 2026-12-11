@@ -14,7 +14,7 @@ export type PromptPage = {
   guideLabel: string;
 };
 
-const CLOSE = `${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`;
+const CLOSE = `${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my report yet, wait for it before you answer.`;
 
 export const PROMPTS: PromptPage[] = [
   {
@@ -75,7 +75,7 @@ ${CLOSE}`,
 6. Tell me how testing works where I live: whether the public health service covers it and in which cases, what a private test typically costs, and where people usually get it done (for example a lab or pharmacy). Search official sources, give me the links, and say when you're not sure or prices may have changed.
 7. If my LDL or my family history raise the question of an inherited cause, say so as a question for my doctor, not a conclusion.
 8. End with the 3 questions most worth asking my doctor, including whether my relatives should be checked.
-${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my reports before you answer.`,
+${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my reports yet, wait for them before you answer.`,
     followNote: "No \"what you can do yourself\" prompt this time: Lp(a) barely changes with lifestyle. For your other values, the Heart guide has one.",
     guide: "heart",
     guideLabel: "Read the Heart guide",

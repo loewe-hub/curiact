@@ -67,7 +67,7 @@ export const VISIT_UI: Record<Lang, {
   h: string; intro: string;
   checkH: string; checkIntro: string; checkSelf: string; followIntro: string; allDone: string;
   bringH: string; bringIntro: string; makeCard: string; cardTitle: string; cardBring: string; cardRaise: string; cardFooter: string;
-  print: string; share: string; copied: string; copy: string;
+  print: string; copied: string; copy: string;
   closeH: string; closeTicks: [string, string, string]; date: string; alarm: string; addCal: string;
   icsTitle: string; icsDesc: string; debrief: string; keep: string; cta: string;
 }> = {
@@ -87,7 +87,6 @@ export const VISIT_UI: Record<Lang, {
     cardRaise: "Topics to ask about",
     cardFooter: "Made with Curiact · curiact.com · Educational only, decide with your doctor.",
     print: "Print",
-    share: "Send to myself",
     copied: "Copied",
     copy: "Copy",
     closeH: "3. Close: after the visit",
@@ -117,7 +116,6 @@ export const VISIT_UI: Record<Lang, {
     cardRaise: "Temi da chiedere",
     cardFooter: "Creata con Curiact · curiact.com · Solo a scopo informativo, decidi con il tuo medico.",
     print: "Stampa",
-    share: "Invia a me",
     copied: "Copiato",
     copy: "Copia",
     closeH: "3. Chiudi: dopo la visita",
@@ -147,7 +145,6 @@ export const VISIT_UI: Record<Lang, {
     cardRaise: "Themen zum Nachfragen",
     cardFooter: "Erstellt mit Curiact · curiact.com · Nur zur Information, entscheide gemeinsam mit Deiner Ärztin oder Deinem Arzt.",
     print: "Drucken",
-    share: "An mich senden",
     copied: "Kopiert",
     copy: "Kopieren",
     closeH: "3. Abschließen: nach dem Termin",

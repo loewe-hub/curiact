@@ -50,9 +50,9 @@ const fromGuide = (id: keyof typeof GUIDE_TEXT, kind: keyof typeof MARK): T3 => 
 const CHECK = fromGuide("your-blood-test", "check");
 const HEART_FOLLOW = fromGuide("heart", "follow");
 
-const CLOSE_EN = `${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`;
-const CLOSE_IT = "Concentrati su ciò che potrebbe spiegare i miei valori, non su come trattarli: delle opzioni di trattamento parlerò con il mio medico. Non fare diagnosi, non dare per scontato né calcolare nulla che il referto non mostri, e dimmi cos'altro ti servirebbe sapere. Mantieni un tono calmo e aspetta che io condivida il referto prima di rispondere.";
-const CLOSE_DE = "Konzentrier Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Über Behandlungsmöglichkeiten spreche ich mit meiner Ärztin oder meinem Arzt. Stell keine Diagnose, nimm nichts an und berechne nichts, was der Befund nicht zeigt, und sag mir, was Du sonst noch wissen müsstest. Bleib ruhig im Ton und warte, bis ich meinen Befund geteilt habe, bevor Du antwortest.";
+const CLOSE_EN = `${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my report yet, wait for it before you answer.`;
+const CLOSE_IT = "Concentrati su ciò che potrebbe spiegare i miei valori, non su come trattarli: delle opzioni di trattamento parlerò con il mio medico. Non fare diagnosi, non dare per scontato né calcolare nulla che il referto non mostri, e dimmi cos'altro ti servirebbe sapere. Mantieni un tono calmo. Se non ti ho ancora condiviso il referto, aspettalo prima di rispondere.";
+const CLOSE_DE = "Konzentrier Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Über Behandlungsmöglichkeiten spreche ich mit meiner Ärztin oder meinem Arzt. Stell keine Diagnose, nimm nichts an und berechne nichts, was der Befund nicht zeigt, und sag mir, was Du sonst noch wissen müsstest. Bleib ruhig im Ton. Falls ich meinen Befund noch nicht geteilt habe, warte darauf, bevor Du antwortest.";
 
 const HEART_GUIDE: T3 = { en: "Read the Heart guide", it: "Leggi la guida Cuore e vasi", de: "Zum Herz-Leitfaden" };
 
@@ -230,7 +230,7 @@ ${CLOSE_DE}`,
 6. Tell me how testing works where I live: whether the public health service covers it and in which cases, what a private test typically costs, and where people usually get it done (for example a lab or pharmacy). Search official sources, give me the links, and say when you're not sure or prices may have changed.
 7. If my LDL or my family history raise the question of an inherited cause, say so as a question for my doctor, not a conclusion.
 8. End with the 3 questions most worth asking my doctor, including whether my relatives should be checked.
-${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my reports before you answer.`,
+${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my reports yet, wait for them before you answer.`,
       it: `Ecco i miei esami del sangue passati con gli intervalli di riferimento del laboratorio: [screenshot o valori trascritti, senza nome, data di nascita o dati della struttura]. Vivo in [regione, paese]. Concentrati sui grassi nel sangue, in parole semplici, in meno di 500 parole.
 1. Inizia con due frasi sul quadro generale.
 2. Spiega cos'è la Lp(a), in cosa differisce dall'LDL e perché è in gran parte ereditaria.
@@ -240,7 +240,7 @@ ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my r
 6. Dimmi come funziona l'esame dove vivo: se il servizio sanitario pubblico lo copre e in quali casi, quanto costa di solito privatamente e dove lo si fa di solito (per esempio un laboratorio o una farmacia). Cerca fonti ufficiali, dammi i link e dimmi quando non sei sicuro o i prezzi potrebbero essere cambiati.
 7. Se il mio LDL o la mia storia familiare fanno pensare a una causa ereditaria, dillo come domanda per il mio medico, non come conclusione.
 8. Chiudi con le 3 domande che più vale la pena fare al mio medico, compreso se i miei familiari dovrebbero farsi controllare.
-Concentrati su ciò che potrebbe spiegare i miei valori, non su come trattarli: delle opzioni di trattamento parlerò con il mio medico. Non fare diagnosi, non dare per scontato né calcolare nulla che i referti non mostrino, e dimmi cos'altro ti servirebbe sapere. Mantieni un tono calmo e aspetta che io condivida i referti prima di rispondere.`,
+Concentrati su ciò che potrebbe spiegare i miei valori, non su come trattarli: delle opzioni di trattamento parlerò con il mio medico. Non fare diagnosi, non dare per scontato né calcolare nulla che i referti non mostrino, e dimmi cos'altro ti servirebbe sapere. Mantieni un tono calmo. Se non ti ho ancora condiviso i referti, aspettali prima di rispondere.`,
       de: `Hier sind meine früheren Blutuntersuchungen mit den Referenzbereichen des Labors: [Screenshots oder abgetippte Werte, ohne Namen, Geburtsdatum oder Praxis- und Labordaten]. Ich lebe in [Region, Land]. Konzentrier Dich auf meine Blutfette, in einfachen Worten, in weniger als 500 Wörtern.
 1. Beginne mit zwei Sätzen zum Gesamtbild.
 2. Erkläre, was Lp(a) ist, wie es sich von LDL unterscheidet und warum es größtenteils vererbt ist.
@@ -250,7 +250,7 @@ Concentrati su ciò che potrebbe spiegare i miei valori, non su come trattarli: 
 6. Sag mir, wie der Test dort funktioniert, wo ich lebe: ob die gesetzliche Krankenversicherung oder der öffentliche Gesundheitsdienst ihn übernimmt und in welchen Fällen, was er privat üblicherweise kostet und wo man ihn meist machen lässt (zum Beispiel im Labor, in der Arztpraxis oder in der Apotheke). Such nach offiziellen Quellen, gib mir die Links und sag, wenn Du unsicher bist oder sich Preise geändert haben könnten.
 7. Wenn mein LDL oder meine Familiengeschichte die Frage nach einer erblichen Ursache aufwerfen, formuliere das als Frage für meine Ärztin oder meinen Arzt, nicht als Schlussfolgerung.
 8. Ende mit den 3 Fragen, die ich meiner Ärztin oder meinem Arzt am ehesten stellen sollte, auch dazu, ob sich meine Angehörigen untersuchen lassen sollten.
-Konzentrier Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Über Behandlungsmöglichkeiten spreche ich mit meiner Ärztin oder meinem Arzt. Stell keine Diagnose, nimm nichts an und berechne nichts, was die Befunde nicht zeigen, und sag mir, was Du sonst noch wissen müsstest. Bleib ruhig im Ton und warte, bis ich meine Befunde geteilt habe, bevor Du antwortest.`,
+Konzentrier Dich darauf, was meine Werte erklären könnte, nicht darauf, wie man sie behandelt: Über Behandlungsmöglichkeiten spreche ich mit meiner Ärztin oder meinem Arzt. Stell keine Diagnose, nimm nichts an und berechne nichts, was die Befunde nicht zeigen, und sag mir, was Du sonst noch wissen müsstest. Bleib ruhig im Ton. Falls ich meine Befunde noch nicht geteilt habe, warte darauf, bevor Du antwortest.`,
     },
     followNote: {
       en: "No \"what you can do yourself\" prompt this time: Lp(a) barely changes with lifestyle. For your other values, the Heart guide has one.",
@@ -280,7 +280,7 @@ Konzentrier Dich darauf, was meine Werte erklären könnte, nicht darauf, wie ma
 4. Tell me what I could note before the recheck (for example home readings or questions that come up) so the next visit is easier.
 5. End with a short summary I can keep for next time: date, what we agreed, when to recheck, my open questions.
 
-If anything I mention needs prompt attention, say so first. Don't diagnose me, don't change or second-guess what my doctor decided, and don't assume anything I haven't shared. Keep the tone calm, and wait until I've shared my notes before you answer.`,
+If anything I mention needs prompt attention, say so first. Don't diagnose me, don't change or second-guess what my doctor decided, and don't assume anything I haven't shared. Keep the tone calm. If I haven't shared my notes yet, wait for them before you answer.`,
       it: `Ho appena fatto una visita dal mio medico per [argomento]. Nel prossimo messaggio ti scriverò ciò che ricordo di quello che ha detto, senza il mio nome o i dati della struttura: eventuali esami prescritti, i cambiamenti suggeriti e il prossimo passo concordato. In parole semplici, in meno di 400 parole:
 1. Inizia con due frasi su cosa mi porto a casa dalla visita.
 2. Spiegami i termini o gli esami che il medico ha nominato, e perché un medico potrebbe suggerire questo prossimo passo.
@@ -288,7 +288,7 @@ If anything I mention needs prompt attention, say so first. Don't diagnose me, d
 4. Dimmi cosa potrei annotare prima del controllo (per esempio misurazioni a casa o domande che mi vengono in mente) per rendere più facile la prossima visita.
 5. Chiudi con un breve riassunto da conservare per la prossima volta: data, cosa abbiamo concordato, quando ricontrollare, le mie domande aperte.
 
-Se qualcosa di quello che dico richiede attenzione rapida, dimmelo per prima cosa. Non farmi diagnosi, non cambiare né mettere in dubbio ciò che ha deciso il mio medico, e non presumere nulla che non ti abbia detto. Mantieni un tono calmo, e aspetta che ti abbia condiviso i miei appunti prima di rispondere.`,
+Se qualcosa di quello che dico richiede attenzione rapida, dimmelo per prima cosa. Non farmi diagnosi, non cambiare né mettere in dubbio ciò che ha deciso il mio medico, e non presumere nulla che non ti abbia detto. Mantieni un tono calmo. Se non ti ho ancora condiviso i miei appunti, aspettali prima di rispondere.`,
       de: `Ich war gerade bei meiner Ärztin oder meinem Arzt wegen [Thema]. In meiner nächsten Nachricht teile ich, woran ich mich erinnere, ohne meinen Namen oder Angaben zur Praxis: angeordnete Untersuchungen, vorgeschlagene Änderungen und den vereinbarten nächsten Schritt. In einfachen Worten, in weniger als 400 Wörtern:
 1. Beginne mit zwei Sätzen dazu, was ich aus dem Termin mitnehme.
 2. Erkläre die Begriffe oder Untersuchungen, die genannt wurden, und warum eine Ärztin oder ein Arzt diesen nächsten Schritt vorschlagen könnte.
@@ -296,7 +296,7 @@ Se qualcosa di quello che dico richiede attenzione rapida, dimmelo per prima cos
 4. Sag mir, was ich bis zur Kontrolle notieren könnte (zum Beispiel Messwerte von zu Hause oder Fragen, die aufkommen), damit der nächste Termin leichter wird.
 5. Schließe mit einer kurzen Zusammenfassung, die ich für das nächste Mal aufheben kann: Datum, was wir vereinbart haben, wann kontrolliert wird, meine offenen Fragen.
 
-Wenn etwas, das ich erwähne, rasch abgeklärt werden sollte, sag das zuerst. Stell keine Diagnose, ändere oder hinterfrage nicht, was meine Ärztin oder mein Arzt entschieden hat, und nimm nichts an, was ich Dir nicht gesagt habe. Bleib im Ton ruhig und warte, bis ich meine Notizen geteilt habe, bevor Du antwortest.`,
+Wenn etwas, das ich erwähne, rasch abgeklärt werden sollte, sag das zuerst. Stell keine Diagnose, ändere oder hinterfrage nicht, was meine Ärztin oder mein Arzt entschieden hat, und nimm nichts an, was ich Dir nicht gesagt habe. Bleib im Ton ruhig. Falls ich meine Notizen noch nicht geteilt habe, warte darauf, bevor Du antwortest.`,
     },
     raw: true,
     guideHref: "/guides",

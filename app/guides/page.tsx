@@ -7,7 +7,7 @@ import { toLang } from "@/lib/i18n";
 
 export const metadata = {
   title: "Guides",
-  description: "Open guides for the AI you already use: sharing health data safely, your blood test, heart, metabolism, and better health questions.",
+  description: "Open guides for the AI you already use: sharing health data safely, your blood test, heart, metabolism, healthy habits, and better health questions.",
 };
 
 // Guides (3 Dec 2026, was "Learn"): one banner per guide, the AI guide first; newsletter CTA at the bottom.

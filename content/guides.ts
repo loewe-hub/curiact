@@ -7,6 +7,7 @@ export type GuideRow = { key: string; href: string; tag?: string; title: string;
 export const guidesPage: Record<Lang, {
   title: string; h1: string; intro: string; whenLabel: string;
   rows: GuideRow[];
+  soon: { tag: string; title: string; p: string; note: string };
   ctaH: string; ctaP: string; cta: string;
 }> = {
   en: {
@@ -22,6 +23,7 @@ export const guidesPage: Record<Lang, {
       { key: "habits", href: "/guides/habits", title: "Healthy habits", desc: "Movement, food, sleep, stress, alcohol and smoking: what the guidelines cover, and how to ask your AI what they mean for you.", when: "When you want to act on your results, or before your values ever move." },
       { key: "ask", href: "/ask-better", title: "Ask better health questions", desc: "Seven habits and one prompt for any symptom, diagnosis, medication or test.", when: "For any health question beyond your blood test." },
     ],
+    soon: { tag: "Coming soon", title: "Coming next: check-ups where you live", p: "Many European health systems offer free check-ups or screenings, with different tests and intervals depending on your age and where you live. We're preparing guides to what's offered and how to book it, country by country, starting with Italy and Germany.", note: "We'll announce each guide in the newsletter. Sign up below to hear when yours is live." },
     ctaH: "Prevention is a marathon, not a sprint.",
     ctaP: "It's a lot to take in, we know. Every Wednesday we take one topic, connect the dots and give you one prompt to try with your AI.",
     cta: "Get it weekly",
@@ -39,6 +41,7 @@ export const guidesPage: Record<Lang, {
       { key: "habits", href: "/guides/habits", title: "Abitudini sane", desc: "Movimento, alimentazione, sonno, stress, alcol e fumo: cosa coprono le linee guida e come chiedere alla tua IA cosa significano per te.", when: "Quando vuoi agire sui tuoi risultati, o prima ancora che i valori si muovano." },
       { key: "ask", href: "/ask-better", title: "Fai domande migliori sulla salute", desc: "Sette abitudini e un prompt per qualsiasi sintomo, diagnosi, farmaco o esame.", when: "Per qualsiasi domanda sulla salute, oltre alle analisi." },
     ],
+    soon: { tag: "In arrivo", title: "In arrivo: i controlli dove vivi", p: "Molti sistemi sanitari europei offrono controlli o screening gratuiti, con esami e frequenze diversi a seconda dell'età e di dove vivi. Stiamo preparando guide su cosa viene offerto e su come prenotarlo, Paese per Paese, a partire da Italia e Germania.", note: "Annunceremo ogni guida nella newsletter. Iscriviti qui sotto per sapere quando è online quella del tuo Paese." },
     ctaH: "La prevenzione è una maratona, non uno sprint.",
     ctaP: "Sono tante informazioni, lo sappiamo. Ogni mercoledì prendiamo un tema, uniamo i puntini e ti diamo un prompt da provare con la tua IA.",
     cta: "Ricevila ogni settimana",
@@ -56,6 +59,7 @@ export const guidesPage: Record<Lang, {
       { key: "habits", href: "/guides/habits", title: "Gesunde Gewohnheiten", desc: "Bewegung, Ernährung, Schlaf, Stress, Alkohol und Rauchen: was die Leitlinien abdecken und wie Du Deine KI fragst, was sie für Dich bedeuten.", when: "Wenn Du auf Deine Ergebnisse reagieren willst, oder bevor sich Deine Werte überhaupt verändern." },
       { key: "ask", href: "/ask-better", title: "Bessere Gesundheitsfragen stellen", desc: "Sieben Gewohnheiten und ein Prompt für jedes Symptom, jede Diagnose, jedes Medikament oder jeden Test.", when: "Für jede Gesundheitsfrage über Deinen Bluttest hinaus." },
     ],
+    soon: { tag: "Demnächst", title: "Demnächst: Vorsorge dort, wo Du lebst", p: "Viele europäische Gesundheitssysteme bieten kostenlose Check-ups oder Früherkennungsuntersuchungen an, je nach Alter und Wohnort mit unterschiedlichen Tests und Abständen. Wir bereiten Leitfäden vor, was angeboten wird und wie Du es buchst, Land für Land, zuerst für Italien und Deutschland.", note: "Wir kündigen jeden Leitfaden im Newsletter an. Melde Dich unten an, um zu erfahren, wann Deiner online ist." },
     ctaH: "Vorsorge ist ein Marathon, kein Sprint.",
     ctaP: "Das ist viel auf einmal, wissen wir. Jeden Mittwoch nehmen wir ein Thema, verbinden die Punkte und geben Dir einen Prompt für Deine KI.",
     cta: "Wöchentlich erhalten",

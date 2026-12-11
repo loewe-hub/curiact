@@ -45,6 +45,16 @@ export default async function GuidesPage({ searchParams }: { searchParams: Promi
           ))}
         </ul>
 
+        {/* "Coming next" teaser (decided 9 Dec, no notify-me form since 11 Dec): points to the sign-up below. */}
+        <div className="guide-row" style={{ cursor: "default", borderStyle: "dashed" }}>
+          <div className="stack" style={{ gap: 6, minWidth: 0 }}>
+            <p className="eyebrow">{t.soon.tag}</p>
+            <h2 className="h3">{t.soon.title}</h2>
+            <p className="muted">{t.soon.p}</p>
+            <p className="small" style={{ fontWeight: 700, color: "var(--primary-dark)" }}>{t.soon.note}</p>
+          </div>
+        </div>
+
         <section className="results-box" aria-label={t.ctaH}>
           <div className="stack" style={{ gap: 6, minWidth: 0 }}>
             <h2 className="h3">{t.ctaH}</h2>

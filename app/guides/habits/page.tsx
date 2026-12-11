@@ -55,7 +55,7 @@ export default async function HabitsPage({ searchParams }: { searchParams: Promi
           ))}
         </section>
 
-        <section className="card stack" style={{ gap: 12 }}>
+        <section id="connects" className="card stack" style={{ gap: 12, scrollMarginTop: 90 }}>
           <h2 style={{ fontSize: "var(--fs-h3)" }}>{g.connectsH}</h2>
           <p>{g.connectsIntro}</p>
           {g.connects.map(([head, body]) => <p key={head}><strong>{head}</strong> {body}</p>)}

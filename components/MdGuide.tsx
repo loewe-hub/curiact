@@ -3,11 +3,13 @@
 // The main prompt (after "Full:" / "Completo:" / "Vollständig:") gets the AI buttons with the
 // "send your report next" flow; "A prompt to start with" gets the AI buttons as-is; other quotes are copy boxes.
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { CopyBox } from "@/components/CopyBox";
 import { Footer } from "@/components/Footer";
 import { SendToAI } from "@/components/SendToAI";
 import { SiteHeader } from "@/components/SiteHeader";
+import { VisitTool } from "@/components/VisitTool";
+import { VISIT_GUIDES, type VisitGuide } from "@/content/visit";
 import { AREA_NAMES, AREA_UI, VISIBLE_AREAS } from "@/content/areas";
 import { landing } from "@/content/landing";
 import type { Lang } from "@/lib/i18n";
@@ -66,6 +68,12 @@ function parse(md: string): Parsed {
     i++;
   }
   return out;
+}
+
+// The guide's own "Then: check the answer" prompt, reused by the visit tool.
+function checkPrompt(md: string): string {
+  const m = md.match(/\*\*(Then: check the answer|Poi: verifica la risposta|Danach: Die Antwort prüfen)\*\*[^\n]*\n+((?:>.*\n?)+)/);
+  return m ? m[2].split("\n").filter((l) => l.startsWith(">")).map((l) => l.replace(/^>\s?/, "")).join("\n") : "";
 }
 
 // **bold**, *italic*, [text](url)
@@ -132,6 +140,7 @@ export function MdGuide({ md, lang, id, path }: { md: string; lang: Lang; id: st
   const g = parse(md);
   const t = AREA_UI[lang];
   const names = AREA_NAMES[lang];
+  const visit = (VISIT_GUIDES as string[]).includes(id);
   const q = lang === "en" ? "" : `?lang=${lang}`;
   const area = (VISIBLE_AREAS as string[]).includes(id);
 
@@ -154,13 +163,18 @@ export function MdGuide({ md, lang, id, path }: { md: string; lang: Lang; id: st
           </section>
         )}
         {g.sections.map((s) => (
-          <section key={s.h} className="card stack" style={{ gap: 12 }}>
+          <Fragment key={s.h}>
+          <section className="card stack" style={{ gap: 12 }}>
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{inline(s.h)}</h2>
             <Blocks blocks={s.blocks} lang={lang} id={id} copy={t.copy} copied={t.copied} />
             {s.blocks.some((b, n) => b.t === "quote" && s.blocks[n - 1]?.t === "p" && FULL.test((s.blocks[n - 1] as { s: string }).s)) && (
               <p className="small muted">{t.shareLine} <Link href={`/share-safely${q}`}>{t.shareLink}</Link></p>
             )}
           </section>
+          {visit && /^5\./.test(s.h) && (
+            <VisitTool guide={id as VisitGuide} lang={lang} guideName={names[id as keyof typeof names].title} check={checkPrompt(md)} />
+          )}
+          </Fragment>
         ))}
 
         <section className="results-box no-print" aria-label={t.deeperCta}>

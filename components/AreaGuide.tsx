@@ -12,6 +12,13 @@ import { nodes } from "@/content/map";
 import { LANGS, LANG_LABEL, type Lang } from "@/lib/i18n";
 import { SHOW_MAP } from "@/config/features";
 
+// Link line to the Healthy habits guide (review tab 7 note, 11 Dec).
+const HABITS_LINE: Record<Lang, [string, string]> = {
+  en: ["What the guidelines say about each habit, and how to ask your AI what fits you:", "Healthy habits →"],
+  it: ["Cosa dicono le linee guida su ogni abitudine, e come chiedere alla tua IA cosa fa per te:", "Abitudini sane →"],
+  de: ["Was die Leitlinien zu jeder Gewohnheit sagen und wie Du Deine KI fragst, was zu Dir passt:", "Gesunde Gewohnheiten →"],
+};
+
 function load<T>(key: string, fallback: T): T {
   try {
     const raw = window.localStorage.getItem(key);
@@ -175,6 +182,7 @@ export function AreaGuide({ id, initialLang }: { id: AreaId; initialLang: Lang }
               <p lang={plang} style={{ color: "var(--primary-dark)", marginTop: 8 }}>{a.followUp[plang]}</p>
             </details>
             <button type="button" className="btn btn-small btn-soft no-print" style={{ alignSelf: "flex-start" }} onClick={() => copy("follow", a.followUp[plang])}>{copied === "follow" ? t.copied : t.copyFollow}</button>
+            <p className="small muted">{HABITS_LINE[lang][0]} <Link href={`/guides/habits${q}#connects`}>{HABITS_LINE[lang][1]}</Link></p>
           </div>
         </section>
 

@@ -1,5 +1,5 @@
 "use client";
-// Visit checklist tool: Check (ticks → follow-up prompt) · Bring (visit card: print / send to myself) ·
+// Visit checklist tool: Check (ticks → follow-up prompt) · Bring (visit card: print) ·
 // Close (3 ticks, recheck date → .ics, debrief prompt, sign-up). Spec: claude/visit-checklist-tool.md.
 // Ticks and one date only. Nothing is stored or sent: the state lives in this tab.
 import Link from "next/link";
@@ -43,27 +43,11 @@ export function VisitTool({ guide, lang, guideName, check }: { guide: VisitGuide
   const [close, setClose] = useState([false, false, false]);
   const [date, setDate] = useState("");
   const [alarm, setAlarm] = useState(true);
-  const [sent, setSent] = useState(false);
 
   const open = items.filter((_, i) => !done[i]);
   const follow = useMemo(() => followPrompt(lang, open), [lang, open.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const cardText = [
-    `${t.cardTitle} · ${guideName}`,
-    "",
-    `${t.cardBring}:`,
-    ...bring.map((b) => `- ${b}`),
-    ...(open.length ? ["", `${t.cardRaise}:`, ...open.map((o) => `- ${o}`)] : []),
-    "",
-    t.cardFooter,
-  ].join("\n");
 
-  const share = async () => {
-    try {
-      if (navigator.share) { await navigator.share({ title: `${t.cardTitle} · ${guideName}`, text: cardText }); return; }
-    } catch { /* cancelled or not allowed: fall back to copy */ }
-    try { await navigator.clipboard.writeText(cardText); setSent(true); setTimeout(() => setSent(false), 1800); } catch { /* text stays on screen */ }
-  };
   const print = () => {
     document.body.classList.add("print-visit-card");
     const off = () => { document.body.classList.remove("print-visit-card"); window.removeEventListener("afterprint", off); };
@@ -147,7 +131,6 @@ export function VisitTool({ guide, lang, guideName, check }: { guide: VisitGuide
             </div>
             <div className="row no-print" style={{ gap: 10, flexWrap: "wrap" }}>
               <button type="button" className="btn btn-small" onClick={print}>{t.print}</button>
-              <button type="button" className="btn btn-small btn-soft" onClick={share}>{sent ? t.copied : t.share}</button>
             </div>
           </>
         )}

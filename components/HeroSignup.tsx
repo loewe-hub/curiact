@@ -10,9 +10,9 @@ import type { Lang } from "@/lib/i18n";
 // unfold under the email field once someone starts typing, so the hero collects the same
 // data as /signup without a second page. Still one click to subscribe.
 const extra: Record<Lang, { choose: string; optional: string; privacy: string; langNote: string }> = {
-  en: { choose: "Choose your country", optional: "optional", privacy: "Privacy notice", langNote: "Newsletter in English for now · Guides in English, Italian and German" },
-  it: { choose: "Scegli il tuo paese", optional: "facoltativo", privacy: "Informativa privacy", langNote: "Newsletter in inglese per ora · Guide in italiano, inglese e tedesco" },
-  de: { choose: "Wähle Dein Land", optional: "optional", privacy: "Datenschutz", langNote: "Newsletter vorerst auf Englisch · Leitfäden auf Deutsch, Englisch und Italienisch" },
+  en: { choose: "Choose your country", optional: "optional", privacy: "Privacy notice", langNote: "Newsletter and guides in English, Italian and German" },
+  it: { choose: "Scegli il tuo paese", optional: "facoltativo", privacy: "Informativa privacy", langNote: "Newsletter e guide in italiano, inglese e tedesco" },
+  de: { choose: "Wähle Dein Land", optional: "optional", privacy: "Datenschutz", langNote: "Newsletter und Leitfäden auf Deutsch, Englisch und Italienisch" },
 };
 
 export function HeroSignup({ lang }: { lang: Lang }) {

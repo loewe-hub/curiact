@@ -40,7 +40,8 @@ const STEPS: Record<Lang, string[]> = {
   de: ["Tippe auf Deine KI: Der Prompt landet im Chat (manche schicken ihn sofort ab).", "Deine KI antwortet, dass sie bereit ist.", "Schick Deinen Befund: Screenshot oder Foto, ohne Deinen Namen."],
 };
 
-export function SendToAI({ text, id, lang, promptLang }: { text: string; id: string; lang: Lang; promptLang?: Lang }) {
+// raw: send the prompt as it is (for prompts whose [brackets] are details to fill in, not a report to attach).
+export function SendToAI({ text, id, lang, promptLang, raw = false }: { text: string; id: string; lang: Lang; promptLang?: Lang; raw?: boolean }) {
   const t = UI[lang];
   const pl = promptLang ?? lang;
   const [fav, setFav] = useState<string | null>(null);
@@ -52,15 +53,15 @@ export function SendToAI({ text, id, lang, promptLang }: { text: string; id: str
   }, []);
 
   function copyText(forLink = false) {
-    try { void navigator.clipboard.writeText(forLink ? linkVersion(text, pl) : text); } catch { /* clipboard blocked: the text is still selectable */ }
+    try { void navigator.clipboard.writeText(forLink && !raw ? linkVersion(text, pl) : text); } catch { /* clipboard blocked: the text is still selectable */ }
   }
 
   function open(ai: (typeof AIS)[number]) {
     copyText(true); // first, so the prompt is there even where prefill doesn't work
-    window.open(ai.url(linkVersion(text, pl)), "_blank", "noopener");
+    window.open(ai.url(raw ? text : linkVersion(text, pl)), "_blank", "noopener");
     try { localStorage.setItem(KEY, ai.id); } catch { /* ignore */ }
     setFav(ai.id);
-    setHint(t.hint(ai.name));
+    setHint(raw ? t.hint(ai.name).replace(/\s(Then|Poi|Dann|Schick)[\s\S]*$/, "") : t.hint(ai.name));
     track("send", { item: id, ai: ai.id, promptLang: promptLang ?? lang });
   }
 
@@ -88,7 +89,7 @@ export function SendToAI({ text, id, lang, promptLang }: { text: string; id: str
           {copied ? t.copied : t.copy}
         </button>
       </div>
-      {needsReport(text) && (
+      {!raw && needsReport(text) && (
         <ol className="tiny muted" style={{ paddingLeft: 18, margin: 0, display: "grid", gap: 2 }}>
           {STEPS[lang].map((x) => <li key={x}>{x}</li>)}
         </ol>

@@ -356,3 +356,10 @@ p { margin: 0; }
 .decide-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 48px; align-items: center; padding: 64px 32px; }
 .decide-inner .decide-band-img { border-radius: 20px; aspect-ratio: 4 / 3; height: auto; min-height: 0; }
 @media (max-width: 860px) { .decide-inner { grid-template-columns: 1fr; gap: 24px; padding: 40px 20px; } .decide-inner .decide-band-img { aspect-ratio: 16 / 9; } }
+
+/* Visit card: print only the card (components/VisitTool.tsx) */
+@media print {
+  body.print-visit-card * { visibility: hidden; }
+  body.print-visit-card .visit-card, body.print-visit-card .visit-card * { visibility: visible; }
+  body.print-visit-card .visit-card { position: absolute; left: 0; top: 0; width: 100%; }
+}

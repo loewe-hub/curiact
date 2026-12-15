@@ -82,7 +82,7 @@ export const FULL_PROMPT: T3 = {
 5. Say which values make more sense read together, also across areas (for example triglycerides with HDL and glucose, or the liver values with each other).
 6. For each area, name at most 2 things doctors often check that aren't on my report.
 7. End with the 3 questions most worth asking my doctor, based on my actual values.
-Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
+Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my report yet, wait for it before you answer.`,
   it: `Ecco le mie analisi del sangue con gli intervalli di riferimento del laboratorio: [screenshot, senza il tuo nome]. Spiegale in parole semplici, in meno di 500 parole.
 1. Inizia con due frasi sul quadro generale.
 2. Ordina i miei valori in queste aree: cuore e vasi (compresi i grassi nel sangue), metabolismo (zuccheri e fegato), reni, sangue e difese, altro. Per ogni area, dimmi in una frase cosa mi dice.
@@ -170,7 +170,7 @@ export const AREAS: Record<AreaId, Area> = {
 4. Explain why my LDL target depends on my overall risk, and which guideline sets it where I live (in Europe, the ESC/EAS guidelines).
 5. Tell me whether Lp(a) or ApoB were measured.
 6. Ask me about other conditions that can raise heart risk, such as kidney disease, an inflammatory disease, fatty liver, sleep apnoea, migraine, depression, complications in a past pregnancy or, for men, erection problems, and say how they would change the picture.
-End with the 3 questions most worth asking my doctor, based on my actual values. Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm, and wait until I've shared my report before you answer.`,
+End with the 3 questions most worth asking my doctor, based on my actual values. Then ask me up to 3 questions that would change your answer. If I'm a woman, consider my menstrual cycle, a possible pregnancy, hormonal contraception or menopause where they could change how a value reads. ${ND.en.replace(/\.$/, "")}. Keep the tone calm. If I haven't shared my report yet, wait for it before you answer.`,
       it: `Ecco le mie analisi del sangue con gli intervalli di riferimento del laboratorio: [screenshot, senza il tuo nome]. Concentrati su cuore e vasi, in parole semplici.
 1. Elenca i valori legati al rischio cardiovascolare e spiegali in una frase ciascuno.
 2. Dimmi quali dati di un punteggio di rischio cardiovascolare mancano (per esempio pressione, fumo, storia familiare) e chiedimeli.

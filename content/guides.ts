@@ -31,14 +31,14 @@ export const guidesPage: Record<Lang, {
   it: {
     title: "Guide",
     h1: "Guide",
-    intro: "Guide aperte per l'IA che usi già. Scegli quella che fa per la tua domanda.",
+    intro: "Guide gratuite per l'IA che usi già, sempre consultabili. Scegli quella adatta alla tua domanda.",
     whenLabel: "Quando usarla",
     rows: [
       { key: "share", href: "/share-safely", tag: "Inizia da qui", title: "I tuoi dati sanitari e la tua IA", desc: "Cosa togliere e quali impostazioni disattivare prima di condividere informazioni sulla salute con la tua IA.", when: "Prima di incollare o caricare qualsiasi cosa sulla tua salute." },
       { key: "your-blood-test", href: "/guides/your-blood-test", title: "Le tue analisi", desc: "Cosa controlla un referto standard, e un prompt per leggerlo nel suo insieme.", when: "Quando arrivano i risultati, o prima di un check-up." },
       { key: "heart", href: "/guides/heart", title: "Cuore e vasi", desc: "Perché il tuo obiettivo di LDL è personale, e quali marcatori un referto standard non include.", when: "Quando colesterolo o pressione sono segnalati, o in famiglia ci sono malattie di cuore." },
-      { key: "metabolism", href: "/guides/metabolism", title: "Metabolismo", desc: "Come il corpo gestisce zuccheri e grassi, spesso visibile sul referto anni prima.", when: "Quando glicemia, trigliceridi o valori del fegato sono vicini o fuori dal range." },
-      { key: "habits", href: "/guides/habits", title: "Abitudini sane", desc: "Movimento, alimentazione, sonno, stress, alcol e fumo: cosa coprono le linee guida e come chiedere alla tua IA cosa significano per te.", when: "Quando vuoi agire sui tuoi risultati, o prima ancora che i valori si muovano." },
+      { key: "metabolism", href: "/guides/metabolism", title: "Metabolismo", desc: "Come il corpo gestisce zuccheri e grassi, e perché si vede spesso sul referto anni prima.", when: "Quando glicemia, trigliceridi o valori del fegato sono vicini al limite o fuori norma." },
+      { key: "habits", href: "/guides/habits", title: "Abitudini sane", desc: "Movimento, alimentazione, sonno, stress, alcol e fumo: cosa coprono le linee guida e come chiedere alla tua IA cosa significano per te.", when: "Quando vuoi agire sui tuoi risultati, o prima ancora che i valori cambino." },
       { key: "ask", href: "/ask-better", title: "Fai domande migliori sulla salute", desc: "Sette abitudini e un prompt per qualsiasi sintomo, diagnosi, farmaco o esame.", when: "Per qualsiasi domanda sulla salute, oltre alle analisi." },
     ],
     soon: { tag: "In arrivo", title: "In arrivo: i controlli dove vivi", p: "Molti sistemi sanitari europei offrono controlli o screening gratuiti, con esami e frequenze diversi a seconda dell'età e di dove vivi. Stiamo preparando guide su cosa viene offerto e su come prenotarlo, Paese per Paese, a partire da Italia e Germania.", note: "Annunceremo ogni guida nella newsletter. Iscriviti qui sotto per sapere quando è online quella del tuo Paese." },

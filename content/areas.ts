@@ -41,7 +41,7 @@ export const AREA_NAMES: Record<Lang, Record<AreaId, { title: string; tagline: s
   it: {
     "your-blood-test": { title: "Le tue analisi", tagline: "Cosa controlla un referto standard, e come leggerlo nel suo insieme." },
     heart: { title: "Cuore e vasi", tagline: "Le particelle e le pressioni che plasmano le arterie negli anni." },
-    metabolism: { title: "Metabolismo", tagline: "Come il corpo gestisce zuccheri e grassi, spesso visibile anni prima." },
+    metabolism: { title: "Metabolismo", tagline: "Come il corpo gestisce zuccheri e grassi, e perché si vede spesso anni prima." },
     kidneys: { title: "Reni", tagline: "Quanto bene viene filtrato il sangue, e un legame silenzioso con il cuore." },
     blood: { title: "Sangue e difese", tagline: "Cellule del sangue, ferro e vitamine: la tua base generale." },
     brain: { title: "Cervello", tagline: "Ciò che protegge il cuore protegge anche il cervello." },
@@ -390,8 +390,8 @@ export const AREA_UI: Record<Lang, {
     promptH: "4. Un prompt per la tua IA", promptIntro: "Tocca la tua IA qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Poi aggiungi uno screenshot del referto.", followH: "Poi: cosa puoi fare tu", followIntro: "Facoltativo, nella stessa chat: abitudini quotidiane a basso rischio, con la linea guida dietro ciascuna. Niente farmaci né integratori.", copyFollow: "Copia il prompt successivo", showFull: "Mostra il prompt completo", copyPrompt: "Copia il prompt completo", copy: "Copia", copied: "Copiato",
     shareLine: "Condividi solo ciò che ti senti a tuo agio a condividere con la tua IA.", shareLink: "Come condividere in sicurezza",
     checkH: "5. Domande per il tuo medico", checkIntro: "Spunta quelle che vuoi fare. Stampa la pagina o copia una domanda.", progress: "{n} di {t} spuntate", saved: "Le spunte restano solo in questo browser.",
-    deeperH: "6. Approfondisci", topicsH: "Temi settimanali di quest'area", deeperP: "Un tema ogni mercoledì, con un prompt da provare. Gratis, disiscrizione quando vuoi.", deeperCta: "Ricevilo ogni settimana",
-    print: "Stampa o salva come PDF", footer: "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
+    deeperH: "6. Approfondisci", topicsH: "Temi settimanali di quest'area", deeperP: "Un tema ogni mercoledì, con un prompt da provare. Gratis. Ti disiscrivi quando vuoi.", deeperCta: "Ricevilo ogni settimana",
+    print: "Stampa o salva come PDF", footer: "Contenuti a scopo informativo: non sostituiscono il parere del medico, e un'IA può sbagliare. Decidi con il tuo medico.", emergency: "Se hai dolore al petto o sintomi improvvisi, chiama il 112.",
     enOnly: "Il testo di questa guida è ancora in inglese; prompt e domande sono già in italiano.",
   },
   de: {

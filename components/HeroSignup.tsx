@@ -11,7 +11,7 @@ import type { Lang } from "@/lib/i18n";
 // data as /signup without a second page. Still one click to subscribe.
 const extra: Record<Lang, { choose: string; optional: string; privacy: string; langNote: string }> = {
   en: { choose: "Choose your country", optional: "optional", privacy: "Privacy notice", langNote: "Newsletter and guides in English, Italian and German" },
-  it: { choose: "Scegli il tuo paese", optional: "facoltativo", privacy: "Informativa privacy", langNote: "Newsletter e guide in italiano, inglese e tedesco" },
+  it: { choose: "Scegli il tuo Paese", optional: "facoltativo", privacy: "Informativa privacy", langNote: "Newsletter e guide in italiano, inglese e tedesco" },
   de: { choose: "Wähle Dein Land", optional: "optional", privacy: "Datenschutz", langNote: "Newsletter und Leitfäden auf Deutsch, Englisch und Italienisch" },
 };
 

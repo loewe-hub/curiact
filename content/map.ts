@@ -117,7 +117,7 @@ export const UI: Record<Lang, MapUi> = {
     zones: { heart: "Cuore e vasi", both: "Entrambi", meta: "Metabolismo", report: "Il resto del referto" },
     bothMobile: "Cuore e metabolismo", restP: "Tutto si ricollega al centro.",
     connects: "Si collega a:", ask: "Chiedi alla tua IA", guideQ: "Vuoi la checklist completa e un piano per la visita?", guideLink: "Ricevi la guida gratuita",
-    sources: "Fonti:", disclaimer: "Contenuto educativo, non un parere medico. La mappa mostra collegamenti, non il tuo rischio personale. Dolore al petto o sintomi improvvisi: chiama il 112.",
+    sources: "Fonti:", disclaimer: "Contenuti a scopo informativo: non sostituiscono il parere del medico. La mappa mostra collegamenti, non il tuo rischio personale. Dolore al petto o sintomi improvvisi: chiama il 112.",
   },
   de: {
     eyebrow: "Mehr als „alles gut?“", h1: "Ein Wert allein erzählt wenig.",

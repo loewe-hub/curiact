@@ -124,7 +124,7 @@ export const landing: Record<Lang, {
     ],
     finalH: "Il tuo prossimo esame del sangue arriverà.",
     finalP: "Ricevi la guida ora e arriva con le domande giuste.",
-    disclaimer: "Contenuto educativo, non un consiglio medico. In caso di dolore al petto o sintomi improvvisi, chiama il 112.",
+    disclaimer: "Contenuti a scopo informativo: non sostituiscono il parere del medico. In caso di dolore al petto o sintomi improvvisi, chiama il 112.",
     weeklyLink: "Vuoi solo i prompt settimanali?",
   },
   de: {

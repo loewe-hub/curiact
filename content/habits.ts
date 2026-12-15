@@ -406,7 +406,7 @@ export const habits: Record<Lang, HabitsGuide> = {
       "shareLink": "Come condividere in sicurezza",
       "promptIntro": "Tocca la tua IA qui sotto: il prompt si apre lì, oppure viene copiato da incollare. Completa la parte tra parentesi, o lascia che sia la tua IA a chiedertelo.",
       "print": "Stampa o salva come PDF",
-      "footer": "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico.",
+      "footer": "Contenuti a scopo informativo: non sostituiscono il parere del medico, e un'IA può sbagliare. Decidi con il tuo medico.",
       "ctaH": "La prevenzione è una maratona, non uno sprint.",
       "ctaP": "Ogni mercoledì: un tema, un prompt per la tua IA.",
       "cta": "Ricevila ogni settimana",

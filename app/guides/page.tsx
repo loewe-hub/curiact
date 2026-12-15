@@ -5,10 +5,12 @@ import { guidesPage } from "@/content/guides";
 import { landing } from "@/content/landing";
 import { toLang } from "@/lib/i18n";
 
-export const metadata = {
-  title: "Guides",
-  description: "Open guides for the AI you already use: sharing health data safely, your blood test, heart, metabolism, healthy habits, and better health questions.",
-};
+const EN_DESC = "Open guides for the AI you already use: sharing health data safely, your blood test, heart, metabolism, healthy habits, and better health questions.";
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
+  const lang = toLang((await searchParams).lang);
+  const t = guidesPage[lang];
+  return { title: t.title, description: lang === "en" ? EN_DESC : t.intro };
+}
 
 // Guides (3 Dec 2026, was "Learn"): one banner per guide, the AI guide first; newsletter CTA at the bottom.
 export default async function GuidesPage({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {

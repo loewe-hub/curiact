@@ -7,10 +7,14 @@ import { habits } from "@/content/habits";
 import { landing } from "@/content/landing";
 import { toLang } from "@/lib/i18n";
 
-export const metadata = {
-  title: "Healthy habits: most prevention happens between check-ups",
-  description: "Movement, food, sleep, stress, alcohol and smoking: what the guidelines cover, and how to ask your AI what they mean for you.",
+const HABITS_META = {
+  en: { title: "Healthy habits: most prevention happens between check-ups", description: "Movement, food, sleep, stress, alcohol and smoking: what the guidelines cover, and how to ask your AI what they mean for you." },
+  it: { title: "Abitudini sane", description: "Movimento, alimentazione, sonno, stress, alcol e fumo: cosa coprono le linee guida e come chiedere alla tua IA cosa significano per te." },
+  de: { title: "Gesunde Gewohnheiten", description: "Bewegung, Ernährung, Schlaf, Stress, Alkohol und Rauchen: was die Leitlinien abdecken und wie Du Deine KI fragst, was sie für Dich bedeuten." },
 };
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
+  return HABITS_META[toLang((await searchParams).lang)];
+}
 
 // Healthy habits guide (approved EN/IT/DE, 11 Dec 2026). Full text in all three languages.
 export default async function HabitsPage({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {

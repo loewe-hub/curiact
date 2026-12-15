@@ -16,7 +16,7 @@ const META: Record<Lang, { title: string; description: string; locale: string }>
     locale: "en_GB",
   },
   it: {
-    title: "Curiact: usa la tua IA per avere voce in capitolo nelle decisioni sulla tua salute",
+    title: "Curiact: usa la tua IA per avere voce in capitolo nelle scelte sulla tua salute",
     description: "Newsletter settimanale gratuita sulla prevenzione: 1 tema e 1 prompt per l'IA che usi già, ogni mercoledì. E guide aperte alle tue analisi del sangue.",
     locale: "it_IT",
   },

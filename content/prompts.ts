@@ -336,7 +336,7 @@ export const PROMPT_UI: Record<Lang, {
     optional: "Domanda facoltativa, nella stessa chat.",
     copy: "Copia",
     copied: "Copiato",
-    footer: "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico. In caso di dolore al petto o sintomi improvvisi, chiama il 112 o il numero di emergenza locale.",
+    footer: "Contenuti a scopo informativo: non sostituiscono il parere del medico, e un'IA può sbagliare. Decidi con il tuo medico. In caso di dolore al petto o sintomi improvvisi, chiama il 112 o il numero di emergenza locale.",
     titleSuffix: "il prompt",
   },
   de: {

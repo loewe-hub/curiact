@@ -65,7 +65,7 @@ export const ui: Record<Lang, Record<string, string>> = {
     saved: "Le tue spunte restano solo in questo browser. Noi non le vediamo.",
     visitH: "5. La tua visita, passo per passo", print: "Stampa / salva come PDF",
     enOnly: "Questa sezione è ancora in inglese: la traduzione è in revisione.",
-    footer: "Contenuto educativo, non un consiglio medico, e un'IA può sbagliare. Decidi con il tuo medico.",
+    footer: "Contenuti a scopo informativo: non sostituiscono il parere del medico, e un'IA può sbagliare. Decidi con il tuo medico.",
     emergency: "Se hai dolore o oppressione al petto, affanno improvviso, debolezza da un lato o difficoltà a parlare, chiama subito il 112. Non chiedere a un'IA.",
     deniedH: "Questa guida è per gli iscritti", deniedP: "Aprila con il link personale nella tua email di benvenuto. Non sei ancora iscritto? È gratis.", deniedCta: "Ricevi la guida gratuita",
   },

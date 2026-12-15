@@ -98,7 +98,7 @@ export const home: Record<Lang, HomeCopy> = {
     ctaSecondary: "Come funziona",
     reassurance: "Gratis · Funziona con qualsiasi IA · Non vediamo mai i tuoi risultati",
     triad: [
-      { k: "Curioso", h: "Chiedi quello che non sapevi di dover chiedere.", alt: "Una donna legge le sue analisi del sangue al tavolo della cucina con un caffè." },
+      { k: "Curioso", h: "Chiedi quello che non sapevi di dover chiedere.", alt: "Una donna legge le sue analisi del sangue al tavolo della cucina davanti a un caffè." },
       { k: "Agisci", h: "Vai dal medico con le tue tre domande principali.", alt: "La stessa donna in sala d'attesa rilegge le domande preparate sul suo taccuino." },
       { k: "Decidi", h: "Insieme al tuo medico. La scelta è tua.", alt: "La donna e la sua dottoressa sorridono alla scrivania e concordano i prossimi passi." },
     ],
@@ -122,7 +122,7 @@ export const home: Record<Lang, HomeCopy> = {
     whyEyebrow: "Perché Curiact",
     whyH: "Chiedere all'IA è il nuovo modo di informarsi sulla salute.",
     stats: [
-      { n: "300M+", text: "persone ogni settimana fanno domande sulla salute a ChatGPT.", src: "OpenAI, 2026", href: "https://openai.com/index/health-in-chatgpt/" },
+      { n: "+300 mln", text: "di persone ogni settimana fanno domande sulla salute a ChatGPT.", src: "OpenAI, 2026", href: "https://openai.com/index/health-in-chatgpt/" },
       { n: "95% vs 35%", text: "Da sola, l'IA ha trovato la condizione giusta nel 95% dei casi di prova. Le persone che usavano la stessa IA: meno del 35%. La differenza sta nelle domande.", src: "Oxford, Nature Medicine 2026", href: "https://pubmed.ncbi.nlm.nih.gov/41663592/" },
       { n: "73%", text: "degli italiani tra 18 e 34 anni usa già l'IA come prima fonte per la salute.", src: "Salute Artificiale, 2026", href: "https://www.avvenire.it/vita-e-cura/salute-il-942-degli-italiani-chiede-a-google-o-allia_104031" },
     ],
@@ -134,12 +134,12 @@ export const home: Record<Lang, HomeCopy> = {
     principlesH: "I nostri principi",
     principles: [
       { h: "Prima la scienza", p: "Partiamo dalle linee guida mediche, non dalle opinioni." },
-      { h: "L'IA è uno strumento", p: "Ti dà contesto e ti aiuta a imparare. Può anche sbagliare; le nostre guide e i nostri prompt sono pensati per ridurre gli errori." },
+      { h: "L'IA è uno strumento", p: "Ti aiuta a inquadrare i tuoi valori e a imparare. Può anche sbagliare; le nostre guide e i nostri prompt sono pensati per ridurre gli errori." },
       { h: "Decisioni con il tuo medico", p: "Le decisioni mediche spettano a te e al tuo medico o professionista sanitario. Sempre." },
-      { h: "I tuoi dati restano tuoi", p: "Togli nome, numeri identificativi e codice paziente quando condividi i risultati con la tua IA. Noi non vediamo mai i tuoi risultati." },
+      { h: "I tuoi dati restano tuoi", p: "Togli nome, codice fiscale e numeri identificativi quando condividi i risultati con la tua IA. Noi non vediamo mai i tuoi risultati." },
     ],
     howWeWriteH: "Come scriviamo",
-    howWeWrite: "Ogni guida e ogni numero parte dalle linee guida mediche e dagli enti di sanità pubblica, come la Società Europea di Cardiologia, l'OMS e gli istituti nazionali di sanità. Ogni dato deve trovare conferma in almeno due fonti indipendenti; se non è così, diventa una domanda per la tua IA, non un'affermazione.",
+    howWeWrite: "Ogni guida e ogni uscita della newsletter parte dalle linee guida mediche e dagli enti di sanità pubblica, come la Società Europea di Cardiologia, l'OMS e gli istituti nazionali di sanità. Ogni dato deve trovare conferma in almeno due fonti indipendenti; se non è così, diventa una domanda per la tua IA, non un'affermazione.",
     freeH: "Perché è gratis?",
     freeP: "Le guide e i prompt settimanali sono gratuiti. Non venderemo mai i tuoi dati personali.",
   },

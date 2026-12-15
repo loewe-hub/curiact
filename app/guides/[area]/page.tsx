@@ -9,10 +9,13 @@ export function generateStaticParams() {
   return AREA_ORDER.map((area) => ({ area }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ area: string }> }) {
+export async function generateMetadata({ params, searchParams }: { params: Promise<{ area: string }>; searchParams: Promise<{ lang?: string }> }) {
   const { area } = await params;
-  const n = AREA_NAMES.en[area as AreaId];
-  return n ? { title: `${n.title}: ${AREAS[area as AreaId].h1}`, description: n.tagline } : {};
+  const lang = toLang((await searchParams).lang);
+  const n = AREA_NAMES[lang][area as AreaId];
+  if (!n) return {};
+  // EN keeps "Name: h1"; IT/DE use the guide name (AREAS h1 is English only).
+  return { title: lang === "en" ? `${n.title}: ${AREAS[area as AreaId].h1}` : n.title, description: n.tagline };
 }
 
 // Approved guides (your-blood-test, heart, metabolism; 11 Dec 2026) render their full EN/IT/DE text

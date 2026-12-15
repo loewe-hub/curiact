@@ -47,7 +47,7 @@ export const AREA_NAMES: Record<Lang, Record<AreaId, { title: string; tagline: s
     brain: { title: "Cervello", tagline: "Ciò che protegge il cuore protegge anche il cervello." },
   },
   de: {
-    "your-blood-test": { title: "Dein Bluttest", tagline: "Was ein Standardbefund prüft und wie Du ihn als Ganzes liest." },
+    "your-blood-test": { title: "Deine Blutwerte", tagline: "Was ein Standardbefund prüft und wie Du ihn als Ganzes liest." },
     heart: { title: "Herz & Gefäße", tagline: "Die Partikel und Drücke, die Deine Arterien über Jahrzehnte prägen." },
     metabolism: { title: "Stoffwechsel", tagline: "Wie Dein Körper Zucker und Fett verarbeitet, oft Jahre früher sichtbar." },
     kidneys: { title: "Nieren", tagline: "Wie gut Dein Blut gefiltert wird, und eine stille Verbindung zum Herzen." },
@@ -91,7 +91,7 @@ Then ask me up to 3 questions that would change your answer. If I'm a woman, con
 5. Per ogni area, indica al massimo 2 esami che i medici controllano spesso e che non sono nel mio referto.
 6. Chiudi con le 3 domande più utili da fare al mio medico.
 Poi fammi fino a 3 domande che cambierebbero la tua risposta. ${ND.it}`,
-  de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Erkläre ihn in einfachen Worten, in weniger als 500 Wörtern.
+  de: `Hier ist mein Laborbefund mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Erkläre ihn in einfachen Worten, in weniger als 500 Wörtern.
 1. Beginne mit zwei Sätzen zum Gesamtbild.
 2. Ordne meine Werte diesen Bereichen zu: Herz und Gefäße (einschließlich Blutfette), Stoffwechsel (Zucker und Leber), Nieren, Blut und Abwehr, Sonstiges. Sag mir für jeden Bereich in einem Satz, was er mir sagt.
 3. Liste in jedem Bereich nur die Werte außerhalb des Bereichs oder nahe an einer Grenze auf und schreib "die übrigen liegen im Bereich". Wenn ein Laborbereich nicht für alle passt (zum Beispiel LDL, dessen Zielwert vom persönlichen Risiko abhängt), sag das, auch wenn der Wert im Bereich liegt.
@@ -122,7 +122,7 @@ export const AREAS: Record<AreaId, Area> = {
     promptShort: {
       en: "Explain my whole blood test by health area, what's outside the range and why, and what to ask my doctor.",
       it: "Spiegami tutte le analisi per area, cosa è fuori range e perché, e cosa chiedere al medico.",
-      de: "Erkläre meinen ganzen Bluttest nach Bereichen, was außerhalb liegt und warum, und was ich meinen Arzt fragen soll.",
+      de: "Erkläre meinen ganzen Laborbefund nach Bereichen, was außerhalb liegt und warum, und was ich meinen Arzt fragen soll.",
     },
     prompt: FULL_PROMPT,
     questions: [
@@ -160,7 +160,7 @@ export const AREAS: Record<AreaId, Area> = {
     promptShort: {
       en: "Look at my blood test for heart risk, tell me what's missing for a full picture, and what to ask my doctor.",
       it: "Guarda le mie analisi per il rischio cardiovascolare, dimmi cosa manca per un quadro completo e cosa chiedere al medico.",
-      de: "Sieh Dir meinen Bluttest auf das Herzrisiko an, sag mir, was für ein vollständiges Bild fehlt, und was ich meinen Arzt fragen soll.",
+      de: "Sieh Dir meinen Laborbefund auf das Herzrisiko an, sag mir, was für ein vollständiges Bild fehlt, und was ich meinen Arzt fragen soll.",
     },
     prompt: {
       en: `Here is my blood test with the lab's reference ranges: [screenshot or typed values, without your name, date of birth or clinic details]. Focus on my heart and blood vessels, in plain words, in under 500 words.
@@ -177,7 +177,7 @@ End with the 3 questions most worth asking my doctor, based on my actual values.
 3. Spiegami perché il mio obiettivo di LDL dipende dal mio rischio complessivo, e quale linea guida lo fissa dove vivo.
 4. Dimmi se Lp(a) o ApoB sono stati misurati.
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier ist mein Bluttest mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Konzentriere Dich auf Herz und Gefäße, in einfachen Worten.
+      de: `Hier ist mein Laborbefund mit den Referenzbereichen des Labors: [Screenshot, ohne Deinen Namen]. Konzentriere Dich auf Herz und Gefäße, in einfachen Worten.
 1. Liste die Werte auf, die mit dem Herzrisiko zu tun haben, und erkläre jeden in einem Satz.
 2. Sag mir, welche Angaben für einen kardiovaskulären Risikoscore fehlen (zum Beispiel Blutdruck, Rauchen, Familiengeschichte), und frag mich danach.
 3. Erkläre, warum mein LDL-Zielwert von meinem Gesamtrisiko abhängt und welche Leitlinie ihn dort festlegt, wo ich lebe.
@@ -214,7 +214,7 @@ Schließe mit 3 Fragen für meinen Arzt. ${ND.de}`,
     promptShort: {
       en: "Compare my last blood tests for metabolic patterns, even within range, and tell me what to ask my doctor.",
       it: "Confronta le mie ultime analisi per individuare schemi metabolici, anche nella norma, e dimmi cosa chiedere al medico.",
-      de: "Vergleiche meine letzten Bluttests auf Stoffwechselmuster, auch im Normbereich, und sag mir, was ich meinen Arzt fragen soll.",
+      de: "Vergleiche meine letzten Laborbefunde auf Stoffwechselmuster, auch im Normbereich, und sag mir, was ich meinen Arzt fragen soll.",
     },
     prompt: {
       en: `Here are my last 2–3 blood tests with the lab's reference ranges: [screenshots, without your name]. Focus on my metabolism, in plain words.
@@ -227,7 +227,7 @@ End with 3 questions for my doctor. ${ND.en}`,
 2. Dimmi quali stanno cambiando, anche se nella norma, e cosa può e non può significare questo andamento.
 3. Indica cosa manca che i medici controllano spesso, come l'HbA1c o la circonferenza vita.
 Chiudi con 3 domande per il mio medico. ${ND.it}`,
-      de: `Hier sind meine letzten 2–3 Bluttests mit den Referenzbereichen des Labors: [Screenshots, ohne Deinen Namen]. Konzentriere Dich auf meinen Stoffwechsel, in einfachen Worten.
+      de: `Hier sind meine letzten 2–3 Laborbefunde mit den Referenzbereichen des Labors: [Screenshots, ohne Deinen Namen]. Konzentriere Dich auf meinen Stoffwechsel, in einfachen Worten.
 1. Stelle Triglyceride, HDL, Glukose, HbA1c und die Leberwerte (ALT, AST, GGT) im Zeitverlauf nebeneinander.
 2. Sag mir, welche sich verändern, auch innerhalb des Bereichs, und was dieses Muster bedeuten kann und was nicht.
 3. Nenne, was fehlt und was Ärzte oft prüfen, etwa HbA1c oder den Bauchumfang.
@@ -400,8 +400,8 @@ export const AREA_UI: Record<Lang, {
     promptH: "4. Ein Prompt für Deine KI", promptIntro: "Tippe unten auf Deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Dann einen Screenshot Deines Befunds anhängen.", followH: "Dann: was Du selbst tun kannst", followIntro: "Optional, im selben Chat: risikoarme Alltagsgewohnheiten, mit der Leitlinie hinter jeder. Keine Medikamente oder Nahrungsergänzungsmittel.", copyFollow: "Folge-Prompt kopieren", showFull: "Ganzen Prompt zeigen", copyPrompt: "Ganzen Prompt kopieren", copy: "Kopieren", copied: "Kopiert",
     shareLine: "Teile nur, was Du mit Deiner KI teilen möchtest.", shareLink: "Wie Du sicherer teilst",
     checkH: "5. Fragen für Deinen Arzt", checkIntro: "Hake an, was Du fragen willst. Druck die Seite oder kopiere eine Frage.", progress: "{n} von {t} abgehakt", saved: "Deine Haken bleiben nur in diesem Browser.",
-    deeperH: "6. Tiefer gehen", topicsH: "Wöchentliche Themen aus diesem Bereich", deeperP: "Jeden Mittwoch ein Thema, mit einem Prompt zum Ausprobieren. Kostenlos, jederzeit abbestellbar.", deeperCta: "Wöchentlich erhalten",
-    print: "Drucken oder als PDF speichern", footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit Deinem Arzt.", emergency: "Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 an.",
+    deeperH: "6. Tiefer gehen", topicsH: "Wöchentliche Themen aus diesem Bereich", deeperP: "Jeden Mittwoch ein Thema, mit einem Prompt zum Ausprobieren. Kostenlos und jederzeit kündbar.", deeperCta: "Jede Woche erhalten",
+    print: "Drucken oder als PDF speichern", footer: "Allgemeine Gesundheitsinformation, kein Ersatz für ärztlichen Rat, und eine KI kann sich irren. Entscheide mit Deiner Ärztin oder Deinem Arzt.", emergency: "Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 an.",
     enOnly: "Der Text dieses Leitfadens ist noch auf Englisch; Prompt und Fragen gibt es schon auf Deutsch.",
   },
 };

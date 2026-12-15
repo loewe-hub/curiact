@@ -60,7 +60,7 @@ export const PROMPTS: PromptPage[] = [
   {
     slug: "join-the-dots",
     label: { en: "Issue 1", it: "Numero 1", de: "Ausgabe 1" },
-    title: { en: "Join the dots on your blood test", it: "Unisci i puntini delle tue analisi", de: "Verbinde die Punkte in Deiner Blutuntersuchung" },
+    title: { en: "Join the dots on your blood test", it: "Unisci i puntini delle tue analisi", de: "Deine Blutwerte im Zusammenhang lesen" },
     lead: {
       en: "One prompt for your whole report: sorted by health area, what's outside the range and why, which values belong together, and what to ask your doctor.",
       it: "Un solo prompt per tutto il referto: ordinato per area di salute, cosa è fuori dall'intervallo e perché, quali valori vanno letti insieme e cosa chiedere al medico.",
@@ -350,7 +350,7 @@ export const PROMPT_UI: Record<Lang, {
     optional: "Optionale Folgefrage, im selben Chat.",
     copy: "Kopieren",
     copied: "Kopiert",
-    footer: "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide gemeinsam mit Deiner Ärztin oder Deinem Arzt. Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 oder Deine örtliche Notrufnummer an.",
+    footer: "Allgemeine Gesundheitsinformation, kein Ersatz für ärztlichen Rat, und eine KI kann sich irren. Entscheide gemeinsam mit Deiner Ärztin oder Deinem Arzt. Bei Brustschmerzen oder plötzlichen Beschwerden ruf die 112 oder Deine örtliche Notrufnummer an.",
     titleSuffix: "der Prompt",
   },
 };

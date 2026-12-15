@@ -86,12 +86,12 @@ export const learn: Record<Lang, {
   de: {
     title: "Lernen",
     h1: "Lernen",
-    intro: "Kurze, verständliche Beiträge zu Deinem Bluttest und Deiner Gesundheit, jeweils mit einem Prompt für Deine KI.",
+    intro: "Kurze, verständliche Beiträge zu Deinen Blutwerten und Deiner Gesundheit, jeweils mit einem Prompt für Deine KI.",
     resultsTag: "Befund gerade bekommen?",
     resultsH: "Lies Deinen ganzen Befund auf einmal",
     resultsP: "Ein Prompt für Deine KI: nach Bereichen sortiert, was außerhalb liegt und warum, was fehlt, und Fragen für Deinen Arzt.",
     resultsCta: "Hier starten",
-    mapH: "Die Karte Deines Bluttests",
+    mapH: "Die Karte Deiner Blutwerte",
     mapP: "Jeder Bereich hat einen vollständigen Leitfaden: die Werte verständlich erklärt, wie sie zusammenhängen, ein Prompt und Fragen für Deinen Arzt.",
     mapLink: "Interaktive Werte-Karte",
     askTag: "Jede Gesundheitsfrage",
@@ -106,7 +106,7 @@ export const learn: Record<Lang, {
     seriesH: "Ein Thema pro Woche",
     seriesP: "Jedes Thema steht für sich und verweist auf seinen Leitfaden. Die ersten acht, ab 9. Dezember:",
     issues: [
-      "Dein Bluttest erzählt keine Geschichte",
+      "Deine Blutwerte erzählen keine Geschichte",
       "Dein Herz hat mehr als eine Zahl",
       "LDL, HDL und ApoB: Partikel, nicht gut und schlecht",
       "Lp(a): der vererbte Wert, den kaum jemand misst",
@@ -115,6 +115,6 @@ export const learn: Record<Lang, {
       "Dein Gehirn: Vorsicht, worauf wir schauen",
       "Nieren und Urin: die stille Verbindung zum Herzen",
     ],
-    seriesCta: "Wöchentlich erhalten",
+    seriesCta: "Jede Woche erhalten",
   },
 };

@@ -63,7 +63,7 @@ const TEXT: Record<Lang, Record<string, NodeText>> = {
   de: {
     ldl: { name: "Plaque-bildende Teilchen", term: "LDL, ApoB, Non-HDL", what: "Die Teilchen, die langsam Plaque in den Arterien aufbauen.", connects: ["Herzinfarkt", "Schlaganfall"], ask: "Was sagen mein LDL und Non-HDL für jemanden wie mich?" },
     lpa: { name: "Vererbtes Teilchen", term: "Lp(a)", what: "Vor allem von den Genen bestimmt und selten gemessen.", connects: ["Herzinfarkt", "Herzklappen"], ask: "Wurde mein Lp(a) je gemessen, und wäre es wichtig?" },
-    bp: { name: "Blutdruck", term: "systolisch / diastolisch", what: "Belastet die Gefäße und steigt oft zusammen mit Blutzuckerproblemen.", connects: ["Herz", "Nieren", "Blutzucker"], ask: "Wie passt mein Blutdruck zu meinem Bluttest?" },
+    bp: { name: "Blutdruck", term: "systolisch / diastolisch", what: "Belastet die Gefäße und steigt oft zusammen mit Blutzuckerproblemen.", connects: ["Herz", "Nieren", "Blutzucker"], ask: "Wie passt mein Blutdruck zu meinen Blutwerten?" },
     tg: { name: "Blutfette", term: "Triglyceride, HDL", what: "Oft das erste Zeichen, dass der Körper Zucker schlechter verarbeitet.", connects: ["Blutzucker", "Leber"], ask: "Deuten meine Blutfette darauf hin, wie mein Körper mit Zucker umgeht?" },
     waist: { name: "Bauchfett", term: "Taillenumfang", what: "Fett am Bauch verbindet Herz und Stoffwechsel.", connects: ["Blutzucker", "Leber", "Herz"], ask: "Was sagt mein Taillenumfang zusätzlich zu meinen Blutwerten?" },
     crp: { name: "Entzündung", term: "hs-CRP", what: "Eine leichte Entzündung im Hintergrund; auch eine Erkältung kann sie erhöhen.", connects: ["Herz", "Eisenspeicher"], ask: "Kann etwas Aktuelles meinen Entzündungswert erklären?" },
@@ -121,14 +121,14 @@ export const UI: Record<Lang, MapUi> = {
   },
   de: {
     eyebrow: "Mehr als „alles gut?“", h1: "Ein Wert allein erzählt wenig.",
-    sub: "Dein Bluttest ist ein Gesamtbild, keine Liste aus bestanden und durchgefallen. Tippe auf einen Wert: was er ist, womit er zusammenhängt und was Du Deine KI fragen kannst.",
-    wholeEyebrow: "Fang mit dem ganzen Befund an", wholeShort: "Geh meinen Bluttest Abschnitt für Abschnitt durch. Sag mir nicht nur, dass alles gut ist.",
+    sub: "Deine Blutwerte sind ein Gesamtbild, keine Liste aus bestanden und durchgefallen. Tippe auf einen Wert: was er ist, womit er zusammenhängt und was Du Deine KI fragen kannst.",
+    wholeEyebrow: "Fang mit dem ganzen Befund an", wholeShort: "Geh meinen Laborbefund Abschnitt für Abschnitt durch. Sag mir nicht nur, dass alles gut ist.",
     wholeNote: "Der ganze Prompt bittet Deine KI außerdem, keine Diagnose zu stellen und mit Fragen für Deinen Arzt zu enden. Schwärze vor dem Hochladen Name, Versicherten- und Patientennummer und schalte das Modelltraining in den Einstellungen Deiner KI aus.",
     copyFull: "Ganzen Prompt kopieren", copy: "Prompt kopieren", copied: "Kopiert",
     zones: { heart: "Herz & Gefäße", both: "Beides", meta: "Stoffwechsel", report: "Der Rest Deines Befunds" },
     bothMobile: "Herz und Stoffwechsel", restP: "Alles hängt mit der Mitte zusammen.",
     connects: "Hängt zusammen mit:", ask: "Frag Deine KI", guideQ: "Willst Du die ganze Checkliste und einen Plan für Deinen Termin?", guideLink: "Kostenlosen Leitfaden holen",
-    sources: "Quellen:", disclaimer: "Bildungsinhalt, keine medizinische Beratung. Die Karte zeigt Zusammenhänge, nicht Dein persönliches Risiko. Brustschmerzen oder plötzliche Symptome: 112 anrufen.",
+    sources: "Quellen:", disclaimer: "Allgemeine Gesundheitsinformation, kein Ersatz für ärztlichen Rat. Die Karte zeigt Zusammenhänge, nicht Dein persönliches Risiko. Brustschmerzen oder plötzliche Symptome: 112 anrufen.",
   },
 };
 

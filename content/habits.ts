@@ -605,10 +605,10 @@ export const habits: Record<Lang, HabitsGuide> = {
       "shareLink": "Wie Du sicherer teilst",
       "promptIntro": "Tippe unten auf Deine KI: Der Prompt öffnet sich dort oder wird zum Einfügen kopiert. Füll den Teil in Klammern aus oder lass Dich von Deiner KI fragen.",
       "print": "Drucken oder als PDF speichern",
-      "footer": "Bildungsinhalt, keine medizinische Beratung, und eine KI kann sich irren. Entscheide mit Deiner Ärztin oder Deinem Arzt.",
+      "footer": "Allgemeine Gesundheitsinformation, kein Ersatz für ärztlichen Rat, und eine KI kann sich irren. Entscheide mit Deiner Ärztin oder Deinem Arzt.",
       "ctaH": "Vorsorge ist ein Marathon, kein Sprint.",
       "ctaP": "Jeden Mittwoch: ein Thema, ein Prompt für Deine KI.",
-      "cta": "Wöchentlich erhalten",
+      "cta": "Jede Woche erhalten",
       "sources": "Quellen: WHO-Leitlinien zu körperlicher Aktivität (2020), WHO-Faktenblatt gesunde Ernährung (2026), WHO-Stellungnahme zu Alkohol (2023), ESC-Leitlinien zur Prävention (2021), AASM/SRS-Konsens zum Schlaf bei Erwachsenen (2015)."
     }
   }

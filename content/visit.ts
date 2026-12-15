@@ -156,6 +156,6 @@ export const VISIT_UI: Record<Lang, {
     icsDesc: "Plane es mit Deiner Ärztin oder Deinem Arzt. Leitfaden:",
     debrief: "Den Termin mit Deiner KI nachbereiten →",
     keep: "Bleib dran, ein Thema pro Woche.",
-    cta: "Wöchentlich erhalten",
+    cta: "Jede Woche erhalten",
   },
 };

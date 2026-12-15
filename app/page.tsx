@@ -22,7 +22,7 @@ const META: Record<Lang, { title: string; description: string; locale: string }>
   },
   de: {
     title: "Curiact: Nutze Deine KI, um bei Deinen Gesundheitsentscheidungen wirklich mitzureden",
-    description: "Kostenloser wöchentlicher Newsletter zur Vorsorge: 1 Thema und 1 Prompt für die KI, die Du schon nutzt, jeden Mittwoch. Dazu offene Leitfäden zu Deinem Bluttest.",
+    description: "Kostenloser wöchentlicher Newsletter zur Vorsorge: ein Thema und ein Prompt für die KI, die Du schon nutzt, jeden Mittwoch. Dazu kostenlose Leitfäden zu Deinen Blutwerten.",
     locale: "de_DE",
   },
 };

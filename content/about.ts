@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/i18n";
 
 // About page (19 Dec 2026). EN draft from the strategy chat (claude/seo-about.md).
-// IT/DE: drafts written per claude/language-style.md, waiting for the content chat / Christian's review.
+// IT/DE: drafts per claude/language-style.md, reviewed by the content chat 19 Dec; waiting for Christian's review.
 export type AboutPage = {
   title: string;
   description: string;
@@ -38,15 +38,15 @@ export const ABOUT: Record<Lang, AboutPage> = {
         "Una checklist da portare alla visita dal medico.",
       ] },
       { h: "Cosa non facciamo", p: "Non vediamo e non conserviamo mai i tuoi risultati, non facciamo diagnosi e non consigliamo terapie. Le decisioni le prendi con il tuo medico." },
-      { h: "Come scriviamo", p: "Partiamo dalle linee guida mediche e dagli enti di sanità pubblica, come la Società Europea di Cardiologia, l'OMS e gli istituti sanitari nazionali. Ogni dato deve trovare conferma in almeno due fonti indipendenti." },
+      { h: "Come scriviamo", p: "Partiamo dalle linee guida mediche e dagli enti di sanità pubblica, come la Società Europea di Cardiologia, l'OMS e gli istituti sanitari nazionali. Ogni informazione deve trovare conferma in almeno due fonti indipendenti." },
       { h: "Lingue", p: "Italiano, inglese e tedesco." },
     ],
     publisher: "Pubblicato da Christian Loewe-di Biase, Bologna · {mail} · Contenuti a scopo informativo: non sostituiscono il parere del medico.",
   },
   de: {
     title: "Über Curiact",
-    description: "Curiact ist ein kostenloser wöchentlicher Newsletter zur Vorsorge, mit kostenlosen Leitfäden, für die KI, die Du schon nutzt. Vorsorge zuerst, entscheiden mit Deiner Ärztin oder Deinem Arzt.",
-    intro: "Curiact („Curious. Act.“) ist ein kostenloser wöchentlicher Newsletter zur Vorsorge, mit Leitfäden, die jederzeit abrufbar sind. Er hilft Dir, die KI, die Du schon nutzt, etwa ChatGPT, Claude oder Gemini, zu nutzen, um Deine Gesundheit in den Jahren zu verstehen, in denen es Dir noch gut geht, und Dich auf Deinen Arzttermin vorzubereiten.",
+    description: "Curiact ist ein kostenloser wöchentlicher Newsletter zur Vorsorge, mit kostenlosen Leitfäden, für die KI, die Du schon nutzt. Vorsorge im Mittelpunkt, die Entscheidungen triffst Du mit Deiner Ärztin oder Deinem Arzt.",
+    intro: "Curiact („Curious. Act.“) ist ein kostenloser wöchentlicher Newsletter zur Vorsorge, mit Leitfäden, die jederzeit abrufbar sind. Er hilft Dir, mit der KI, die Du ohnehin nutzt (etwa ChatGPT, Claude oder Gemini), Deine Gesundheit in den Jahren zu verstehen, in denen es Dir noch gut geht, und Dich auf Deinen Arzttermin vorzubereiten.",
     blocks: [
       { h: "Was Du bekommst", ul: [
         "Jeden Mittwoch ein Vorsorgethema und ein Prompt, mit oder ohne aktuellen Befund.",
@@ -54,7 +54,7 @@ export const ABOUT: Record<Lang, AboutPage> = {
         "Eine Checkliste für Deinen Arzttermin.",
       ] },
       { h: "Was wir nicht tun", p: "Wir sehen und speichern Deine Ergebnisse nie, stellen keine Diagnosen und empfehlen keine Behandlungen. Entscheidungen triffst Du gemeinsam mit Deiner Ärztin oder Deinem Arzt." },
-      { h: "Wie wir schreiben", p: "Auf Basis medizinischer Leitlinien und Gesundheitsbehörden, etwa der Europäischen Gesellschaft für Kardiologie, der WHO und nationaler Gesundheitsinstitute. Jede Aussage muss sich in mindestens zwei unabhängigen Quellen bestätigen lassen." },
+      { h: "Wie wir schreiben", p: "Wir stützen uns auf medizinische Leitlinien und öffentliche Gesundheitsinstitutionen, etwa die Europäische Gesellschaft für Kardiologie, die WHO und nationale Gesundheitsinstitute. Jede Aussage muss sich in mindestens zwei unabhängigen Quellen bestätigen lassen." },
       { h: "Sprachen", p: "Deutsch, Englisch und Italienisch." },
     ],
     publisher: "Herausgegeben von Christian Loewe-di Biase, Bologna, Italien · {mail} · Allgemeine Gesundheitsinformation, kein Ersatz für ärztlichen Rat.",

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { AreaGuide } from "@/components/AreaGuide";
 import { MdGuide } from "@/components/MdGuide";
-import { AREA_NAMES, AREA_ORDER, AREAS, type AreaId } from "@/content/areas";
+import { AREA_NAMES, AREA_ORDER, AREAS, VISIBLE_AREAS, type AreaId } from "@/content/areas";
 import { GUIDE_TEXT, type TextGuideId } from "@/content/guideText";
 import { toLang } from "@/lib/i18n";
 
@@ -15,7 +15,13 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
   const n = AREA_NAMES[lang][area as AreaId];
   if (!n) return {};
   // EN keeps "Name: h1"; IT/DE use the guide name (AREAS h1 is English only).
-  return { title: lang === "en" ? `${n.title}: ${AREAS[area as AreaId].h1}` : n.title, description: n.tagline };
+  // Hidden guides (not in VISIBLE_AREAS) stay open by URL but out of search until reviewed (19 Dec).
+  const hidden = !VISIBLE_AREAS.includes(area as AreaId);
+  return {
+    title: lang === "en" ? `${n.title}: ${AREAS[area as AreaId].h1}` : n.title,
+    description: n.tagline,
+    ...(hidden ? { robots: { index: false, follow: true } } : {}),
+  };
 }
 
 // Approved guides (your-blood-test, heart, metabolism; 11 Dec 2026) render their full EN/IT/DE text

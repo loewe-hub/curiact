@@ -66,7 +66,7 @@ export const followPrompt = (lang: Lang, items: string[]) => {
 export const VISIT_UI: Record<Lang, {
   h: string; intro: string;
   checkH: string; checkIntro: string; checkSelf: string; followIntro: string; allDone: string;
-  bringH: string; bringIntro: string; makeCard: string; cardTitle: string; cardBring: string; cardRaise: string; cardFooter: string;
+  bringH: string; bringIntro: string; makeCard: string; cardTitle: string; cardBring: string; cardRaise: string; cardQuestions: string; cardCorrect: string; cardFooter: string;
   print: string; copied: string; copy: string;
   closeH: string; closeTicks: [string, string, string]; date: string; alarm: string; addCal: string;
   icsTitle: string; icsDesc: string; debrief: string; keep: string; cta: string;
@@ -85,6 +85,8 @@ export const VISIT_UI: Record<Lang, {
     cardTitle: "My visit card",
     cardBring: "Bring",
     cardRaise: "Topics to ask about",
+    cardQuestions: "Questions",
+    cardCorrect: "This was prepared with an AI and may be wrong. Please correct me.",
     cardFooter: "Made with Curiact · curiact.com · Educational only, decide with your doctor.",
     print: "Print",
     copied: "Copied",
@@ -114,6 +116,8 @@ export const VISIT_UI: Record<Lang, {
     cardTitle: "La mia scheda per la visita",
     cardBring: "Da portare",
     cardRaise: "Temi da chiedere",
+    cardQuestions: "Domande",
+    cardCorrect: "L'ho preparato con l'aiuto di un'IA e potrebbe contenere errori. Mi corregga, per favore.",
     cardFooter: "Creata con Curiact · curiact.com · Solo a scopo informativo, decidi con il tuo medico.",
     print: "Stampa",
     copied: "Copiato",
@@ -143,6 +147,8 @@ export const VISIT_UI: Record<Lang, {
     cardTitle: "Meine Terminkarte",
     cardBring: "Mitbringen",
     cardRaise: "Themen zum Nachfragen",
+    cardQuestions: "Fragen",
+    cardCorrect: "Mit Hilfe einer KI vorbereitet, kann Fehler enthalten. Bitte korrigieren Sie mich.",
     cardFooter: "Erstellt mit Curiact · curiact.com · Nur zur Information, entscheide gemeinsam mit Deiner Ärztin oder Deinem Arzt.",
     print: "Drucken",
     copied: "Kopiert",

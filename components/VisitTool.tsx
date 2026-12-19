@@ -33,13 +33,15 @@ function ics(dateStr: string, title: string, desc: string, alarm: boolean) {
 export function VisitTool({ guide, lang, guideName, check }: { guide: VisitGuide; lang: Lang; guideName: string; check: string }) {
   const t = VISIT_UI[lang];
   const items = CHECK_ITEMS[guide].map((x) => x[lang]);
-  const bring = BRING_ITEMS[lang];
+  // The last BRING_ITEMS entry is the AI's 3 questions: shown at the bottom of the card.
+  const bring = BRING_ITEMS[lang].slice(0, -1);
+  const aiQuestions = BRING_ITEMS[lang][BRING_ITEMS[lang].length - 1];
   const q = lang === "en" ? "" : `?lang=${lang}`;
 
   const [done, setDone] = useState<boolean[]>(() => items.map(() => false));
   const [selfCheck, setSelfCheck] = useState(false);
   const [card, setCard] = useState(false);
-  const [bringTicks, setBringTicks] = useState<boolean[]>(() => bring.map(() => false));
+  const [bringTicks, setBringTicks] = useState<boolean[]>(() => BRING_ITEMS[lang].map(() => false));
   const [close, setClose] = useState([false, false, false]);
   const [date, setDate] = useState("");
   const [alarm, setAlarm] = useState(true);
@@ -127,6 +129,15 @@ export function VisitTool({ guide, lang, guideName, check }: { guide: VisitGuide
                   <ul style={{ margin: 0, paddingLeft: 20 }}>{open.map((o) => <li key={o}>{o}</li>)}</ul>
                 </div>
               )}
+              {/* Facts first, the AI's questions last (16 Dec: sceptical-cardiologist test). */}
+              <div className="stack" style={{ gap: 6 }}>
+                <p style={{ fontWeight: 700 }}>{t.cardQuestions}</p>
+                <label style={box}>
+                  <input type="checkbox" style={tickStyle} checked={bringTicks[bring.length]} onChange={() => setBringTicks((d) => d.map((v, j) => (j === bring.length ? !v : v)))} />
+                  <span>{aiQuestions}</span>
+                </label>
+              </div>
+              <p className="small" style={{ fontStyle: "italic" }}>{t.cardCorrect}</p>
               <p className="tiny subtle">{t.cardFooter}</p>
             </div>
             <div className="row no-print" style={{ gap: 10, flexWrap: "wrap" }}>

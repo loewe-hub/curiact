@@ -5,7 +5,7 @@ import type { LegalPage } from "@/content/legal";
 import type { Lang } from "@/lib/i18n";
 
 // Renders {mail}, [text](href) and **bold** inside the legal texts.
-function Inline({ text }: { text: string }) {
+export function Inline({ text }: { text: string }) {
   const parts = text.split(/(\{mail\}|\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).filter(Boolean);
   return (
     <>
